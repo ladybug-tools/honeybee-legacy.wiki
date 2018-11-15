@@ -1,5 +1,3 @@
-# Energy Simulation in Honeybee
-
 Honeybee is an interface that makes geometry modeled in Rhino accessible to experimentally validated simulation engines. In other words, Honeybee does not run simulations. Honeybee writes instructions for other software programs to run simulations. As of Nov, 2018 Honeybee has interfaces to four analysis engines: 1. Radiance for point-in-time lighting, 2. Daysim for lighting over time, 3. Energy+ for energy and resource consumption, and 4. Open Studio for integration of Radiance and Energy+. 
 
 For more information see Our Story on Ladybug.tools website, or:
