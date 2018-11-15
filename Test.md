@@ -1,0 +1,1 @@
+![03_geometric conventions](https://user-images.githubusercontent.com/44324576/48566964-5cbb9500-e8fc-11e8-84db-681355aa792f.jpg)
