@@ -9,7 +9,7 @@
 
 # Step-by-Step Guide
 
-[Modeling Zone Geometry in Rhino](Modeling-Zone-Geometry-in-Rhino)
+[Modeling Zone Geometry](Modeling-Zone-Geometry)
 
 [Assign Properties to Zones](Assign-Properties-to-Zones)
 
@@ -23,4 +23,4 @@
 
 [Try a new strategy](Try-a-new-strategy)
 
-[Re-run the simulation to improve design](Re---run-the-simulation-to-improve-design)
+[Iterating to improve design](Iterating-to-improve-design)
