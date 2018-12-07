@@ -24,3 +24,5 @@
 [Try a new strategy](Try-a-new-strategy)
 
 [Iterating to improve design](Iterating-to-improve-design)
+
+[Contributing to this guide](Contributing-to-this-guide)
