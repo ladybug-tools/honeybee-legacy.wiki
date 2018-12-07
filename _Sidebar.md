@@ -3,7 +3,7 @@
 
 [Intro I Installing Honeybee and Ladybug](Overview)
 
-[Intro II Grasshopper Interface](Intro II - Grasshopper Interface)
+[Intro II Grasshopper Interface](Interface)
 
 [Intro III Honeybee + Ladybug Interface](Intro III - Honeybee + Ladybug Interface)
 Step-by-Step creation of a single-zone energy model
