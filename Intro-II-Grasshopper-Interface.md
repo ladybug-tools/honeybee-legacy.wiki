@@ -1,5 +1,3 @@
-## Intro I - Grasshopper Interface
-
 STEP 2.00 - Grasshopper is a visual scripting language. It creates geometry exactly as Rhino creates geometry, except that Grasshopper uses lists of inputs instead of information entered by hand. For example, to define a line between two points in Rhino, you would type 'line' into Rhino's command line, and then provide two points. 
 ![202_grasshopper](https://user-images.githubusercontent.com/44324576/49101914-afd80500-f277-11e8-94aa-1774b9f9ae24.jpg)
 
