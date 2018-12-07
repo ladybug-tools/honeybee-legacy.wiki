@@ -1,6 +1,4 @@
-This section is for users who really want to understand the bones of Energy+. If you just want to get started and learn as you go, jump ahead to the Step-by-Step guide. 
-
-Honeybee uses the Energy+ simulation engine, so energy models made in Honeybee rely upon methods available in Energy+. All of these methods are simplifications for estimating the amount of heat moving in our out of a room during each time-step. Therefore, it is really important anyone creating an energy model to understand the assumptions used to arrive at estimates of heat-transfer.
+This section lifts up the Honeybee hood to look at the Energy+ engine. Honeybee uses the Energy+ simulation engine, so energy models made in Honeybee rely upon methods available in Energy+. All of these methods are simplifications for estimating the amount of heat moving in our out of a room during each time-step. These simplifications are extremely context-specific, so it is important to understand how the engine arrives at an estimate of heat-transfer.
 
 Historically, Energy+ was developed to size Heating, Ventilation and Air Conditioning (HVAC) equipment in the worst-case scenario. Energy efficiency was not initially the goal, it was merely to understand how big of an air-conditioner would be necessary. As time progressed Energy+ developed to become capable of modeling overall energy use. Today, Energy+ is the collected work of thousands of PhDs contributing better and better methods. 
 
