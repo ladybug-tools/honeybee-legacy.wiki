@@ -1,11 +1,11 @@
 # Overview
 [Honeybee Wiki Home](Home)
 
-[Intro I Installing Honeybee and Ladybug](Overview)
+[Intro I Installing Honeybee](Intro-I-Installing-Honeybee)
 
 [Intro II Grasshopper Interface](Intro-II-Grasshopper-Interface)
 
-[Intro III Honeybee + Ladybug Interface](Intro-III-Honeybee-+-Ladybug-Interface)
+[Intro III Honeybee Interface](Intro-III-Honeybee-Interface)
 
 # Step-by-Step Guide
 
