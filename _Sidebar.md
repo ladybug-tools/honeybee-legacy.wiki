@@ -1,45 +1,28 @@
 # Overview
 [Table of Contents](Table-of-Contents)
+
 [Intro I Installing Honeybee and Ladybug](Overview)
+
 [Intro II Grasshopper Interface](Intro-II-Grasshopper-Interface)
+
 [Intro III Honeybee + Ladybug Interface](Intro-III-Honeybee-+-Ladybug-Interface)
-Step-by-Step creation of a single-zone energy model
-Create geometry for zones in Rhino
-Assign default properties to each zone
-Change these properties to reflect your design intent
-Assign a local climate
-Run the model
-Load the results
-Understand the results
-Try a different strategy
-Re-run the test to improve your design
 
-# Overview
-[Quick start](Quick-start)
+#Step-by-Step
 
-[Browser benefits](Browser-benefits)
+[Step-by-Step Guide](Step-by-Step-Guide)
 
-[Examples](Examples)
+[Modeling Zone Geometry in Rhino](Modeling-Zone-Geometry-in-Rhino)
 
-[Features](Features)
+[Assign Properties to Zones](Assign-Properties-to-Zones)
 
-# Test Design
-[Interfaces](Interfaces)
+[Assign a Local Climate](Assign-a-Local-Climate)
 
-[XML specification](XML-specification)
+[Run the model](Run-the-model)
 
-[Test_create tool](Test_create-tool)
+[Load the results](Load-the-results)
 
-# Running a test
-[Local test](Local-test)
+[Understand the results](Understand the results)
 
-[Remote test](Remote-test)
+[Try a new strategy](Try-a-new-strategy)
 
-[Pooling tests](Pooling-tests)
-
-[Sample rate](Sample-rate)
-
-# Other
-[Analysis and diagnostics](Analysis-and-diagnostics)
-
-[Troubleshooting](Troubleshooting)
+[Re-run the simulation to improve design](Re---run-the-simulation-to-improve-design)
