@@ -21,7 +21,7 @@
 
 [Load the results](Load-the-results)
 
-[Understand the results](Understand the results)
+[Understand the results](Understand-the-results)
 
 [Try a new strategy](Try-a-new-strategy)
 
