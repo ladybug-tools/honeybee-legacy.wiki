@@ -7,7 +7,7 @@
 
 [Intro III Honeybee + Ladybug Interface](Intro-III-Honeybee-+-Ladybug-Interface)
 
-#Step-by-Step
+# Step-by-Step Guide
 
 [Step-by-Step Guide](Step-by-Step-Guide)
 
