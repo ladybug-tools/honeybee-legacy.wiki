@@ -9,8 +9,6 @@
 
 # Step-by-Step Guide
 
-[Step-by-Step Guide](Step-by-Step-Guide)
-
 [Modeling Zone Geometry in Rhino](Modeling-Zone-Geometry-in-Rhino)
 
 [Assign Properties to Zones](Assign-Properties-to-Zones)
