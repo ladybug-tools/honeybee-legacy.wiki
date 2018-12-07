@@ -7,7 +7,7 @@
 
 [Intro III Honeybee Interface](Intro-III-Honeybee-Interface)
 
-[Intro IV Energy+ Modeling Assumptions](Intro-IV-Energy-+-Modeling-Assumptions)
+[Intro IV Energy+ Modeling Assumptions](Intro-IV-Energy-Modeling-Assumptions)
 
 # Step-by-Step Guide
 
