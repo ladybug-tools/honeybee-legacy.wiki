@@ -1,1 +1,0 @@
-Remot test lorem ipsum
