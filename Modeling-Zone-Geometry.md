@@ -63,7 +63,7 @@ as centuries-old masonry buildings, it is recommended that centerline dimensions
 all surfaces (exterior and interior) so that the model will have the correct amount of thermal
 mass. 
 
-<img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="100" height="100" />
+<img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
 
 QUESTION: when should atriums be modeled as a single zone as compared to multiple zones?
 
