@@ -1,4 +1,6 @@
 # Overview
+[Honeybee Wiki Home](Home)
+
 [Intro I Installing Honeybee and Ladybug](Overview)
 
 [Intro II Grasshopper Interface](Intro-II-Grasshopper-Interface)
