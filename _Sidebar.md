@@ -1,11 +1,11 @@
 # Overview
 [Table of Contents](Table of Contents)
 
-[Intro I - Installing Honeybee and Ladybug](00_overview)
+[Intro I Installing Honeybee and Ladybug](Overview)
 
-[Intro II - Grasshopper Interface](Intro II - Grasshopper Interface)
+[Intro II Grasshopper Interface](Intro II - Grasshopper Interface)
 
-[Intro III - Honeybee + Ladybug Interface](Intro III - Honeybee + Ladybug Interface)
+[Intro III Honeybee + Ladybug Interface](Intro III - Honeybee + Ladybug Interface)
 Step-by-Step creation of a single-zone energy model
 Create geometry for zones in Rhino
 Assign default properties to each zone
