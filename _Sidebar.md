@@ -1,5 +1,5 @@
 # Overview
-[Table of Contents](Table-of-Contents)
+[Honeybee Wiki Home](Honeybee-Wiki-Home)
 
 [Intro I Installing Honeybee and Ladybug](Overview)
 
