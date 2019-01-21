@@ -11,7 +11,7 @@
 
 [Intro V Guide Conventions](Intro-V-Guide-Conventions)
 
-# Workshop 3 - Step-by-Step Guide
+# Honeybee Single-Zone Energy Model
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
 
