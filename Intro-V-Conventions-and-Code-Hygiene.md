@@ -5,8 +5,19 @@ To help you locate components, we will refer to them using the Grasshopper tab n
 
 You can also double-click in the Grasshopper canvas and begin typing the name of a component to search through all of Grasshoppers Tabs. All Honeybee and Ladybug components start with either 'Honeybee' or 'Ladybug', so starting with one of those keywords is a way to search only within our plugins.
 
-### Interface Shortcuts 
+For components outside Ladybug and Honeybee, you can also hold ctrl + alt at the same time to go into info mode, which shows the menu location of components already on the canvas.
+
+### Bifocals
+We will be using the bifocals component, so it is possible for you to see both the icon and the name of each component. The bifocals component is available on food4Rhino. 
+
+### Interface Shortcuts and Keyboard
 - Type '//' for creating a panel
+- Hold shift to add multiple wires to the same terminal
+- Hold control to remove a wire from a specific terminal
+- Hold Alt 
+
+### Common Data-Entry Mistakes
+- Panels have two forms of data, strings and multi-line data. If you wish to create a mannually-entered list using a panel, you must change the data-type to Multi-line data. Simply right-click the component and press multi-line data to make this change.
 - Don’t press enter in panels, this creates an extra line containing empty data that causes errors for many components.
 
 ### Explicit is better than implicit
@@ -19,14 +30,10 @@ If you have to enter a value twice in order to change an input, the script will 
 Whenever possible, we write scripts that read from top left to bottom right. If it is necessary to create more space for inserting a large step into an existing script, hold down alt and left-click to insert more space into the canvas. 
 
 ### Break the process down into steps
-- This guide will grouped components into distinct steps
-- Steps will be labeled and every effort is made to keep the guide in parallel with the example file.
-- All inputs for a process will be located on the left side of a step in the process.
+This guide will grouped components into distinct steps. Steps will be labeled and every effort is made to keep the guide in parallel with the example file. All inputs for a process will be located on the left side of a step in the process, and outputs will be located on the right.
 
 ### Boolean toggles
 Boolean toggles warrant special attention because they are often used to trigger large calculations, with long calculation times. All boolean toggles which trigger a large calculation will be marked with a red group, to distinguish them from boolean toggles which simply change settings. It is also best practice to save files with these heavy-hitting boolean toggles in the false position, so that the simulation does not automatically run the next time the file is opened. Even better, use a false start boolean toggle from Ladybug, which automatically resets to false each time a file is opened.
-
-- We will be using the bifocals component, so it is possible for you to see both the icon of each component, and the generic component name labeled above.
 
 ### Honeybee Legacy vs Honeybee Plus
 There are two versions of Honeybee at the moment, Honeybee Legacy and Honeybee Plus. The difference lies in the way that each handles data behind the scenes. Honeybee Plus [+] is a re-write of the original Honeybee Legacy that makes it more platform-agnostic, cloud-compatible, scalable and more flexible for development. For most users, the difference will not be apparent but it is an important distinction when trouble-shooting.
