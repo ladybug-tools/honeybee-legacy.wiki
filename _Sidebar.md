@@ -9,7 +9,7 @@
 
 [Intro IV Energy+ Modeling Assumptions](Intro-IV-Energy-Modeling-Assumptions)
 
-[Intro V Conventions for reading this guide](Intro-V-Guide-Conventions)
+[Intro V Guide Conventions](Intro-V-Guide-Conventions)
 
 # Step-by-Step Guide
 
