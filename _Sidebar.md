@@ -25,8 +25,6 @@
 
 [Step 5 - Understand the results](Understand-the-results)
 
-[Step 6 - Try a new strategy](Try-a-new-strategy)
-
-[Step 7 - Iterating to improve design](Iterating-to-improve-design)
+[Step 6 - Iterating to improve design](Iterating-to-improve-design)
 
 [Contributing to this guide](Contributing-to-this-guide)
