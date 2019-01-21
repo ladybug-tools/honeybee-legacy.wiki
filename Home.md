@@ -4,7 +4,15 @@ This is a walk-through of creating energy models using Honeybee. It covers creat
 ## Overview of Honeybee Energy Modeling Workflow
 ![000_honeybee relation to other engines](https://user-images.githubusercontent.com/44324576/49177299-298df280-f34d-11e8-9f48-40bc1bac363c.jpg)
 
-It's important to make one distinction clear: Honeybee does not actually run simulations.  Honeybee is an interface that creates instructions for other software programs ('engines') to run simulations. As of Nov 2018 Honeybee has interfaces to five analysis engines: 1. Radiance for point-in-time lighting, 2. Daysim for lighting over time, 3. Energy+ for energy and resource consumption, 4. Open Studio for integration of Radiance and Energy+, and 5. Therm for conduction through construction models and condensation risk. For more information see Our Story on Ladybug.tools website (https://www.ladybug.tools/about.html).
+It's important to make one distinction clear: Honeybee does not actually run simulations.  Honeybee is an interface that creates instructions for other software programs ('engines') to run simulations. 
+As of Nov 2018 Honeybee has interfaces to five analysis engines: 
+- 1. Radiance for point-in-time lighting
+- 2. Daysim for lighting over time
+- 3. Energy+ for energy and resource consumption
+- 4. Open Studio for integration of Radiance and Energy+
+- 5. Therm for conduction through construction models and condensation risk. 
+
+For more information see Our Story on Ladybug.tools website (https://www.ladybug.tools/about.html).
 
 ### Energy Plus Simulation Engine
 This tutorial will deal primarily with the third engine, Energy +. Technically, we will be using Open Studio to send a simulation through Energy+, but the important thing to understand is that Energy+ creates an energy model that tracks the movement of heat in and out of 3D zones. Each zone represents a thermally distinct space. So, a building can be treated as a single zone, or it can be studied in more detail by treating each room as a separate zone. Honeybee has tools for creating these zones from geometry modeled in Rhino. Each zone is modeled as a closed 3D shape, and Honeybee has tools for assigning thickness and material properties to each surface of a zone. Windows and doors are treated as sub-elements which 'belong' to a particular surface of a zone.
