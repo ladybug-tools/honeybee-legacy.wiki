@@ -1,5 +1,22 @@
 This is a walk-through of creating energy models using Honeybee. It covers creating suitable geometry in Rhino, specifying the input properties and settings necessary for running an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. 
 
+## Common reasons for energy modeling include:
+1. Informing design 
+2. Forecasting energy use
+3. Creating convincing arguments for design ideas
+4. Building design intuition
+5. Sensitivity analysis
+6. Calculating payback periods for energy conservation measures (ECMs)
+7. Code compliance
+8. LEED BREAM or DGNB compliance
+
+This guide is sufficient for the first five goals, but the nuances necessary to calculate payback periods and create code-compliant models are beyond the scope of this tutorial. 
+
+## What results can I expect? 
+Energy modeling uses the first law of Thermodynamics, which states that Energy can never be created or destroyed, to track energy moving in and out of a building. Heat entering the building might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses might be the result of conduction through the envelope, cool air seeping through walls, and through deliberate ventilation. These are tallied in a balance sheet:
+
+![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
+
 ## Overview of Honeybee Energy Modeling Workflow
 ![000_honeybee relation to other engines](https://user-images.githubusercontent.com/44324576/49177299-298df280-f34d-11e8-9f48-40bc1bac363c.jpg)
 
@@ -17,22 +34,7 @@ Once we have used Honeybee to enter all the information we want to consider, we 
 ### Analyzing Results
 As we analyze these results, we will check them for reasonableness, and identify which factors are contributing most to the energy use of the building. Once the simulation and analysis are complete, we have established one complete feedback loop through which we can begin to alter to the design and test the impact of modifications on performance.
 
-## Common reasons for energy modeling include:
-1. Informing design 
-2. Forecasting energy use
-3. Creating convincing arguments for design ideas
-4. Building design intuition
-5. Sensitivity analysis
-6. Calculating payback periods for energy conservation measures (ECMs)
-7. Code compliance
-8. LEED BREAM or DGNB compliance
 
-This guide is sufficient for the first five goals, but the nuances necessary to calculate payback periods and create code-compliant models are beyond the scope of this tutorial. 
-
-## What results can I expect? 
-Energy modeling uses the first law of Thermodynamics, which states that Energy can never be created or destroyed, to track energy moving in and out of a building. Heat entering the building might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses might be the result of conduction through the envelope, cool air seeping through walls, and through deliberate ventilation. These are tallied in a balance sheet:
-
-![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
 
 ## What metrics are available?
 , the conduction through the walls, solar gains through the windows, occupancy schedules of people, energy consumption from lighting, operation schedules of internal equipment, and the resource consumption of heating, ventilation and air-conditioning (HVAC) equipment. 
