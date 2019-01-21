@@ -39,8 +39,4 @@ Boolean toggles warrant special attention because they are often used to trigger
 There are two versions of Honeybee at the moment, Honeybee Legacy and Honeybee Plus. The difference lies in the way that each handles data behind the scenes. Honeybee Plus [+] is a re-write of the original Honeybee Legacy that makes it more platform-agnostic, cloud-compatible, scalable and more flexible for development. For most users, the difference will not be apparent but it is an important distinction when trouble-shooting.
 
 ### For parametric studies:
-Always question the workflow before using it.
-Solve a 1D problem.
-Solve a 2d problem
-Exponentially more time for each dimension of a problem.
-If you want to time something, you need the average of 5.
+Always question the workflow before building it. Know when you are trying to solve a 1D problem versus a 2D problem. Remember that it takes exponentially more time for each dimension of a problem. If you want to estimate the time necessary for a series of calculations, you should take the average of a representative sample of several calculations rather than timing one and multiplying that out.
