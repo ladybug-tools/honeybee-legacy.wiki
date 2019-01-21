@@ -30,8 +30,10 @@ Energy modeling uses the first law of Thermodynamics, which states that Energy c
 
 ![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
 
-## What assumptions is this based on?
-, the conduction through the walls, solar gains through the windows, occupancy schedules of people, energy consumption from lighting, operation schedules of internal equipment, and the resource consumption of heating, ventilation and air-conditioning (HVAC) equipment. The simulation accounts for your specific geometry and the movement of the sun, but it does not provide levels of lighting inside the space. For daylighting simulations, refer to our guide to Honeybee for Daylighting. 
+## What metrics are available?
+, the conduction through the walls, solar gains through the windows, occupancy schedules of people, energy consumption from lighting, operation schedules of internal equipment, and the resource consumption of heating, ventilation and air-conditioning (HVAC) equipment. 
+
+The simulation accounts for your specific geometry and the movement of the sun, but it does not provide levels of lighting inside the space. For daylighting simulations, refer to our guide to Honeybee for Daylighting. 
 
 Section about thermal comfort and flawed measures. 
 
