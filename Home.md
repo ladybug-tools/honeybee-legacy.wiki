@@ -6,11 +6,11 @@ This is a walk-through of creating energy models using Honeybee. It covers creat
 
 It's important to make one distinction clear: Honeybee does not actually run simulations.  Honeybee is an interface that creates instructions for other software programs ('engines') to run simulations. 
 As of Nov 2018 Honeybee has interfaces to five analysis engines: 
-- 1. Radiance for point-in-time lighting
-- 2. Daysim for lighting over time
-- 3. Energy+ for energy and resource consumption
-- 4. Open Studio for integration of Radiance and Energy+
-- 5. Therm for conduction through construction models and condensation risk. 
+1. Radiance for point-in-time lighting
+2. Daysim for lighting over time
+3. Energy+ for energy and resource consumption
+4. Open Studio for integration of Radiance and Energy+
+5. Therm for conduction through construction models and condensation risk. 
 
 For more information see Our Story on Ladybug.tools website (https://www.ladybug.tools/about.html).
 
