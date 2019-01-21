@@ -1,5 +1,5 @@
 A few conventions for this guide:
--There are two versions of Honeybee at the moment, Honeybee Legacy and Honeybee Plus. The difference lies in the way that each handles data behind the scenes. Honeybee Plus [+] is a re-write of the original Honeybee Legacy that makes it more platform-agnostic, cloud-compatible, scalable and more flexible for development. For most users, the difference will not be apparent but it is an important distinction when trouble-shooting.
+- There are two versions of Honeybee at the moment, Honeybee Legacy and Honeybee Plus. The difference lies in the way that each handles data behind the scenes. Honeybee Plus [+] is a re-write of the original Honeybee Legacy that makes it more platform-agnostic, cloud-compatible, scalable and more flexible for development. For most users, the difference will not be apparent but it is an important distinction when trouble-shooting.
 - Each process will be broken into steps, grouped and labeled by step-number to be parallel with the example file.
 - All inputs for a process will be located on the left side of a step in the process.
 - All boolean toggles which trigger a large calculation will be marked with a red group, to distinguish them from boolean toggles which simply change settings.
