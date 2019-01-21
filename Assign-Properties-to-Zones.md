@@ -1,6 +1,6 @@
 ## Step 2.2 - Assigning Zone Default Properties
 
-Assignign Zone Default Properties is the first of several steps necessary for running a simulation. Here is an overveiw of the entire process, we are on Step 1. 
+Assigning Zone Default Properties is the first of several steps necessary for running a simulation. Here is an overveiw of the entire process, we are on Step 1. 
 ![s03_10_test](https://user-images.githubusercontent.com/44324576/49185698-d161eb00-f362-11e8-880d-533969b4536b.png)
 
 
