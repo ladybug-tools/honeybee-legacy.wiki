@@ -13,7 +13,7 @@
 
 # Step-by-Step Guide
 
-[Modeling Zone Geometry](Modeling-Zone-Geometry)
+[Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
 
 [Assign Properties to Zones](Assign-Properties-to-Zones)
 
