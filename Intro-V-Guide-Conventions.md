@@ -1,8 +1,0 @@
-A few conventions for this guide:
-- There are two versions of Honeybee at the moment, Honeybee Legacy and Honeybee Plus. The difference lies in the way that each handles data behind the scenes. Honeybee Plus [+] is a re-write of the original Honeybee Legacy that makes it more platform-agnostic, cloud-compatible, scalable and more flexible for development. For most users, the difference will not be apparent but it is an important distinction when trouble-shooting.
-- Each process will be broken into steps, grouped and labeled by step-number to be parallel with the example file.
-- All inputs for a process will be located on the left side of a step in the process.
-- All boolean toggles which trigger a large calculation will be marked with a red group, to distinguish them from boolean toggles which simply change settings.
-- Whenever possible, the script will read from top left to bottom right. 
-- We will be using the bifocals component, so it is possible for you to see both the icon of each component, and the generic component name labeled above.
-- To help you locate components, the first time we use a component, we will provide the Grasshopper tab name, section name or number, and component name separated by hyphens in parenthesis. For example (HoneyBee-00-Honeybee_Honeybee) would mean that you need to look in the HoneyBee tab, under section 00, and look for a component called Honeybee_Honeybee. As you become more confident, you can simply double-click in the canvas and type Honeybee_Honeybee, and select from the dynamic search list.
