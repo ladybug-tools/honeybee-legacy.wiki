@@ -14,10 +14,11 @@ We will be using the bifocals component, so it is possible for you to see both t
 Whenever possible, we write scripts that read from top left to bottom right. If it is necessary to create more space for inserting a large step into an existing script, hold down alt and left-click to insert more space into the canvas. 
 
 ### Interface Shortcuts and Keyboard
+Here are a few keyboard shortcuts which come in handy, more available here: https://www.grasshopper3d.com/forum/topics/what-hotkeys-and-shortcuts-are-available-in-grasshopper
 - Type '//' for creating a panel
 - Hold shift to add multiple wires to the same terminal
 - Hold control to remove a wire from a specific terminal
-- Hold Alt 
+- 
 
 ### Common Data-Entry Mistakes
 - Panels have two forms of data, strings and multi-line data. If you wish to create a mannually-entered list using a panel, you must change the data-type to Multi-line data. Simply right-click the component and press multi-line data to make this change.
