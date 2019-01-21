@@ -40,6 +40,6 @@ The most frequently used result is the Energy Balance Diagram, which tracks ener
 ![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
 
 ### Note on daylighting
-Energy + based simulations do account for specific geometry, and for the movement of the sun. However, if you are interested in daylighting simulations that return specific lighting levels then you are in the wrong place. These can also be run using Honeybee, however those calculations require the Radiance ray-tracing engine. There are plans for a wiki guide to daylighting, but as of Jan 2019 it has not been written.
+Energy + based simulations do account for specific geometry, and for the movement of the sun. However, if you are interested in daylighting simulations that return specific lighting levels then you are in the wrong place. These simulations can also be run using Honeybee, however those calculations require the Radiance ray-tracing engine and are not covered in this guide. There are plans for a wiki guide to daylighting, but as of Jan 2019 it has not yet been written.
 
 
