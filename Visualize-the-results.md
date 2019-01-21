@@ -1,5 +1,5 @@
 ## Step 5. Creating an Energy Balance Diagram
-Energy modeling uses the first law of Thermodynamics, which states that Energy can never be created or destroyed, to track energy moving in and out of a building. Heat entering the building might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses might be the result of conduction through the envelope, cool air seeping through walls, and through deliberate ventilation. These are tallied in a balance sheet:
+Energy modeling uses the first law of Thermodynamics, which states that Energy can never be created or destroyed, to track energy moving in and out of a building. Heat entering the building might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses might be the result of conduction through the envelope, cool air seeping through walls, and through deliberate ventilation. These are tallied in an Energy Balance Diagram like this one:
 
 ![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
 
