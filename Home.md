@@ -5,16 +5,16 @@ This is a walk-through of creating energy models using Honeybee. It covers creat
 
 It's important to make one distinction clear: Honeybee does not actually run simulations.  Honeybee is an interface that creates instructions for other software programs ('engines') to run simulations. As of Nov 2018 Honeybee has interfaces to five analysis engines: 1. Radiance for point-in-time lighting, 2. Daysim for lighting over time, 3. Energy+ for energy and resource consumption, 4. Open Studio for integration of Radiance and Energy+, and 5. Therm for conduction through construction models and condensation risk. For more information see Our Story on Ladybug.tools website (https://www.ladybug.tools/about.html).
 
-# Energy + Engine
+### Energy + Engine
 This tutorial will deal primarily with the third engine, Energy +. Technically, we will be using Open Studio to send a simulation through Energy+, but the important thing to understand is that Energy+ creates an energy model that tracks the movement of heat in and out of 3D zones. Each zone represents a thermally distinct space. So, a building can be treated as a single zone, or it can be studied in more detail by treating each room as a separate zone. Honeybee has tools for creating these zones from geometry modeled in Rhino. Each zone is modeled as a closed 3D shape, and Honeybee has tools for assigning thickness and material properties to each surface of a zone. Windows and doors are treated as sub-elements which 'belong' to a particular surface of a zone.
 
-# Zones and Geometry
+### Zones and Geometry
 These zones are the unit of analysis. To track the heat moving in and out of each zone over a period of time (i.e. an entire year), the simulation will run in time-steps (i.e. 10-minute intervals). As we set up the simulation, we will assign characteristics to each of these time steps. For example, we can refer to climate data for simulating conditions outside the zone, like outdoor hourly air temperature. We can also simulate conditions inside the zone using inputs like occupancy schedules or equipment schedules. We will also specify how equipment will respond to these interior and exterior conditions, by for example specifying thermostat set points.
 
-#Simulation 
+### Simulation 
 Once we have used Honeybee to enter all the information we want to consider, we will instruct Honeybee to 'run' the simulation. At this point, Honeybee sends the inputs described above as a set of instructions to Open Studio, which forwards instructions to the Energy+ simulation engine. The simulation engine will then run through each time-step of the specified period, and and return the raw output calculations to Honeybee. Honeybee has tools to analyze these results. For example it can retreive specific metrics, visualize the energy balance of each zone, compare zones to each other, and aggregate results from several zones.
 
-# Results
+### Results
 As we analyze these results, we will check them for reasonableness, and identify which factors are contributing most to the energy use of the building. Once the simulation and analysis are complete, we have established one complete feedback loop through which we can begin to alter to the design and test the impact of modificaitons on performance.
 
 ## Common reasons for energy modeling include:
