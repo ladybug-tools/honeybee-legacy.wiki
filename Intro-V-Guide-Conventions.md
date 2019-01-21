@@ -1,5 +1,5 @@
 A few conventions for this guide:
-- Each step of the process will be grouped and labeled as such.
+- Each process will be broken into steps, grouped and labeled by step-number to be parallel with the example file.
 - All inputs for a process will be located on the left side of a step in the process.
 - All boolean toggles which trigger a large calculation will be marked with a red group, to distinguish them from boolean toggles which simply change settings.
 - Whenever possible, the script will read from top left to bottom right. 
