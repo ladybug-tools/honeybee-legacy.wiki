@@ -1,8 +1,5 @@
 The flexibility that grasshopper affords is absolutely beautiful, but it can also become a nightmare. Throughout this guide, we have developed conventions and points of hygiene for making code easy to interpret, and therefore easy to use and easy to share with your colleagues/community. The following topics are listed from the most fundamental to the most nuanced. Start reading at the top of the list until you don't understand what we're talking about, then go practice and you can come back to pick up where you left off once you've learned more. Happy coding.
 
-### Bifocals
-We will be using the bifocals component, so it is possible for you to see both the icon and the name of each component. The bifocals component is available on food4Rhino. 
-
 ### Write from Left to Right
 Whenever possible, we write scripts that read from top left to bottom right. If it is necessary to create more space for inserting a large step into an existing script, hold down alt and left-click to insert more space into the canvas. 
 
