@@ -18,16 +18,6 @@ Once we have used Honeybee to enter all the information we want to consider, we 
 ### Analyzing Results
 As we analyze these results, we will check them for reasonableness, and identify which factors are contributing most to the energy use of the building. Once the simulation and analysis are complete, we have established one complete feedback loop through which we can begin to alter the design and test the impact of modifications on performance.
 
-## What results can I expect? 
-It depends. There are many metrics that can be drawn from energy simulations, each targeted at assessing a particular aspect of the building's performance.
-![list of metrics](https://user-images.githubusercontent.com/44324576/51490305-2e01e500-1dab-11e9-924c-90c3c64b662b.png)
-
-The most frequently used result is the Energy Balance Diagram, which tracks energy moving into and out of a building. This is fundamental to the first law of Thermodynamics, which states that Energy can never be created or destroyed. Heat entering the building might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses might be the result of conduction through the envelope, cool air seeping through walls, and through deliberate ventilation. These are tallied in a balance sheet:
-
-![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
-
-An important note on daylighting: The simulation accounts for your specific geometry and the movement of the sun, but if you are interested in daylighting simumulations you are in the wrong place as energy simulations do not provide levels of lighting inside the space. For daylighting simulations, refer to our guide to Honeybee for Daylighting.
-
 ## Why create an energy model at all?
 1. Informing design 
 2. Forecasting energy use
@@ -39,6 +29,17 @@ An important note on daylighting: The simulation accounts for your specific geom
 8. LEED BREAM or DGNB compliance
 
 This guide is sufficient for the first five goals, but the nuances necessary to calculate payback periods and create code-compliant models are beyond the scope of this tutorial. 
+
+## What results can I expect? 
+It depends. There are many metrics that can be drawn from energy simulations, each targeted at assessing a particular aspect of the building's performance.
+
+![list of metrics](https://user-images.githubusercontent.com/44324576/51490305-2e01e500-1dab-11e9-924c-90c3c64b662b.png)
+
+The most frequently used result is the Energy Balance Diagram, which tracks energy moving into and out of a building. This is fundamental to the first law of Thermodynamics, which states that Energy can never be created or destroyed. Heat entering the building might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses might be the result of conduction through the envelope, cool air seeping through walls, and through deliberate ventilation. These are tallied in a balance sheet:
+
+![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
+
+# Note on daylighting: The simulation accounts for your specific geometry and the movement of the sun, but if you are interested in daylighting simulations that return specific lighting levels, ten you are in the wrong place. Daylighting simulations require Radiance ray-tracing. They can be run using Honeybee, in the future, there will be a guide to Honeybee for Daylighting.
 
 
 
