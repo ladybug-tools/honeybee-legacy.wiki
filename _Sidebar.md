@@ -15,18 +15,18 @@
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
 
-[Assign Properties to Zones](Assign-Properties-to-Zones)
+[Step 1 - Assign Properties to Zones](Assign-Properties-to-Zones)
 
-[Assign a Local Climate](Assign-a-Local-Climate)
+[Step 2 - Assign a Local Climate](Assign-a-Local-Climate)
 
-[Run the model](Run-the-model)
+[Step 3 - Run the model](Run-the-model)
 
-[Load the results](Load-the-results)
+[Step 4 - Load the results](Load-the-results)
 
-[Understand the results](Understand-the-results)
+[Step 5 - Understand the results](Understand-the-results)
 
-[Try a new strategy](Try-a-new-strategy)
+[Step 6 - Try a new strategy](Try-a-new-strategy)
 
-[Iterating to improve design](Iterating-to-improve-design)
+[Step 7 - Iterating to improve design](Iterating-to-improve-design)
 
 [Contributing to this guide](Contributing-to-this-guide)
