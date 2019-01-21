@@ -21,7 +21,7 @@
 
 [Step 3 - Run the model](Run-the-model)
 
-[Step 4 - Visualize the results](Visualize the results)
+[Step 4 - Visualize the results](Visualize-the-results)
 
 [Step 5 - Understand the results](Understand-the-results)
 
