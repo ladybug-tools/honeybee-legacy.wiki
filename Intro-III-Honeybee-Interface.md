@@ -21,6 +21,13 @@ Section 12 components update Honeybee, and Section 13 components are experimenta
 As an example of how these groupings work, take the current tutorial on single-zone energy simulations through Energy+. It only uses components from Primary Section 00, the Energy Sections 05, 06, 07, 08, 09, 10, and Update Section 12. It does not use any components from sections 02-04 on daylighting, or Section 11 on THERM.
 ![s03_09_interface_energy simulation](https://user-images.githubusercontent.com/44324576/49173591-76b99680-f344-11e8-8a88-550f37222797.png)
 
+### Locating Components
+To help you locate components, we will refer to them using the Grasshopper tab name, section name or number, and component name separated by hyphens in parenthesis. For example (HoneyBee-00-Honeybee_Honeybee) would mean that you need to look in the HoneyBee tab, under section 00, and look for a component called Honeybee_Honeybee. As you become more confident, you can simply double-click in the canvas and type Honeybee_Honeybee, and select from the dynamic search list.
+
+For components outside Ladybug and Honeybee, you can also hold ctrl + alt at the same time to go into info mode, which shows the menu location of components already on the canvas. Unfortunately, for Ladybug and Honeybee, this will only point to the Python component. A work-around for this is to double-click on a Ladybug or Honeybee component itself, and look for a line that starts with "ghenv.Component.SubCategory =" which will be followed with something like "07 | Energy | Schedule". This functions as an address, so in this case we know that the component is located in tab 7 on Energy, and is called Schedule.
+
+You can also double-click in the Grasshopper canvas and begin typing the name of a component to search through all of Grasshoppers Tabs. All Honeybee and Ladybug components start with either 'Honeybee' or 'Ladybug', so starting with one of those keywords is a way to search only within our plugins.
+
 ## Creating a Honeybee Definition
 
 The first step for creating any Honeybee script is _always_ to place the Honeybee component on the grasshopper canvas. This is important because this component contains several internal libraries that are necessary for nearly all other Honeybee components to function. Unlike most grasshopper scripts, it is not necessary to connect a wire beteween the Honeybee component and other components, simply placing it in the Grasshopper canvas activates the libraries. It is located on the 0 Honeybee | Honeybee tab, and dragging the Honeybee component onto the canvas is known as 'letting Honeybee fly'.
