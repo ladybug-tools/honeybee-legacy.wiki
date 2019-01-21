@@ -11,7 +11,7 @@
 
 [Intro V Guide Conventions](Intro-V-Guide-Conventions)
 
-# Single-Zone Energy Model Step-By-Step
+# Single Zone Model Step-By-Step
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
 
