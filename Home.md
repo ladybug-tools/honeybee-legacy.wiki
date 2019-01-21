@@ -26,7 +26,7 @@ Once we have used Honeybee to enter all the information we want to consider, we 
 ### Analyzing Results
 As we analyze these results, we will check them for reasonableness, and identify which factors are contributing most to the energy use of the building. Once the simulation and analysis are complete, we have established one complete feedback loop through which we can begin to alter the design and test the impact of modifications on performance.
 
-## Why create an energy model at all?
+### Why create an energy model at all?
 1. Informing design 
 2. Forecasting energy use
 3. Creating convincing arguments for design ideas
@@ -38,7 +38,7 @@ As we analyze these results, we will check them for reasonableness, and identify
 
 This guide is sufficient for the first five goals, but the nuances necessary to calculate payback periods and create code-compliant models are beyond the scope of this tutorial. 
 
-## What results can I expect? 
+### What results can I expect? 
 It depends. There are many metrics that can be drawn from energy simulations, each targeted at assessing a particular aspect of the building's performance.
 
 ![list of metrics](https://user-images.githubusercontent.com/44324576/51490305-2e01e500-1dab-11e9-924c-90c3c64b662b.png)
