@@ -1,4 +1,4 @@
-The Energy+ simulation engine has established conventions for creating zone geometry. This section shows how to describe a single-family house using a single zone, and how to describe the same house with a more nuanced multiple zone method. The first section focuses on creating zone geometry, and there are additional notes at the end which are required reading for creating multiple-zone models.
+The Energy+ simulation engine has existing established conventions for creating zone geometry. This section shows how to describe a single-family house using a single zone, and how to describe the same house with a more nuanced multiple zone method. The first section focuses on creating zone geometry, and the following section contains additional notes which are required reading for creating multiple-zone models.
 
 1.01 Here is the example project we will analyze:
 ![00_axo](https://user-images.githubusercontent.com/44324576/48569753-de162600-e902-11e8-9be4-cc85de7eee54.jpg)
