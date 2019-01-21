@@ -1,12 +1,3 @@
-## 2. Assign Zone Default Properties
-The next step is assign properties to the geometry we have drawn, which will be our entry into both Grasshopper and Honeybee.It is beyond the scope of this guide to teach Grasshopper, but we wanted to offer a breif introduction for those who have knowledge of Rhino and are interested in Ladybug and Honeybee. Advanced users may want to skip ahead:
-
- - Step 2.00 is for those who have never used Grasshopper before. It offers a didactic example of the Grasshopper interface that will help for getting started in Honeybee.
-- Step 2.30 is an entry-point for those who know Grasshopper, but are new to Honeybee.
-- Step 2.40 is for those who know how to set up a Honeybee definition, and want to skip directly to assigning Zone Default Properties.
-
-
-
 ## Step 2.2 - Assigning Zone Default Properties
 
 Assignign Zone Default Properties is the first of several steps necessary for running a simulation. Here is an overveiw of the entire process, we are on Step 1. 
