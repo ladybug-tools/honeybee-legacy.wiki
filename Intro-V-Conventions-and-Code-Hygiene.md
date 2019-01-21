@@ -18,7 +18,6 @@ Here are a few keyboard shortcuts which come in handy, more available here: http
 - Type '//' for creating a panel
 - Hold shift to add multiple wires to the same terminal
 - Hold control to remove a wire from a specific terminal
-- 
 
 ### Common Data-Entry Mistakes
 - Panels have two forms of data, strings and multi-line data. If you wish to create a mannually-entered list using a panel, you must change the data-type to Multi-line data. Simply right-click the component and press multi-line data to make this change.
