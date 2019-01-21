@@ -3,7 +3,7 @@ Energy modeling uses the first law of Thermodynamics, which states that Energy c
 
 ![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
 
-Beginning with the result file from Step 4, we want to visualize the output into an Energy Balance Diagram.
+We will now run through the process of visualizing the output data into an Energy Balance Diagram like the one above. Beginning with the result file from Step 4.
 ![energy balance diagram_0000_step 0](https://user-images.githubusercontent.com/44324576/49261762-d8145f00-f443-11e8-975a-008cede152bb.jpg)
 
 The result file is a huge comma separated values document, so we use a Honeybee-10-Honeybee_Read EP Results component to separate out each of the simulation results we are interested in visualizing.
