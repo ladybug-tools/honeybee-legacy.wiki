@@ -1,4 +1,4 @@
-The flexibility that grasshopper affords is absolutely beautiful, but it can also become a nightmare. Throughout this guide, we have developed conventions and points of hygiene for making code easy to interpret, and therefore easy to use and easy to share with your colleagues/community. The following topics are listed from the most fundamental to the most nuanced. Start reading at the top of the list until you don't understand what we're talking about, then go practice and you can come back once you've learned more to pick up where you left off. Happy coding.
+The flexibility that grasshopper affords is absolutely beautiful, but it can also become a nightmare. Throughout this guide, we have developed conventions and points of hygiene for making code easy to interpret, and therefore easy to use and easy to share with your colleagues/community. The following topics are listed from the most fundamental to the most nuanced. Start reading at the top of the list until you don't understand what we're talking about, then go practice and you can come back to pick up where you left off once you've learned more. Happy coding.
 
 ### Locating Components
 To help you locate components, we will refer to them using the Grasshopper tab name, section name or number, and component name separated by hyphens in parenthesis. For example (HoneyBee-00-Honeybee_Honeybee) would mean that you need to look in the HoneyBee tab, under section 00, and look for a component called Honeybee_Honeybee. As you become more confident, you can simply double-click in the canvas and type Honeybee_Honeybee, and select from the dynamic search list.
@@ -9,6 +9,9 @@ For components outside Ladybug and Honeybee, you can also hold ctrl + alt at the
 
 ### Bifocals
 We will be using the bifocals component, so it is possible for you to see both the icon and the name of each component. The bifocals component is available on food4Rhino. 
+
+### Write from Left to Right
+Whenever possible, we write scripts that read from top left to bottom right. If it is necessary to create more space for inserting a large step into an existing script, hold down alt and left-click to insert more space into the canvas. 
 
 ### Interface Shortcuts and Keyboard
 - Type '//' for creating a panel
@@ -25,9 +28,6 @@ When creating a script remember that you are telling a story. Make it so that so
 
 ### Inputs should be entered once 
 If you have to enter a value twice in order to change an input, the script will become difficult to use. For example, lets say you want to measure the average number of daylight hours over your analysis period. If your analysis period is an entire year, you would be taking an average over 8760 days. If your analysis period is only a month, you would be taking an average over just 30 days. Write your code so that the length of the period dynamically updates, so that you don't mistakenly calculate an impossibly small monthly average because you didn't update the code to divide by 30 instead of 8760. This can be done automatically using either the original input, or a list-length component. Your code will be very difficult to use if someone must type in multiple values in order to change one input.
-
-### Write from Left to Right
-Whenever possible, we write scripts that read from top left to bottom right. If it is necessary to create more space for inserting a large step into an existing script, hold down alt and left-click to insert more space into the canvas. 
 
 ### Break the process down into steps
 This guide will grouped components into distinct steps. Steps will be labeled and every effort is made to keep the guide in parallel with the example file. All inputs for a process will be located on the left side of a step in the process, and outputs will be located on the right.
