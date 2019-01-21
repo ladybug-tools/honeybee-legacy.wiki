@@ -11,6 +11,8 @@
 
 [Intro V Guide Conventions](Intro-V-Guide-Conventions)
 
+[Intro VI Contributing to this guide](Contributing-to-this-guide)
+
 # Single Zone Model Step-By-Step
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
@@ -27,4 +29,6 @@
 
 [Step 6 - Iterating to improve design](Iterating-to-improve-design)
 
-[Contributing to this guide](Contributing-to-this-guide)
+# Multi-Zone Model Step-By-Step
+
+[Multi-Zone Model Outline](Multi-Zone-Model-Outline)
