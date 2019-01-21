@@ -3,20 +3,9 @@
 Assigning Zone Default Properties is the first of several steps necessary for running a simulation. Here is an overveiw of the entire process, we are on Step 1. 
 ![s03_10_test](https://user-images.githubusercontent.com/44324576/49185698-d161eb00-f362-11e8-880d-533969b4536b.png)
 
-
-A few conventions for this guide:
-- Each step of the process will be grouped and labeled as such.
-- All inputs for a process will be located on the left side of a step in the process.
-- All boolean toggles which trigger a large calculation will be marked with a red group, to distinguish them from boolean toggles which simply change settings.
-- Whenever possible, the script will read from top left to bottom right. 
-- We will be using the bifocals component, so it is possible for you to see both the icon of each component, and the generic component name labeled above.
-- To help you locate components, the first time we use a component, we will provide the Grasshopper tab name, section name or number, and component name separated by hyphens in parenthesis. For example (HoneyBee-00-Honeybee_Honeybee) would mean that you need to look in the HoneyBee tab, under section 00, and look for a component called Honeybee_Honeybee. As you become more confident, you can simply double-click in the canvas and type Honeybee_Honeybee, and select from the dynamic search list.
-
-
 Here is an preview of the script for creating Honeybee Zones with default settings:
 ![step 1](https://user-images.githubusercontent.com/44324576/49185982-885e6680-f363-11e8-879c-2dffd142e802.png)
 First we create the Honeybee zones with default properties from the zone masses, and then we apply the windows as children to those zones.
-
 
 First we create a geometry component, and label it House Zone. We then place the zone geometry constructed according to the guidelines in Step 1 into this component. 
 ![s03_10_assign default zones__0000_step 1](https://user-images.githubusercontent.com/44324576/49189563-1e4bbe80-f36f-11e8-8537-193ce899aa3a.jpg)
