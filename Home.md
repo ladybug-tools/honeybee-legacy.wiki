@@ -1,23 +1,32 @@
-This is a walk-through for creating energy models using Honeybee. It covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. 
+This is a walk-through for creating energy models using Honeybee. The guide covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. Honeybee uses components from Ladybug, which is another open-source plugin for Grasshopper designed for importing climate data, visualizing the data, and performing geometric analysis. The relationship is described in the diagram below: 
+
+![depth of analysis](https://user-images.githubusercontent.com/44324576/51539319-f8fd9d00-1e53-11e9-9c01-f9bb2fdcd271.png)
+
+
+Both Honeybee and Ladybug are necessary for following this guide, but it is not necessary to read the guides on Ladybug before proceeding. Minimum knowledge of Ladybug is covered here. 
+If you are only interested in geometric analysis though, then Ladybug may be sufficient. For example, Ladybug can calculate the direction of sunlight at any given time, and even the number of hours of direct sunlight shining on a given piece of geometry over a year. However, Honeybee is necessary for raytracing calculations of diffuse daylight, accounting for the resulting heat gains, simulating temperatures, or estimating total energy consumption.
 
 
 ## Overview of Honeybee Energy Modeling Workflow
 ![000_honeybee relation to other engines](https://user-images.githubusercontent.com/44324576/49177299-298df280-f34d-11e8-9f48-40bc1bac363c.jpg)
 
-It's important to make one distinction clear: Honeybee does not actually run simulations.  Honeybee is an interface that creates instructions for other software programs ('engines') to run simulations. 
+It's important to make one distinction clear: Honeybee does not actually run simulations.  Honeybee is an interface that creates instructions for other software programs ('engines') to run simulations.
 As of Nov 2018 Honeybee has interfaces to five analysis engines: 
 1. Radiance for point-in-time lighting
-2. Daysim for lighting over time
-3. Energy+ for energy and resource consumption
+2. Daysim (which uses Radiance) for lighting over time
+3. Energy+ for heat, electrical and fuel resource modeling
 4. Open Studio for integration of Radiance and Energy+
-5. Therm for conduction through construction models and condensation risk. 
+5. Therm for conduction through construction models and condensation risk
 
 For more information see Our Story on Ladybug.tools website (https://www.ladybug.tools/about.html).
 
 ### Energy Plus Simulation Engine
-This tutorial will deal primarily with the third engine, Energy +. Technically, we will be using Open Studio to send a simulation through Energy+, but the important thing to understand is that Energy+ creates an energy model that tracks the movement of heat in and out of 3D zones. Each zone represents a thermally distinct space. So, a building can be treated as a single zone, or it can be studied in more detail by treating each room as a separate zone. Honeybee has tools for creating these zones from geometry modeled in Rhino. Each zone is modeled as a closed 3D shape, and Honeybee has tools for assigning thickness and material properties to each surface of a zone. Windows and doors are treated as sub-elements which 'belong' to a particular surface of a zone.
+This tutorial will deal primarily with the third engine, Energy +. Technically, we will be using Open Studio to send a simulation through Energy+, but the important thing to understand is that Energy+ creates an energy model that tracks the movement of heat in and out of a building. The Energy Plus simulation engine is an immense collection of work by 
 
 ### Thermal Zones
+
+Buildings are described using 3D zones. Each zone represents a thermally distinct space. So, a building can be treated as a single zone, or it can be studied in more detail by treating each room as a separate zone. Honeybee has tools for creating these zones from geometry modeled in Rhino. Each zone is modeled as a closed 3D shape, and Honeybee has tools for assigning thickness and material properties to each surface of a zone. Windows and doors are treated as sub-elements which 'belong' to a particular surface of a zone.
+
 Zones are the unit of analysis. To track the heat moving in and out of each zone over a period of time (i.e. an entire year), the simulation will run in time-steps (i.e. 10-minute intervals). As we set up the simulation, we will assign characteristics to each of these time steps. For example, we can refer to climate data for simulating conditions outside the zone, like outdoor hourly air temperature. We can also simulate conditions inside the zone using inputs like occupancy schedules or equipment schedules. We will also specify how equipment will respond to these interior and exterior conditions, by for example specifying thermostat set points.
 
 ### Simulation Calculations
