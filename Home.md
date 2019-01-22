@@ -1,4 +1,4 @@
-This is a walk-through of creating energy models using Honeybee. It covers creating suitable geometry in Rhino, specifying the input properties and settings necessary for running an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. 
+This is a walk-through for creating energy models using Honeybee. It covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. 
 
 
 ## Overview of Honeybee Energy Modeling Workflow
