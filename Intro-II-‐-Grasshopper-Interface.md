@@ -35,8 +35,6 @@ _Note: Every piece of geometry in Rhino is created with a unique ID, visible in 
 ![211a_rhino](https://user-images.githubusercontent.com/44324576/49116789-f856e900-f29e-11e8-847c-d3ff4850338c.JPG)
 _Note 1: If a point in Rhino was already selected at the time you clicked 'Set One Point', Rhino may automatically choose that point and instantly return you to the Grasshopper canvas. Either way, the Start Point component should turn from orange to grey, indicating it is properly collecting data._
 
-_Note 2: This red 'x' is only a preview of the Grasshopper geometry, it has not been recorded and will disappear when Grasshopper is closed. The reason for this behavior is to keep Grasshopper running fast, if all the geometry generated had to be recorded into Rhino the script would run very slowly._
-
 **ii.09** Next, repeat these steps for the End Point. Re-name the second point component to 'End Point'.
 ![213_grasshopper](https://user-images.githubusercontent.com/44324576/49116791-f9881600-f29e-11e8-8b84-a2a50190bffc.JPG)
 
@@ -55,7 +53,7 @@ _Note 2: This red 'x' is only a preview of the Grasshopper geometry, it has not 
 **ii.14** Make the second connection between the End Point and the Line component.
 ![218_grasshopper](https://user-images.githubusercontent.com/44324576/49116797-fab94300-f29e-11e8-91a6-302beaa6a4d6.JPG)
 
-**ii.15** A red line should now appear between the two points in Rhino. This is only a preview, you will not be able to select the line in Rhino.
+**ii.15** A red line should now appear between the two points in Rhino. This is only a preview, you will not be able to select the line in Rhino. Note also that this line has not been recorded in Rhino and it will disappear when Grasshopper is closed. The reason for this behavior is to keep Grasshopper running fast, if all the geometry generated had to be recorded into Rhino the script would run very slowly._
 ![219_grasshopper](https://user-images.githubusercontent.com/44324576/49116800-fab94300-f29e-11e8-8a79-568a0be092f5.JPG)
 
 **ii.16** Thus far, we have simply reproduced a line in Rhino as a line in Grasshopper. However, this script for creating a line between two points can be modified to create multiple lines between multiple points. Draw six additional points in Rhino.
@@ -82,7 +80,7 @@ _Note 2: This red 'x' is only a preview of the Grasshopper geometry, it has not 
 **ii.23** Observe that this results in four lines from the Line component.
 ![226_grasshopper](https://user-images.githubusercontent.com/44324576/49116811-fd1b9d00-f29e-11e8-9273-7df137475017.JPG)
 
-**ii.24** If we want to transfer these four lines back into Rhino, go to the Grasshopper Canvas, right-click on the Line component, and select Bake. This will create four line objects in the active layer of Rhino.
+**ii.24** If we want to transfer these four lines back into Rhino, go to the Grasshopper Canvas, right-click on the Line component, and select Bake. This will record the lines by creating four line objects in the active layer of Rhino.
 ![227_grasshopper](https://user-images.githubusercontent.com/44324576/49119770-065e3700-f2aa-11e8-9c0f-d1388198ab2b.JPG)
 
 **ii.25** The grasshopper preview can be turned on and off using these controls. The half green icon is particularly useful, because it will preview only comonents you have selected in the Grasshopper canvas. This is a good tool for checking that you referenced the geometry you intended to, and for quickly identifying problems or unexpected behavior.
