@@ -1,10 +1,12 @@
-This is a walk-through for creating energy models using Honeybee. The guide covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. Honeybee uses components from Ladybug, which is another open-source plugin for Grasshopper designed for importing climate data, visualizing the data, and performing geometric analysis. The relationship is described in the diagram below: 
+This is a walk-through for creating energy models using Honeybee. The guide covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. Honeybee uses components from Ladybug, which is another open-source plugin for Grasshopper designed for importing climate data, visualizing the data, and performing geometric analysis. 
+
+The relationship between Rhino, Grasshopper, Ladybug, Honeybee and the simulation engines Honeybee communicates with is described in the diagram below. Ladybug is the simpler tool to use, and it provides many tools valuable to the early design phases. Honeybee makes it possible to delve much deeper and provide more nuanced analysis.
 
 ![depth of analysis](https://user-images.githubusercontent.com/44324576/51539319-f8fd9d00-1e53-11e9-9c01-f9bb2fdcd271.png)
 
 
 Both Honeybee and Ladybug are necessary for following this guide, but it is not necessary to read the guides on Ladybug before proceeding. Minimum knowledge of Ladybug is covered here. 
-If you are only interested in geometric analysis though, then Ladybug may be sufficient. For example, Ladybug can calculate the direction of sunlight at any given time, and even the number of hours of direct sunlight shining on a given piece of geometry over a year. However, Honeybee is necessary for raytracing calculations of diffuse daylight, accounting for the resulting heat gains, simulating temperatures, or estimating total energy consumption.
+If you are only interested in geometric analysis, Ladybug may be sufficient. For example, Ladybug can calculate the direction of sunlight at any given time, and even the number of hours of direct sunlight shining on a given piece of geometry over a year. However, Honeybee is necessary for anything that requires accounting for materials, like raytracing calculations of diffuse daylight, accounting for the resulting heat gains, simulating temperatures, or estimating total energy consumption.
 
 
 ## Overview of Honeybee Energy Modeling Workflow
@@ -58,5 +60,3 @@ The most frequently used result is the Energy Balance Diagram, which tracks ener
 
 ### Note on daylighting
 Energy + based simulations do account for specific geometry, and for the movement of the sun. However, if you are interested in daylighting simulations that return specific lighting levels then you are in the wrong place. These simulations can also be run using Honeybee, however those calculations require the Radiance ray-tracing engine and are not covered in this guide. There are plans for a wiki guide to daylighting, but as of Jan 2019 it has not yet been written.
-
-
