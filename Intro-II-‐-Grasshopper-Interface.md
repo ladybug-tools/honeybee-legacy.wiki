@@ -31,7 +31,7 @@ _Note: Every piece of geometry in Rhino is created with a unique ID, visible in 
 **ii.07** Then, open the Grasshopper canvas and right-click the middle of the Start Point component. Select 'Set One Point'.
 ![211_grasshopper](https://user-images.githubusercontent.com/44324576/49116788-f856e900-f29e-11e8-8693-37a53400b0e8.JPG)
 
-**ii.08** This will bring up the Rhino interface, where you select one of the points you just drew. Grasshopper points appear as a red 'x' in Rhino by default.
+**ii.08** This will bring up the Rhino interface, where you select one of the points you just drew. Grasshopper points appear as a red 'x' in Rhino by default. Note that this red 'x' is only a preview of the Grasshopper geometry, it has not been recorded and will disappear when Grasshopper is closed. The reason for this behavior is to keep Grasshopper running fast, if all the geometry generated had to be recorded into Rhino the script would run very slowly.
 ![211a_rhino](https://user-images.githubusercontent.com/44324576/49116789-f856e900-f29e-11e8-847c-d3ff4850338c.JPG)
 _Note 1: If a point in Rhino was already selected at the time you clicked 'Set One Point', Rhino may automatically choose that point and instantly return you to the Grasshopper canvas. Either way, the Start Point component should turn from orange to grey, indicating it is properly collecting data._
 
