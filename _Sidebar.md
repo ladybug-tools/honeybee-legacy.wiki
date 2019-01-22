@@ -3,7 +3,7 @@
 
 [Intro I Installing Honeybee](Intro-I-Installing-Honeybee)
 
-[Intro II Grasshopper Interface](Intro-II-Grasshopper-Interface)
+[Intro II - Grasshopper Interface](Intro-II-Grasshopper-Interface)
 
 [Intro III Honeybee Interface](Intro-III-Honeybee-Interface)
 
