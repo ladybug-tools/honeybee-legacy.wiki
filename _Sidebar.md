@@ -5,13 +5,13 @@
 
 [Intro II - Grasshopper Interface](Intro-II-Grasshopper-Interface)
 
-[Intro III Honeybee Interface](Intro-III-Honeybee-Interface)
+[Intro III - Honeybee Interface](Intro-III-Honeybee-Interface)
 
-[Intro IV Energy+ Modeling Assumptions](Intro-IV-Energy-Modeling-Assumptions)
+[Intro IV - Energy+ Modeling Assumptions](Intro-IV-Energy-Modeling-Assumptions)
 
-[Intro V Conventions and Code Hygiene](Intro-V-Conventions-and-Code-Hygiene)
+[Intro V - Conventions and Code Hygiene](Intro-V-Conventions-and-Code-Hygiene)
 
-[Intro VI Contributing to this guide](Contributing-to-this-guide)
+[Intro VI - Contributing to this guide](Contributing-to-this-guide)
 
 # Single Zone Model Step-By-Step
 
