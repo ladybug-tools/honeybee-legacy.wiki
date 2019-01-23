@@ -25,10 +25,6 @@ The Energy+ simulation engine has existing established conventions for creating 
 
 
 ## Requirements for Multiple-Zone Analysis:
-
-https://discourse.ladybug.tools/t/energy-modeling-of-a-cylindrical-tall-building-with-diagrid-structural-thermal-mass/1218
-Notes on curved geometry here
-
 **0.08** Neighboring zones must also have identical surface areas. This creates a problem for three areas of our example. In the image below, examine 1) the wall of zone 5 shared with zone 1 and zone 2, 2) the wall of zone 3 shared with zone 5 and zone 4, 3) the wall of zone 5 shared with zone 6 and zone 7.
 ![09_parallelintro](https://user-images.githubusercontent.com/44324576/48578327-a23a8b00-e919-11e8-987e-8231ff0f23f9.jpg)
 
