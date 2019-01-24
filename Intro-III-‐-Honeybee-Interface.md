@@ -75,7 +75,7 @@ _Tip on panels: We will use panels to enter information frequently. Rather than 
 
 **iii.11** The readme output provides useful information on whether the component worked correctly. This is particularly important if the component is orange, which indicates that there was an error. 
 ![intro iii_panels_0004_02](https://user-images.githubusercontent.com/44324576/51680591-73f4be00-1fe2-11e9-9106-c303cea225c9.jpg)
-_Note how disconnecting the URL address we entered earlier to see how it affects this ouput:_
+_Note how disconnecting the URL address we entered earlier affects this ouput:_
 ![intro iii_panels_0004_02_error](https://user-images.githubusercontent.com/44324576/51680758-ea91bb80-1fe2-11e9-8ed5-eb3d7d461fdf.jpg)
 
 **iii.12** The latitude will provide the latitude at which the data was collected. This is extremely important for confirming that accuracy of solar geometry. 
