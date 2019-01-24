@@ -51,8 +51,9 @@ _The Param viewer tells us how many lists are contained in a data stream, and ho
 **4.14** We'll take item 19 of the Ladybug Gradient library, which has been designed for Energy Balance visualizations.
 ![energy balance diagram_0014_step 11](https://user-images.githubusercontent.com/44324576/49261785-dd71a980-f443-11e8-8240-763c8213bf08.jpg)
 
-**4.15** Rhino's modeling space should now contain an Energy Balance Chart. This represents a simulation of a very simple box model, as pictured below the Energy Balance Chart. 
+**4.15** Rhino's modeling space should now contain an Energy Balance Chart. 
 ![energy balance diagram](https://user-images.githubusercontent.com/44324576/49264216-b0c28f80-f44d-11e8-9cfd-f0d9a04d6e02.jpg)
+This represents a simulation of a very simple box model, as pictured below. We have not yet accounted for context. 
 ![005_single zone](https://user-images.githubusercontent.com/44324576/51697197-8c2b0400-2007-11e9-9128-c2c75db22a02.jpg)
 
 
