@@ -28,7 +28,3 @@
 [Step 4 - Visualize the results](Visualize-the-results)
 
 [Step 5 - Iterating to improve design](Iterating-to-improve-design)
-
-# Multi-Zone Model Step-By-Step
-
-[Multi-Zone Model Outline](Multi-Zone-Model-Outline)
