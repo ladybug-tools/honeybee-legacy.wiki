@@ -1,4 +1,4 @@
-For those of you who would like to contribute to this project, let this page serve as a home for sharing markdown tips, work-arounds, points of hygiene and other important notes.
+For those of you who would like to contribute to this project, let this page serve as a home for sharing markdown tips, work-arounds, points of hygiene, and other important notes.
 
 - The Single Zone Model serves as a formatting guide. The most important point to mention here is that all steps should be clearly numbered by section number followed by a decimal point followed by step number, as in **iii.05** to refer to introduction III, step 5. This will make it easy to refer to the guide on the forums when people need help. 
 
