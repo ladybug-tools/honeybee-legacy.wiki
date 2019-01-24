@@ -19,7 +19,7 @@
 
 [Step 1 - Assign Properties to Zones](Assign-Properties-to-Zones)
 
-[Step 2 - Assign a Local Climate](Assign-a-Local-Climate)
+[Step 2 - Simulation Setup](Simulation-Setup)
 
 [Step 3 - Run the model](Run-the-model)
 
