@@ -1,9 +1,9 @@
-## Step 5. Creating an Energy Balance Diagram
-Energy modeling uses the first law of Thermodynamics, which states that Energy can never be created or destroyed, to track energy moving in and out of a building. Heat entering the building might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses might be the result of conduction through the envelope, cool air seeping through walls, and through deliberate ventilation. These are tallied in an Energy Balance Diagram like this one:
+We will now run through the process of visualizing the output data into an Energy Balance Diagram like the one below. This diagram keeps track of heat moving into and out of the zone. 
 
 ![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
+_Energy modeling uses the first law of Thermodynamics, which states that Energy can never be created or destroyed, to track energy moving in and out of a building. Heat entering the building might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses might be the result of conduction through the envelope, cool air seeping through walls, and through deliberate ventilation. These are tallied in an Energy Balance Diagram like this one._
 
-We will now run through the process of visualizing the output data into an Energy Balance Diagram like the one above. Beginning with the result file from Step 4.
+ Beginning with the result file from Step 3.
 ![energy balance diagram_0000_step 0](https://user-images.githubusercontent.com/44324576/49261762-d8145f00-f443-11e8-975a-008cede152bb.jpg)
 
 The result file is a huge comma separated values document, so we use a Honeybee-10-Honeybee_Read EP Results component to separate out each of the simulation results we are interested in visualizing.
