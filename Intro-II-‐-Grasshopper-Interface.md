@@ -90,8 +90,8 @@ _Note 1: If a point in Rhino was already selected at the time you clicked 'Set O
 
 This concludes the introduction to Grasshopper. You should now be familiar with the following:
 1. How to create a simple Grasshopper script
-2. How to reference geometry from Rhino in Grasshopper (2.07)
-3. The idea of working with lists (2.20)
-4. Grasshopper computes from left to right (2.13)
-5. How to bake geometry from Grasshopper into Rhino (2.24)
-6. Checking referenced geometry using Grasshopper's preview tools (2.25)
+2. How to reference geometry from Rhino in Grasshopper (ii.07)
+3. The idea of working with lists (ii.20)
+4. Grasshopper computes from left to right (ii.13)
+5. How to bake geometry from Grasshopper into Rhino (ii.24)
+6. Checking referenced geometry using Grasshopper's preview tools (ii.25)
