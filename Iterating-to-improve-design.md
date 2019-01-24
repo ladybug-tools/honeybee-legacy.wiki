@@ -24,7 +24,7 @@ For sake of simplicity, we will ignore the effect of the attic space in the roof
 
 **5.06** In the grasshopper script, this is achieved by creating a geometry component, placing the geometry from **5.05** in that component, and connecting it to a Honeybee EP Context Surfaces component, which then is connected to the Honeybee_Export To OpenStudio component. See the central group highlighted in yellow below:
 ![06_iterating through designs](https://user-images.githubusercontent.com/44324576/51693280-f2f7ef80-1ffe-11e9-8163-9c24766b27bb.png)
-Here is a zoomed-in view that is more ledgible.:
+Here is a zoomed-in view that is more legible.:
 ![06_iterating through designs_change 2_v2](https://user-images.githubusercontent.com/44324576/51695389-394f4d80-2003-11e9-90b2-6034cfd00a39.png)
 
 **5.06** You can now see that the solar contribution to heating is dramatically reduced.
