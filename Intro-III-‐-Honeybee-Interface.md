@@ -99,21 +99,21 @@ The first seven entries contain information about the data, and the following 87
 **iii.15** Try scrolling through all 8760 values by dragging the dark yellow scroll-bar (marked by a red dot below).
 ![intro iii_panels_0000_05a](https://user-images.githubusercontent.com/44324576/51680597-78b97200-1fe2-11e9-8e26-925981b8416e.jpg)
 
-**iii.16** Finally, we will drag a sunpath component onto the canvas to explain a few important conventions and to show how you can use the Ladybug and Honeybee interface to learn about the components available to you. The sunpath component creates geometry that shows the movement of the sun over the course of an entire year.
+**iii.16** Finally, we will drag a Ladybug_Sunpath component onto the canvas to explain a few important conventions and to show how you can use the Ladybug and Honeybee interface to learn about the components available to you. The sunpath component creates geometry that shows the movement of the sun over the course of an entire year.
 ![intro iii_sunpath](https://user-images.githubusercontent.com/44324576/51682324-6ee63d80-1fe7-11e9-9421-faf5311f8ceb.JPG)
 
-**ii.17** Observe that some of the inputs for the sunpath component are preceeded by an underscrore, and others have a trailing underscore. For example, the first input terminal is labelled north_, whereas the second is labeled _location. This is a convention used throughout Ladybug and Honeybee to distinguish necessary inputs from optional inputs. If a necessary input is left empty, the component will not run. Notice that even though the sunpath component is on the Grasshopper canvas, nothing appears in Rhino's modeling space. 
+**ii.17** Observe that some of the inputs for the sunpath component are preceeded by an underscrore, and others have a trailing underscore. For example, the first input terminal is labelled 'north_', whereas the second is labeled '_location'. This is a convention used throughout Ladybug and Honeybee to distinguish necessary inputs from optional inputs. If a necessary input is left empty, the component will not run. Notice that even though the sunpath component is on the Grasshopper canvas, nothing appears in Rhino's modeling space. 
 ![intro iii_basic script_plus sunpath](https://user-images.githubusercontent.com/44324576/51682973-0ac47900-1fe9-11e9-8d89-cdfbcb40ddef.png)
 
-**ii.18** Once we connect the location output of the Ladybug_Import EPW component to the location input of the Sunpath component, there is enough information for the sunpath component to run.
+**ii.18** Once we connect the location output of the Ladybug_Import EPW component to the location input of the Ladybug_SunPath component, there is enough information for the Ladybug_SunPath component to run.
 ![intro iii_basic script_plus sunpath_connected](https://user-images.githubusercontent.com/44324576/51682979-0c8e3c80-1fe9-11e9-927a-ec5cb6b29399.png)
 
-**ii.19** You should now see something like this in your Rhino modelling space. Be aware that the default scale of this diagram is 400 Rhino units wide, and it will be located at 0,0,0 so you may need to zoom out or zoom in in order to see it.
+**ii.19** You should now see something like this in your Rhino modelling space. Be aware that the default scale of this diagram is 400 Rhino units wide, and it will be located at 0,0,0 so you may need to zoom in or out to see it.
 ![sunpath](https://user-images.githubusercontent.com/44324576/51682958-fed8b700-1fe8-11e9-9389-639f119addbb.jpg)
 
-**ii.20** You may have noticed that there are many inputs which are preceeded by an underscore, but still left empty. Yet, the component still runs. This is because these are all inputs which can assume a sensible default value. It would be meaningless to assume a default location for the sunpath, because the geometry depends entirely upon the latitude of the location of study.
+**ii.20** You may have noticed that there are many inputs which are preceeded by an underscore, but still left empty. Yet, the component still runs. This is because many inputs can assume a sensible default value. It would be meaningless to assume a default location for the sun's path because the geometry depends entirely upon the latitude of the location of study. However, one could assume that the default period of analysis is an entire year.
 
-**ii.21** Hover your mouse over different areas of the component to learn more about required inputs, formats for inputting data, and sometimes even references for research papers upon which the components calculations are based. 
+**ii.21** Hover your mouse over different areas of the component to learn more about required inputs, default assumptions, formats for inputting data, and sometimes even references for research papers upon which the components calculations are based. 
 
 Here is what you will see when hovering over the location input:
 ![intro iii_learning 2](https://user-images.githubusercontent.com/44324576/51683837-0e58ff80-1feb-11e9-9f9b-449f71302681.JPG)
