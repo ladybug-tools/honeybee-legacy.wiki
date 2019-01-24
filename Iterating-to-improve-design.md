@@ -1,0 +1,28 @@
+We will now illustrate how you can use the model to explore potential design strategies.
+
+**5.00** This will require three changes to the script we completed in Section 4. These are highlighted in yellow below:
+![06_iterating through designs](https://user-images.githubusercontent.com/44324576/51693280-f2f7ef80-1ffe-11e9-8163-9c24766b27bb.png)
+
+**5.01** The very first thing we will do is apply a high and low bound to the graph, so that our results are drawn on the same y-axis and are therefore comparable to one another. Connect two panels to the Ladybug_Legend Parameters component containing .03 and -.03 as shown below:
+![06_iterating through designs_change 3](https://user-images.githubusercontent.com/44324576/51693629-a19c3000-1fff-11e9-99e5-87b550ac6a8f.png)
+
+**5.02** Next we will be to change the zone to being unconditioned. This will produce an Energy Balance Diagram that describes the house with the air conditioning and heating systems switched off. This is achieved by connecting an additional false boolean toggle to the Mass2Zones component:
+![06_iterating through designs_change 1](https://user-images.githubusercontent.com/44324576/51693630-a234c680-1fff-11e9-953d-cf23f87a2afc.png)
+**5.03** If all the boolean toggles which are grouped red (indicating that they trigger a calculation) are still set to True, then the changes made **5.01** and **5.02** should automatically re-run the simulation. You should now see the following Energy Balance Diagram in the Rhino modeling space:
+![06_unconditioned without shading](https://user-images.githubusercontent.com/44324576/51693915-17080080-2000-11e9-9219-fd8c2399a44a.jpg)
+
+**5.04** Compare this to our first Energy Balance Diagram. The tallies for monthly cooling and monthly heating are now gone. We can also see that the component of heat gains to the zone is dominated by the sun.
+![06_without shading](https://user-images.githubusercontent.com/44324576/51693917-17080080-2000-11e9-8aa8-84d234d4dd35.jpg)
+
+**5.05** Next we will add the context to our model, which will allow us to account for the effect of shading the house. These are the elements we will add: two trees, some shading in front of the house, and some shading behind the house.
+![005_single zone_shade overlay](https://user-images.githubusercontent.com/44324576/51695123-98f92900-2002-11e9-964b-a786602a1ecf.jpg)
+
+**5.06** In the grasshopper script, this is achieved by creating a geometry component, placing the geometry from **5.05** in that component, and connecting it to a Honeybee EP Context Surfaces component, which then is connected to the Honeybee_Export To OpenStudio component. See the central group highlighted in yellow below:
+![06_iterating through designs](https://user-images.githubusercontent.com/44324576/51693280-f2f7ef80-1ffe-11e9-8163-9c24766b27bb.png)
+Here is a zoomed-in view that is more ledgible.:
+![06_iterating through designs_change 2_v2](https://user-images.githubusercontent.com/44324576/51695389-394f4d80-2003-11e9-90b2-6034cfd00a39.png)
+
+**5.06** You can now see that the solar contribution to heating is dramatically reduced.
+![06_unconditioned with shading](https://user-images.githubusercontent.com/44324576/51693914-17080080-2000-11e9-8e2b-576d578dc05b.jpg)
+
+This concludes the section on iterating to adjust the results of our initial single-zone model. You should now be be able to make concrete comparisons between different design options using an Energy Balance Diagram. 
