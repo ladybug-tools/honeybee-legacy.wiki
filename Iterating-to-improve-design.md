@@ -12,10 +12,10 @@ We will now illustrate how you can use the model to explore potential design str
 **5.03** If all the boolean toggles which are grouped red (indicating that they trigger a calculation) are still set to True, then the changes made in **5.01** and **5.02** should automatically re-run the simulation. You should now see the following Energy Balance Diagram in the Rhino modeling space:
 ![06_unconditioned without shading](https://user-images.githubusercontent.com/44324576/51693915-17080080-2000-11e9-9219-fd8c2399a44a.jpg)
 
-**5.04** Compare this to our first Energy Balance Diagram (below). The tallies for monthly cooling and monthly heating are gone. We can also see that the component of heat gains to the zone is still dominated by the sun.
+**5.04** Compare this to our first Energy Balance Diagram (below). The tallies for monthly cooling and monthly heating are gone.
 ![06_without shading](https://user-images.githubusercontent.com/44324576/51693917-17080080-2000-11e9-8aa8-84d234d4dd35.jpg)
 
-**5.05** Next we will add the context to our model, which will allow us to account for the effect of shading the house. These are the elements we will add: two trees, some shading in front of the house, and some shading behind the house.
+**5.05**  We can also see that the component of heat gains to the zone is still dominated by the sun, so next we will add context which shades the house to our model. These are the elements we will add: two trees, some shading in front of the house, and some shading behind the house.
 ![005_single zone_shade overlay](https://user-images.githubusercontent.com/44324576/51695123-98f92900-2002-11e9-964b-a786602a1ecf.jpg)
 
 **5.06** In the grasshopper script, this is achieved by creating a geometry component, placing the geometry from **5.05** in that component, and connecting it to a Honeybee EP Context Surfaces component, which then is connected to the Honeybee_Export To OpenStudio component. See the central group highlighted in yellow below:
