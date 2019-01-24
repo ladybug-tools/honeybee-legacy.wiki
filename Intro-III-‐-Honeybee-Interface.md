@@ -21,14 +21,16 @@ Section 12 components update Honeybee, and Section 13 components are experimenta
 As an example of how these groupings work, take the current tutorial on single-zone energy simulations through Energy+. It only uses components from Primary Section 00, the Energy Sections 05, 06, 07, 08, 09, 10, and Update Section 12. It does not use any components from sections 02-04 on daylighting, or Section 11 on THERM.
 ![s03_09_interface_energy simulation](https://user-images.githubusercontent.com/44324576/49173591-76b99680-f344-11e8-8a88-550f37222797.png)
 
-### Locating Components
-To help you locate components, we will refer to them using the Grasshopper tab name, section name or number, and component name separated by hyphens in parenthesis. For example (HoneyBee-00-Honeybee_Honeybee) would mean that you need to look in the HoneyBee tab, under section 00, and look for a component called Honeybee_Honeybee. As you become more confident, you can simply double-click in the canvas and type Honeybee_Honeybee, and select from the dynamic search list.
+### Locating Components in Honeybee
+To help you locate components, we will start by referring to them using the Grasshopper tab name, section name or number, and component name. For example HoneyBee | 04 Energy Material | Honeybee_Energy Plus Window Material would mean that you need to look in the HoneyBee tab, under section 04 which is for specifying materials in energy simulations, and you would look for the name Honeybee_Energy Plus Window Material. You can also simply double-click in the canvas and type 'Energy Plus Window Material' (without the quotation marks), and select from the dynamic search list. 
 
-For components outside Ladybug and Honeybee, you can also hold ctrl + alt at the same time to go into info mode, which shows the menu location of components already on the canvas. Unfortunately, for Ladybug and Honeybee, this will only point to the Python component. A work-around for this is to double-click on a Ladybug or Honeybee component itself, and look for a line that starts with "ghenv.Component.SubCategory =" which will be followed with something like "07 | Energy | Schedule". This functions as an address, so in this case we know that the component is located in tab 7 on Energy, and is called Schedule.
-
-You can also double-click in the Grasshopper canvas and begin typing the name of a component to search through all of Grasshoppers Tabs. All Honeybee and Ladybug components start with either 'Honeybee' or 'Ladybug', so starting with one of those keywords is a way to search only within our plugins.
-
-We will be also using the bifocals component, so it is possible for you to see both the icon and the name of each component. The bifocals component is available on food4Rhino. 
+If you encounter a component you do not recognize, there are a couple things you can do: 
+- You can hover the mouse over the icon in the middle of the component to see the name of the component.
+- If the component is outside Ladybug and Honeybee, you can also hold ctrl + alt at the same time to engage info mode. This shows the menu location of components already on the canvas. Unfortunately, for Ladybug and Honeybee, this will only point to the Python component. 
+- A work-around for within Ladybug and Honeybee is to double-click on a Ladybug or Honeybee component's icon itself, which will open the code inside. Scroll down to look for a line that starts with "ghenv.Component.SubCategory =" which will be followed with something like "07 | Energy | Schedule". This functions the same way as the address above, so in this case we know that the component is located in tab 7 on Energy, and is called Honeybee_Schedule.
+- If you prefer to see names instead of icons, you can also enter the Display tab in Grasshopper's menu bar, and toggle Display Icons on or off, as this will display the name of the component instead of the icon.
+- You can also double-click in the Grasshopper canvas and begin typing the name of a component to search through all of Grasshoppers Tabs. All Honeybee and Ladybug components start with either 'Honeybee' or 'Ladybug', so starting with one of those keywords is a way to search only within our plugins.
+- Another helpful tool is the bifocals component, which creates a label above each component so that it is possible for you to see both the icon and the name of each component. The bifocals component is available on food4Rhino.
 
 ## Creating a Honeybee Definition
 
