@@ -3,6 +3,9 @@ We will now run through the process of visualizing the output data into an Energ
 ![001_energy_balance](https://user-images.githubusercontent.com/44324576/49155416-2c6fef80-f31b-11e8-88c3-f52a9aa72e7b.JPG)
 _Energy modeling draws upon the First Law of Thermodynamics, which states that energy can never be created or destroyed. This diagram summarizes the sources of heat entering and leaving the zone. Heat entering the zone might include heat from people, heat from computers/appliances, heat from light bulbs, solar heat through windows, and heat from heating systems like radiators. Heat losses from the zone might be the result of conduction through the envelope, cool air seeping through walls, or deliberate ventilation. Everything above zero is heat entering the zone, and everything below zero is heat leaving the zone. These must always be equal._
 
+Directing your attention toward the final part of the example file script:
+![overview_red](https://user-images.githubusercontent.com/44324576/51702111-3f4d2a80-2013-11e9-914b-3d89486dcae1.png)
+
 **4.00** Begin with the result file from Step 3.
 ![energy balance diagram_0000_step 0](https://user-images.githubusercontent.com/44324576/49261762-d8145f00-f443-11e8-975a-008cede152bb.jpg)
 
