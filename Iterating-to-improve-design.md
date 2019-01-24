@@ -9,7 +9,7 @@ We will now illustrate how you can use the model to explore potential design str
 **5.02** You might imagine that the Energy Balance Diagram describes the work done by mechanical systems, but it is actually broader than that. It describes all heat moving in and out of the zone. To illustrate this point we will change the zone to being unconditioned, which results in an Energy Balance Diagram that describes the house with the air conditioning and heating systems switched off. In the Grasshopper script, this is achieved by connecting an additional false boolean toggle to the Mass2Zones component:
 ![06_iterating through designs_change 1](https://user-images.githubusercontent.com/44324576/51693630-a234c680-1fff-11e9-953d-cf23f87a2afc.png)
 
-**5.03** If all the boolean toggles which are grouped red (indicating that they trigger a calculation) are still set to True, then the changes made **5.01** and **5.02** should automatically re-run the simulation. You should now see the following Energy Balance Diagram in the Rhino modeling space:
+**5.03** If all the boolean toggles which are grouped red (indicating that they trigger a calculation) are still set to True, then the changes made in **5.01** and **5.02** should automatically re-run the simulation. You should now see the following Energy Balance Diagram in the Rhino modeling space:
 ![06_unconditioned without shading](https://user-images.githubusercontent.com/44324576/51693915-17080080-2000-11e9-9219-fd8c2399a44a.jpg)
 
 **5.04** Compare this to our first Energy Balance Diagram (below). The tallies for monthly cooling and monthly heating are gone. We can also see that the component of heat gains to the zone is still dominated by the sun.
