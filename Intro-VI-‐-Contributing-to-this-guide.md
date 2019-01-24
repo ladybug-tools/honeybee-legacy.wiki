@@ -1,3 +1,8 @@
+For those of you who would like to contribute to this project, let this page serve as a home for sharing markdown tips, image links and other notes.
+
+- To upload images in markdown, simply create a new issue on the wiki and drag-and-drop an image file into the issue comment section. Try this link: https://github.com/mostaphaRoudsari/honeybee/issues/new
+
+
 - If you find an error in the guide, or an issue which requires attention paste the following line into the guide text, with a note about your doubt. This text will create a exclamation icon and make it easier to address.
 \<img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
  <img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
