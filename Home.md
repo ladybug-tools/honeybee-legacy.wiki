@@ -2,7 +2,7 @@ This is a walk-through for creating energy models using Honeybee. The guide cove
 
 The relationship between Rhino, Grasshopper, Ladybug, Honeybee and the simulation engines Honeybee communicates with is described in the diagram below. Ladybug is the simpler tool to use, and it provides many tools valuable to the early design phases. Honeybee makes it possible to delve much deeper and provide more nuanced analysis.
 
-![depth of analysis](https://user-images.githubusercontent.com/44324576/51539319-f8fd9d00-1e53-11e9-9c01-f9bb2fdcd271.png)
+![depth of analysis](https://user-images.githubusercontent.com/44324576/51753145-60685680-20b9-11e9-8526-299586429511.png)
 
 
 Both Honeybee and Ladybug are necessary for following this guide, but it is not necessary to read the guides on Ladybug before proceeding. Minimum knowledge of Ladybug is covered here. 
