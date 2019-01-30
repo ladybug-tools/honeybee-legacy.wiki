@@ -11,8 +11,12 @@ Zooming in, observe that we will connect outputs from both Step 1 and Step 2.
 **3.00** The key component for this process is the Honeybee-10-Honeybee_Run Energy Simulation component, which collects all the inputs we prepared, fills in the blanks with default values, and prepares a set of instructions for the OpenStudio simulation engine. This set of instructions is saved in the form of an OSM file. After we have run the simulation, we will show you what an OSM file looks like.
 ![05_00_run simulation_cropped_0000_step 1](https://user-images.githubusercontent.com/44324576/49255094-48fb4d00-f42b-11e8-8688-ae2a2edd2151.jpg)
 
-_Note on versions: Do not confuse the Honeybee_Export to OpenStudio with the out-dated Honeybee_Run Energy Simulation component! The OpenStudio component does everything the old component does and more._
+_Note on versions: Do not confuse the Honeybee_Export to OpenStudio with the out-dated Honeybee_Run Energy Simulation component! The OpenStudio component does everything the old component does and more. We retain the old component in the Honeybee library only for the sake of allowing users to continue using scripts that are already written_
 ![05_verions](https://user-images.githubusercontent.com/44324576/49256977-0fc5db80-f431-11e8-8448-498c69de5edd.png)
+The relationship between the OpenStudio component and the old Energy+ only component is described in the following two diagrams:
+![software evolution 02](https://user-images.githubusercontent.com/44324576/51989233-e5cb7c80-24a6-11e9-8762-4f506e842115.JPG)
+![software evolution 01](https://user-images.githubusercontent.com/44324576/51989236-e6fca980-24a6-11e9-83a8-413f623443b3.JPG)
+
 
 **3.01** Connect the EPW Weather File from Step 2 to the Honeybee_Export to OpenStudio component.
 ![05_00_run simulation_cropped_0001_step 2](https://user-images.githubusercontent.com/44324576/49255095-48fb4d00-f42b-11e8-9c1f-9e8a38c34bdf.jpg)
