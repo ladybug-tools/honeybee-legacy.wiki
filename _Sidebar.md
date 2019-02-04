@@ -28,3 +28,17 @@
 [Step 4 - Visualize the results](Visualize-the-results)
 
 [Step 5 - Iterating to improve design](Iterating-to-improve-design)
+
+# Comparing Passive Strategies 
+
+[Passive 0 - Comfort Models](Comfort-Models)
+
+[Passive 1 - Materials:High Performance Window](Materials:-High-Performance-Window)
+
+[Passive 2 - Shade](Shade)
+
+[Passive 3 - Lighting](Lighting)
+
+[Passive 4 - Natural Ventilation](Natural-Ventilation)
+
+[Passive 5 - Night-flushing-Schedule](Night-Flushing-Schedule)
