@@ -13,7 +13,7 @@
 
 [Intro VI - Contributing to this guide](Intro-VI-‐-Contributing-to-this-guide)
 
-# Single Zone Model Step-By-Step
+# Single Zone Model
 
 [Example File Download](Example-File-Download)
 
