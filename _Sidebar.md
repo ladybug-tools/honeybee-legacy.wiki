@@ -29,7 +29,7 @@
 
 [Step 5 - Iterating to improve design](Iterating-to-improve-design)
 
-# WIP!!! - Comparing Passive Strategies 
+# WIP - Comparing Passive Strategies 
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
