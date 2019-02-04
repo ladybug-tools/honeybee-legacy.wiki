@@ -1,0 +1,19 @@
+Material choices have an immense impact on energy performance. This section will illustrate how Honeybee handles materials by modeling high-performance windows.
+
+**1.01** Here is an overview of all the modules we will add throughout the chapter on Passive Techniques. This is baseed directly upon the single-zone model we created before. The original elements appear in light grey groups below, and new elements appear in yellow.
+
+![gh_000_overview](https://user-images.githubusercontent.com/44324576/52227404-b6a27a00-28af-11e9-8839-6854e4e642e5.png)
+
+**1.02** Zooming in, you can see that we will create a construction for a high performance window, and connect it to the Honeybee_addHBGlz component. This will replace the default assumption about glazing with our specifications for a high-performance window.
+
+![gh_001_passive 1](https://user-images.githubusercontent.com/44324576/52228338-6b3d9b00-28b2-11e9-8cea-4fc05f449fbb.png)
+
+**1.03** Zooming in further, we will now walk through the process of creating a high-performance window construction. 
+![gh_002_passive 1](https://user-images.githubusercontent.com/44324576/52228340-6c6ec800-28b2-11e9-9b8c-02ada07437d0.png)
+
+**1.04** Start with the Honeybee_EnergyPlus Construction component. An Energy Plus Construction could be a single material in a single layer (i.e. solid concrete) or it could be an entire material stack (i.e. a stud-wall with gypsum on either side and insulation inside). The important thing is that you can only have one construction per zone surface. In this case we are making a window, and and we have already specified the surfaces we intend to use (see'House Windows' in **1.02**).
+
+**1.05** When specifying windows in Honeybee you have two options, on one hand you can build up the stack of the window you wish to use, which might look like:pane of glass, air gap, pane of glass, air gap, pane of glass for triple glazed windows. 
+
+**1.06** Alternatively, you can use the EnergyPlus Window Material component if you have figures from the manufacturer that describe the entire window assembly rather than the individual elements. 
+
