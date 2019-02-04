@@ -39,6 +39,6 @@
 
 [Passive 3 - Equipment - Lighting](Equipment-‐-Lighting)
 
-[Passive 4 - Ventilation - Open Windows](Ventilation-‐-Open Windows)
+[Passive 4 - Ventilation - Open Windows](Ventilation-‐-Open-Windows)
 
 [Passive 5 - Schedules - Night Flushing](Schedules-‐-Night-Flushing-Schedule)
