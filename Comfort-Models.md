@@ -25,3 +25,6 @@ _For more information here is an overview of developments in Thermal Comfort fro
 
 'Passive' strategies refer to strategies which improve human comfort without mechanical systems. This might include installing a permanent shading device to block the sun, insulating the building more heavily, using a reflective window-coating to reject solar gains, or even simply opening the windows. The tricky part is that the comfort models used to describe  there is not a universally agreed upon comfort model, so you have to select the comfort model most appropriate for the passive strategies you intend to test. This is part of the design excercise for evaluating which passive strategy will be most effective.
 
+Sustainability Measuring Systems also use comfort models to define points:
+https://www.breeam.com/BREEAMUK2014SchemeDocument/content/05_health/hea04.htm
+
