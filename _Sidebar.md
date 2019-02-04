@@ -33,7 +33,7 @@
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
-[Passive 1 - Materials - High Performance Window](Materials-‐-High-Performance-Window)
+[Passive 1 - Materials / High Performance Window](Materials-‐-High-Performance-Window)
 
 [Passive 2 - Geometry - Shade](Geometry-‐-Shade)
 
