@@ -4,7 +4,7 @@ Comfort models are also a measuring stick for evaluating the effectiveness of an
 
 The tricky part is selecting the comfort model most appropriate for the design strategies you intend to test. Historically, there is a strong divide between comfort models for buildings which rely on mechanical conditioning (Predicted Mean Vote or PMV models) and buildings which are naturally ventilated (Adaptive Comfort Models). Mixed-mode buildings exist, and there are post-occupancy studies suggesting that they work well, but the literature and standards do not reflect this at as of February, 2019.
 
-# Predicted Mean Vote (PMV) for Mechanically Conditioned Buildings
+## Predicted Mean Vote (PMV) for Mechanically Conditioned Buildings
 
 The Predicted Mean Vote (PMV) model is the only model recognized as valid for air-conditioned buildings. It is imperfect, but still the default for the HVAC industry. The model was developed by Povl Ole Fanger of Denmark in the 1970s. It is based on a physiological heat balance in the human body, and attempts to predict the average vote of a large group of people on the a seven-point thermal sensation scale where: +3 = hot, +2 = warm, +1 = slightly warm, 0 = neutral, -1 = slightly cool, -2 = cool, -3 = cold. 
 
@@ -20,7 +20,7 @@ These physiological factors are modeled using a combination of the following fac
 
 Criticism of the PMV model led to the development of the Adaptive Comfort model. These criticisms included a lack of correlation between reported occupant preferences and the conditions described as comfortable by the PMV model. The model was also originally tested and developed for a test group of almost exclusively young men wearing suits, which is not representative of the global population to which it has been applied.
 
-# Adaptive Comfort Models for Naturally Ventilated Buildings
+## Adaptive Comfort Models for Naturally Ventilated Buildings
 
 The Adaptive Comfort models attempt to address a wider range of factors that affect human comfort. If we compare a comfort model based strictly on physiological heat balance to surveys of occupant's preferred conditions, there remains much explaining to do. 
 
@@ -30,7 +30,7 @@ Research into Adaptive Comfort models has explored factors outside pure physiolo
 
 _For more information de Dear et. al published a review article in 2013 of recent progress in research on thermal comfort, entitled Progress in Thermal Comfort Research over the last twenty years. Full citation below [2]_ 
 
-# List of Thermal Comfort Standards
+## List of Thermal Comfort Standards
  
 
 - **2004 - ASHRAE 55** American Society for Heating, Refrigeration and Air Conditioning Engineers, or **ASHRAE** introduces a system of two parallel comfort models for the United States, whereby **PMV** is to be used for buildings which are mechanically conditioned, and **Adaptive Comfort** is to be used for buildings which are naturally ventilated. ASHRAE 55 contains both. There is no provision for mixed-mode buildings, so these default to PMV.
