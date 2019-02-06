@@ -34,9 +34,8 @@ _For more information de Dear et. al published a review article in 2013 of recen
  
 
 - **2004 - ASHRAE 55** American Society for Heating, Refrigeration and Air Conditioning Engineers, or **ASHRAE** introduces a system of two parallel comfort models for the United States, whereby **PMV** is to be used for buildings which are mechanically conditioned, and **Adaptive Comfort** is to be used for buildings which are naturally ventilated. ASHRAE 55 contains both. There is no provision for mixed-mode buildings, so these default to PMV.
-- **2005 - ISO - 7730** This is an international standardization of the definition of interior comfort which is baseed upon a PMV model. It is not adaptive.
 - **2007 - EN 15251** - This is the standard for the EU. Like ASSHRAE 55, it has standards for both mechanically conditioned buildings and Adaptive Comfort. Adaptive Comfort in the EU adopts many of the same adaptive comfort concepts as ASHRAE 55, but the European Standard calculates the average outdoor temperature differenty. Instead of averaging exterior temperature evenly over the previous month, it uses an exponentially weighted running mean. This means that EN 15251 places much more importance on immediately preceeding days rather than an average of the entire preceding month.
-
+- **2005 - ISO - 7730** This is an international standardization of the definition of interior comfort which is baseed upon a PMV model. It is not adaptive. EN 15251 actually refers to this standard as the base for PMV models of mechanical spaces.
 
 
 _[1] de Dear, R. et al . (1997) Developing an adaptive model of thermal comfort and preference –
