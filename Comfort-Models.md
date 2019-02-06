@@ -28,19 +28,18 @@ In particular, the PMV model only explains 21.3% (R^2 correlation) of variation 
 
 Research into Adaptive Comfort models has explored factors outside pure physiological heat balance. For example, there are nuances in our skin's way of sensing heat and air movement, which make us much more sensitive to changes in temperature than absolute temperature. Our expectations for comfort also depend upon the temperatures we have experienced over the previous days, months and years. For example, our bodies are capable of adjusting to colder temperatures in winter. Perceived comfort is also affected by the degree of control occupants have over their local environment. When occupants are able to open the windows or otherwise adjust the temperature in response to discomfort, they will accept a wider range of temperatures as comfortable.
 
-_For more information here is an overview of developments in Thermal Comfort from 2013: de Dear, Richard & Akimoto, T & Arens, Edward & Brager, Gail & Candido, Christhina & Cheong, K.W.D & Li, Baizhan & Nishihara, Naoe & Sekhar, Chandra & Tanabe, Shin-ichi & Toftum, Jorn & Zhang, H & Zhu, Yingxin. (2013). Progress in Thermal Comfort Research Over the Last Twenty Years.. Indoor Air. 23. 442-461. 10.1111/ina.12046._
+_For more information de Dear et. al published a review article in 2013 of recent progress in research on thermal comfort, entitled Progress in Thermal Comfort Research over the last twenty years. Full citation below [2]_ 
 
-## List of Thermal Comfort Standards
+# List of Thermal Comfort Standards
  
-Comfort models have developed over time. Here is a very brief overview of the most important developments:
 
-- **2004 - ASHRAE 55 Adpative Comfort** ASHRAE introduces a system of two parallel comfort models, whereby **PMV** is to be used for buildings which are mechanically conditioned, and **Adaptive Comfort** is to be used for buildings which are naturally ventilated. There is no provision for mixed-mode buildings, so these default to PMV.
+- **2004 - ASHRAE 55** American Society for Heating, Refrigeration and Air Conditioning Engineers, or **ASHRAE** introduces a system of two parallel comfort models for the United States, whereby **PMV** is to be used for buildings which are mechanically conditioned, and **Adaptive Comfort** is to be used for buildings which are naturally ventilated. ASHRAE 55 contains both. There is no provision for mixed-mode buildings, so these default to PMV.
 - **2005 - ISO - 7730** This is an international standardization of the definition of interior comfort which is baseed upon a PMV model. It is not adaptive.
-- **2007 - EN 15251** - Adaptive Comfort in the EU adopts many of the same adaptive comfort concepts as ASHRAE RP-884, but the European Standard calculates the average outdoor temperature differenty. Instead of averaging exterior temperature evenly over the previous month, it uses an exponentially weighted running mean. This means that EN 15251 places much more importance on immediately preceeding days rather than an average of the entire preceding month.
+- **2007 - EN 15251** - This is the standard for the EU. Like ASSHRAE 55, it has standards for both mechanically conditioned buildings and Adaptive Comfort. Adaptive Comfort in the EU adopts many of the same adaptive comfort concepts as ASHRAE 55, but the European Standard calculates the average outdoor temperature differenty. Instead of averaging exterior temperature evenly over the previous month, it uses an exponentially weighted running mean. This means that EN 15251 places much more importance on immediately preceeding days rather than an average of the entire preceding month.
 
 
 
+_[1] de Dear, R. et al . (1997) Developing an adaptive model of thermal comfort and preference –
+final report on RP-884 . Macquarie University, Sydney._
 
-
-[1] de Dear, R. et al . (1997) Developing an adaptive model of thermal comfort and preference –
-final report on RP-884 . Macquarie University, Sydney.
+_[2] de Dear, Richard & Akimoto, T & Arens, Edward & Brager, Gail & Candido, Christhina & Cheong, K.W.D & Li, Baizhan & Nishihara, Naoe & Sekhar, Chandra & Tanabe, Shin-ichi & Toftum, Jorn & Zhang, H & Zhu, Yingxin. (2013). Progress in Thermal Comfort Research Over the Last Twenty Years.. Indoor Air. 23. 442-461. 10.1111/ina.12046._
