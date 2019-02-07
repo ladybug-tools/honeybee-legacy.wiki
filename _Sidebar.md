@@ -57,4 +57,4 @@
 
 [Seasonal Vegetation](Seasonal-Vegetation)
 
-[Specifying Comfort Models](Specifying-Comfort-Models)
+[Applicability of Comfort Models](Applicability-of-Comfort-Models)
