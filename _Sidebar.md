@@ -47,7 +47,7 @@
 
 [Surface-by-Surface Zone Modeling](Surface‐by‐Surface-Zone-Modeling)
 
-[Schedules](Schedules)
+[Equipment Schedules](Equipment-Schedules)
 
 [Custom Materials and Constructions](Custom-Materials-and-Constructions)
 
