@@ -45,7 +45,7 @@
 
 # Work in Progress - Multi Zone and Advanced Modeling
 
-[Surface-by-Surface Zone Modeling](Surface‐by‐Surface-Zone-Modeling)
+[Detailed Surface-by-Surface Zone Modeling](Surface‐by‐Surface-Zone-Modeling)
 
 [How to Model Open-Plan Spaces](Open-Plan-Spaces)
 
