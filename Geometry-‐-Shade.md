@@ -9,19 +9,22 @@ This geometry should be loaded into Honeybee EP Context Surfaces Component.
 ![gh_03_shade](https://user-images.githubusercontent.com/44324576/52420174-d1fcc780-2af1-11e9-9689-ffb93bd7f946.png)
 _Note these steps are explained more fully here: https://github.com/mostaphaRoudsari/honeybee/wiki/Iterating-to-improve-design_
 
-**2.01** Now we can compare the effectiveness of shading parts of the house to the effectiveness of replacing the windows using two Energy Balance Diagrams:
+**2.01** We will plug the shading component into our existing definition here:
+![gh_03_overview_shade](https://user-images.githubusercontent.com/44324576/52431819-47c05d80-2b09-11e9-8d26-08c140421d9c.png)
+
+**2.02** Referring to the resulting Energy Balance Diagrams, we can compare the effectiveness of shading parts of the house to the effectiveness of replacing the windows.
 ![002_high-perf-window-vs-shading](https://user-images.githubusercontent.com/44324576/52420820-1472d400-2af3-11e9-8909-704d701f6b40.gif)
 
 
-**2.02** Why is this the case? Using Ladybug's Skydome component, it is possible to visualize where in the sky this solar radiation originates. It provides us a diagrm like the one below. This diagram is to be read as a sphere projected flat in plan. It subdivides the sky into 145 areas, and measures the overal amount of solar radiation originating from each area of the sky dome. 
+**2.03** Why is this the case? Using Ladybug's Skydome component, it is possible to visualize where in the sky this solar radiation originates. It provides us a diagrm like the one below. This diagram is to be read as a sphere projected flat in plan. It subdivides the sky into 145 areas, and measures the overal amount of solar radiation originating from each area of the sky dome. 
 ![003_contextshadingskydome_legend](https://user-images.githubusercontent.com/44324576/52426104-a5e74380-2afd-11e9-98d5-1cf0292000a4.jpg)
 _A full explanation of the Ladybug_skyDome component is beyond the scope of this tutorial, but it can be assembled like this: ![gh_skydome](https://user-images.githubusercontent.com/44324576/52426779-e5625f80-2afe-11e9-958b-c9f70f2d32c3.png) 
 ...and  there is an example file on Hydra located here: http://hydrashare.github.io/hydra/viewer?owner=mostaphaRoudsari&fork=hydra_1&id=Sky_Dome&slide=0&scale=1&offset=0,0_
 
-**2.03** Here is an axonometric view of the same diagram, which is easier to read spatially.
+**2.04** Here is an axonometric view of the same diagram, which is easier to read spatially.
 ![003_contextshadingskydome](https://user-images.githubusercontent.com/44324576/52426407-358cf200-2afe-11e9-82fe-3ce4d4781fd5.jpg)
 
 
- **2.04** If we overlay this diagram on our model, we can see that the canopy protecting the eastern side of the house is fairly effective, but the south and west sides of the house are left unprotected. This is the primary reason that high performance windows are more effective than shading in the analysis above. We can also see that the two trees probably don't block much of the sun because the most intense sunlight (red and orange) arrives from an altitude that is too acute to be shaded by the trees.  
+ **2.05** If we overlay this diagram on our model, we can see that the canopy protecting the eastern side of the house is fairly effective, but the south and west sides of the house are left unprotected. This is the primary reason that high performance windows are more effective than shading in the analysis above. We can also see that the two trees probably don't block much of the sun because the most intense sunlight (red and orange) arrives from an altitude that is too acute to be shaded by the trees.  
 ![003_contextshadingskydome_edit](https://user-images.githubusercontent.com/44324576/52424173-bb5a6e80-2af9-11e9-9460-a73456b6994a.jpg)
 
