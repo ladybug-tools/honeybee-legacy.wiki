@@ -1,0 +1,1 @@
+![06_comfort-graph_gif](https://user-images.githubusercontent.com/44324576/52440862-7b0de700-2b1f-11e9-8fbf-3ae9d55568f3.gif)
