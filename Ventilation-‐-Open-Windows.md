@@ -19,22 +19,22 @@ _Note that each of these forms of ventilation work more like an on-off switch. T
 **4.02** Hover your mouse above the _naturalVentilationType terminal to read more. As you can see, we are modeling single-sided ventilation, which is like opening a single window for one room. This is distinct from cross-ventilation which is when there is a window open on both sides of a room with a breeze passing through.
 ![006_openwindows_read](https://user-images.githubusercontent.com/44324576/52435631-a1795580-2b12-11e9-9fd8-ca989490c835.jpg)
 
-**4.03** When we compare the Energy Balance Diagrams, we can see that opening the windows has almost no effect on the amount of energy entering the buildling. This is more of a commentary on the usefulness of Energy Balance Diagrams than it is on the effectiveness of natural ventilation. Natural ventilation does not prevent solar energy from entering the zone, it just removes the heat once it is already there. The mpact of natural ventilation therefore appears as a change in the balance of energy leaving the zone, in the lower-half of the energy balance diagram. 
+**4.03** When we compare the Energy Balance Diagrams, we can see that opening the windows has almost no effect on the amount of energy entering the building. This is more of a commentary on the usefulness of Energy Balance Diagrams than it is on the effectiveness of natural ventilation. Natural ventilation does not prevent solar energy from entering the zone, it just removes the heat once it is already there. The impact of natural ventilation therefore appears as a change in the balance of energy leaving the zone, in the lower-half of the energy balance diagram. 
 ![004_open-windows](https://user-images.githubusercontent.com/44324576/52435462-3465c000-2b12-11e9-98e4-19c909b93399.gif)
 
-_Note the energy removed from the zone by ventilation appears as 'storage'.This is because we have not yet connected the natural ventilation to the Honeybee_Construct Energy Balance component in our original Single Zone Model, see the component in green below:
+_Note the energy removed from the zone by ventilation appears as 'storage'.This is because we have not yet connected the natural ventilation to the Honeybee_Construct Energy Balance component in our original Single Zone Model, see the component in green below:_
 ![006_openwindows_connectnatventenergy](https://user-images.githubusercontent.com/44324576/52437574-852be780-2b17-11e9-9432-f299c91472c9.jpg)
 
  
-**4.04** To understand natural ventilation's impact on comfort, we have to graph temperature. For this, we use Ladybug to visualize the implications of the min/max temperature inputs from step **4.01**. Below is a graph of all hours of the year. The days run horizontally, and each vertical strip of color represents 24 hours. The graph below shows how temperatures fluxuate through January and December.
+**4.04** To understand natural ventilation's impact on comfort, we have to graph temperature. For this, we use Ladybug to visualize the implications of the min/max temperature inputs from step **4.01**. Below is a graph of all hours of the year. The days run horizontally, and each vertical strip of color represents 24 hours. The graph below shows how temperatures fluctuate through January and December.
 ![rh_006_openwindows_diagram](https://user-images.githubusercontent.com/44324576/52436054-89560600-2b13-11e9-8087-304579af9e2b.jpg)
 
 
-**4.05** The follwing chart is identical to the one above, except that it shows the entire year. The first image shows all hours of the year, colored by temperature. The second image shows only those hours for which the exterior temperature is above 12C, and the final image shows only those hours for which there is a potential for natural ventilation based upon this criteria. 
+**4.05** The following chart is identical to the one above, except that it shows the entire year. The first image shows all hours of the year, colored by temperature. The second image shows only those hours for which the exterior temperature is above 12C, and the final image shows only those hours for which there is a potential for natural ventilation based upon this criteria. 
 ![005_temperatures-demo](https://user-images.githubusercontent.com/44324576/52436707-3f6e1f80-2b15-11e9-8004-bf9d1a382078.gif)
 
 **4.06** This graph can be created with components from Ladybug. Pay special attention to the conditional statement input for a Ladybug_3D Chart, and you can create an all-black graph by dropping two black swatches into the customColors input of the Ladybug_Legend Parameters component. More examples of customizing data visualizations can be found here: http://hydrashare.github.io/hydra/viewer?owner=mostaphaRoudsari&fork=hydra_1&id=Customize_weather_data_visualization_with_3D_Chart&slide=0&scale=1&offset=0,0
 ![gh_04 temperature graph](https://user-images.githubusercontent.com/44324576/52436944-e783e880-2b15-11e9-8cc5-8ea4f309681c.png)
 
-_Note that we have hidden the wires to this component in the overview diagram, for sake of making the diagrams in this guide more ledgible. To hide wires, simply right-click the terminal and select 'Hidden' from the dropdown_
+_Note that we have hidden the wires to this component in the overview diagram, for sake of making the diagrams in this guide more legible. To hide wires, simply right-click the terminal and select 'Hidden' from the drop-down_
 ![hidden wires](https://user-images.githubusercontent.com/44324576/52437724-e2279d80-2b17-11e9-9204-3482033d707a.JPG)
