@@ -26,7 +26,7 @@ _Note the energy removed from the zone by ventilation appears as 'storage'.This 
 ![006_openwindows_connectnatventenergy](https://user-images.githubusercontent.com/44324576/52437574-852be780-2b17-11e9-9432-f299c91472c9.jpg)
 
  
-**4.04** To understand natural ventilation's impact on comfort, we have to graph temperature. For this, we use Ladybug to visualize the implications of the min/max temperature inputs from step **4.01**. Below is a graph of all hours of the year. The days run horizontally, and each vertical strip of color represents 24 hours. The graph below shows how temperatures fluctuate through January and December.
+**4.04** The graph of exterior temperatures tells us when this natural ventilation is actually ocurring. For this, we use Ladybug to visualize the implications of the min/max temperature inputs from step **4.01**. Below is a graph of all hours of the year. The days run horizontally, and each vertical strip of color represents 24 hours. The graph below shows how temperatures fluctuate through January and December.
 ![rh_006_openwindows_diagram](https://user-images.githubusercontent.com/44324576/52436054-89560600-2b13-11e9-8087-304579af9e2b.jpg)
 
 
@@ -38,3 +38,5 @@ _Note the energy removed from the zone by ventilation appears as 'storage'.This 
 
 _Note that we have hidden the wires to this component in the overview diagram, for sake of making the diagrams in this guide more legible. To hide wires, simply right-click the terminal and select 'Hidden' from the drop-down_
 ![hidden wires](https://user-images.githubusercontent.com/44324576/52437724-e2279d80-2b17-11e9-9204-3482033d707a.JPG)
+
+**4.07 However, we have not actually graphed the temperatures inside the zone yet. To accomplish this, 
