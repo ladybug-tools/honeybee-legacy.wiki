@@ -49,7 +49,7 @@
 
 [How to Model Open-Plan Spaces](Open-Plan-Spaces)
 
-[Equipment Schedules](Equipment-Schedules)
+[Custom Equipment Schedules](Equipment-Schedules)
 
 [Custom Materials and Constructions](Custom-Materials-and-Constructions)
 
