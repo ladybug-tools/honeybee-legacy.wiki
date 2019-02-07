@@ -52,3 +52,5 @@
 [Custom Materials and Constructions](Custom-Materials-and-Constructions)
 
 [Ventilation Networks](Ventilation-Networks)
+
+[Seasonal Vegetation](Seasonal-Vegetation)
