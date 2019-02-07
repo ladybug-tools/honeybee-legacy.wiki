@@ -25,6 +25,6 @@ _A full explanation of the Ladybug_skyDome component is beyond the scope of this
 ![003_contextshadingskydome](https://user-images.githubusercontent.com/44324576/52426407-358cf200-2afe-11e9-82fe-3ce4d4781fd5.jpg)
 
 
- **2.05** If we overlay this diagram on our model, we can see that the canopy protecting the eastern side of the house is fairly effective, but the south and west sides of the house are left unprotected. This is the primary reason that high performance windows are more effective than shading in the analysis above. We can also see that the two trees probably don't block much of the sun because the most intense sunlight (red and orange) arrives from an altitude that is too acute to be shaded by the trees.  
+ **2.05** If we overlay this diagram on our model, we can see that the canopy protecting the eastern side of the house is fairly effective, but the south and west sides of the house are left unprotected. This is the primary reason that high performance windows are more effective than shading in the analysis above. We can also see that some of the most intense sunlight arrives from an altitude that is too acute to be shaded by the trees.  
 ![003_contextshadingskydome_edit](https://user-images.githubusercontent.com/44324576/52424173-bb5a6e80-2af9-11e9-9460-a73456b6994a.jpg)
 
