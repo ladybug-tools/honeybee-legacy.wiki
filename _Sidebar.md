@@ -33,14 +33,12 @@
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
-[Passive 1 - Materials - High Performance Window](Materials-‐-High-Performance-Window)
+[Passive 1 - Materials - High Performance Window Example](Materials-‐-High-Performance-Window)
 
-[Passive 2 - Materials - Advanced](Materials-‐-Advanced)
+[Passive 2 - Geometry - Shade Example](Geometry-‐-Shade)
 
-[Passive 3 - Geometry - Shade](Geometry-‐-Shade)
+[Passive 3 - Equipment - Lighting Example](Equipment-‐-Lighting)
 
-[Passive 4 - Equipment - Lighting](Equipment-‐-Lighting)
+[Passive 4 - Ventilation - Open Windows Example](Ventilation-‐-Open-Windows)
 
-[Passive 5 - Ventilation - Open Windows](Ventilation-‐-Open-Windows)
-
-[Passive 6 - Schedules - Night Flushing](Schedules-‐-Night-Flushing-Schedule)
+[Passive 5 - Schedules - Night Flushing Example](Schedules-‐-Night-Flushing-Schedule)
