@@ -39,4 +39,12 @@ _Note the energy removed from the zone by ventilation appears as 'storage'.This 
 _Note that we have hidden the wires to this component in the overview diagram, for sake of making the diagrams in this guide more legible. To hide wires, simply right-click the terminal and select 'Hidden' from the drop-down_
 ![hidden wires](https://user-images.githubusercontent.com/44324576/52437724-e2279d80-2b17-11e9-9204-3482033d707a.JPG)
 
-**4.07 However, we have not actually graphed the temperatures inside the zone yet. To accomplish this, 
+**4.07** Finally, we want to actually evaluate these strategies in terms of their impact on the comfort of the space inside. To do this, we will need to use the adaptive comfort model and graph the results. This is located near the end of our definition:
+![gh_000_overview_final](https://user-images.githubusercontent.com/44324576/52441180-52d2b800-2b20-11e9-85a7-2654e114c562.png)
+
+**4.08** Zooming in, we can see that the Ladybug_Adaptive Comfort component requires several sources of data. The drybulb temperature and mean radiant temperatures are outputs from our simulation. It also requires the outdoor temperature, because as we explained in the introductory section on comfort models, adaptive comfort is based upon occupant's recent experience, and therefore a record of outdoor temperatures is also necessary for this calculation.
+
+![gh_adaptive comfort](https://user-images.githubusercontent.com/44324576/52441428-cecd0000-2b20-11e9-9c28-60dd9e8ea861.png)
+
+**4.09** Here are three resulting graphs, which compare an initial scenario without any strategies, to a scenario with natural ventilation only, to a scenario with all strategies:
+![07_comfort-graph_2-stratgies-gif](https://user-images.githubusercontent.com/44324576/52441922-418aab00-2b22-11e9-858f-c2ad86d5598e.gif)
