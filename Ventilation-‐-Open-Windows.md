@@ -46,5 +46,5 @@ _Note that we have hidden the wires to this component in the overview diagram, f
 
 ![gh_adaptive comfort](https://user-images.githubusercontent.com/44324576/52441428-cecd0000-2b20-11e9-9c28-60dd9e8ea861.png)
 
-**4.09** Here are three resulting graphs, which compare an initial scenario without any strategies, to a scenario with natural ventilation only, to a scenario with all strategies:
+**4.09** Here are two resulting graphs, which compare an initial scenario without any strategies, to a scenario with natural ventilation only.
 ![07_comfort-graph_2-stratgies-gif](https://user-images.githubusercontent.com/44324576/52441922-418aab00-2b22-11e9-858f-c2ad86d5598e.gif)
