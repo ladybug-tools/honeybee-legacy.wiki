@@ -1,4 +1,8 @@
-http://doe2.com/download/DOE-22/DOE22Vol4-Libraries.pdf
+Resources on Materials:
+ - 2009 ASHRAE Handbook of Fundamentals
+- DOE-2 software has a library of materials with characteristics, http://doe2.com/download/DOE-22/DOE22Vol4-Libraries.pdf
+
+- Sustainable Home Refurbishment, David Thorpe, Earthscan expert issues (p 23) (mostly residential).
 
 
 ![appx_zonefromsurfaces](https://user-images.githubusercontent.com/44324576/52409065-a7504600-2ad4-11e9-90c3-7fd2191c6874.jpg)
