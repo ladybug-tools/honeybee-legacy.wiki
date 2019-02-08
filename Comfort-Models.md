@@ -10,7 +10,7 @@ The Predicted Mean Vote (PMV) model is the only model recognized as valid for ai
 
 This heat balance depends on many factors. Obviously, environmental conditions are important. High differences in temperature will lead to more heat gain/loss, high humidity makes it harder to cool off by sweating, and air movement accelerates heat loss/gain. Physiological heat balance also depends on our bodily makeup. For instance, some people have higher metabolisms than others, the elderly often feel colder than the young, infants are quite sensitive to any extreme, etc. 
 
-These physiological factors are modeled using a combination of the following factors:
+These physiological heat flows are modeled using a combination of the following variables:
 - Air temperature
 - Humidity
 - Air velocity
