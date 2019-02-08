@@ -1,4 +1,13 @@
-This is a walk-through for creating energy models using Honeybee. The guide covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. Honeybee uses components from Ladybug, which is another open-source plugin for Grasshopper designed for importing climate data, visualizing the data, and performing geometric analysis. 
+This is a walk-through for creating energy models using Honeybee. 
+
+The **Single Zone Model** guide covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. Honeybee uses components from Ladybug, which is another open-source plugin for Grasshopper designed for importing climate data, visualizing the data, and performing geometric analysis. 
+
+The **Comparing Passive Strategies** builds upon the final chapter of the Single Zone Model, to explain the framework Honeybee uses for adding more layers of nuance to your simulation. This section covers a very basic example of five common design strategies. This chapter is intended as an intermediate step to make it possible to dig into more advanced topics.
+
+From this point forward, the format of these tutorials changes. Instead of walking through a sequential set of step-by-step instructions, the guide branches out into isolated advanced-level topics. These are organized around common design issues. There are several reasons for this transition:
+1. It would be impossible for us to write a single sequential tutorial that meets everyone's needs. 
+2. Designers are often looking for methods of evaluating a specific design problem, and this way the guide can act as a repository of methods / best-practices.
+3. This format makes it much easier for others to contribute to the guide.
 
 The relationship between Rhino, Grasshopper, Ladybug, Honeybee and the simulation engines Honeybee communicates with is described in the diagram below. Ladybug is the simpler tool to use, and it provides many tools valuable to the early design phases. Honeybee makes it possible to delve much deeper and provide more nuanced analysis.
 
