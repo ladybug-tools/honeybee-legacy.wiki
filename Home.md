@@ -4,7 +4,7 @@ The **Single Zone Model** guide covers creating suitable geometry in Rhino, spec
 
 The **Comparing Passive Strategies** builds upon the final chapter of the Single Zone Model, to explain the framework Honeybee uses for adding more layers of nuance to your simulation. This section covers a very basic example of five common design strategies. This chapter is intended as an intermediate step to make it possible to dig into more advanced topics.
 
-In **Advanced Topics**, the format of these tutorials changes. Instead of walking through a sequential set of step-by-step instructions, the guide branches out to address methods for addressing specific design issues. These are organized around common design issues. There are several reasons for this transition:
+In **Advanced Topics**, the format of these tutorials changes. Instead of walking through a sequential set of step-by-step instructions, the guide branches out to address methods for addressing specific modeling techniques / design issues. There are several reasons for this transition:
 1. It would be impossible for us to write a single sequential tutorial that meets everyone's needs. 
 2. Designers are often looking for methods of evaluating a specific design problem, and this way the guide can act as a repository of methods / best-practices.
 3. This format makes it much easier for others to contribute to the guide.
