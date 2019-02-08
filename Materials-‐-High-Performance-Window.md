@@ -21,6 +21,10 @@ _Note you can add additional layers to an EP construction by zooming into the co
 **1.05** Now we need to add layers of material to this construction. Honeybee contains a variety of components for specifying materials (see tab 06 | Energy | Materials) that can be attached as layers to an EP Construction. The simplest way to model a window is to use the EnergyPlus Window Material, which is intended to describe an entire window assembly. This makes it easy to plug in values from manufacturers which describe an entire window rather than a specific material.
 ![gh_02_hpwindow_0001_02](https://user-images.githubusercontent.com/44324576/52409825-e41d3c80-2ad6-11e9-80c7-7ce489dc8662.jpg)
 
+_Here is a preview of Honeybee Materials Menu:_ 
+![hp windows materials](https://user-images.githubusercontent.com/44324576/52495175-32623680-2bd0-11e9-95ae-c3eafbb3b9d8.JPG)
+
+
 **1.06** Assign the U-Value as 2, Solar Heat Gain Coefficient as 0.25, and Visible Transmittance of the window as 0.55. The U-Value is a measure of insulation, the Solar Heat Gain Coefficient is a measure of how much solar energy enters the glass, and Visible Transmittance is a measure of how much visible light enters the window. 
 
 _Note the distinction between **Transmittance**, which is the measured ratio of light at normal incidence, versus **transmissivity**, which is the ratio of the total light that passes through the glass. We're not using Radiance here, but Radiance glazing parameters require transmissivity and glazing manufacturers often quote transmittance._
