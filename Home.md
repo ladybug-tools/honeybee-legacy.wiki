@@ -2,7 +2,7 @@ This is a walk-through for creating energy models using Honeybee.
 
 The **Single Zone Model** guide covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. Honeybee uses components from Ladybug, which is another open-source plugin for Grasshopper designed for importing climate data, visualizing the data, and performing geometric analysis. 
 
-The **Comparing Passive Strategies** builds upon the final chapter of the Single Zone Model, to explain the framework Honeybee uses for adding more layers of nuance to your simulation. This section covers a very basic example of five common design strategies. This chapter is intended as an intermediate step to make it possible to dig into more advanced topics.
+The **Comparing Passive Strategies** builds upon the final chapter of the Single Zone Model, to explain the framework Honeybee uses for adding more layers of nuance to your simulation. This section shows how to modify a single zone model to study five common design strategies. This chapter is intended as an intermediate step to make it possible to dig into more advanced topics.
 
 In **Advanced Topics**, the format of these tutorials changes. Instead of walking through a sequential set of step-by-step instructions, the guide branches out to address methods for addressing specific modeling techniques / design issues. There are several reasons for this transition:
 1. It would be impossible for us to write a single sequential tutorial that meets everyone's needs. 
