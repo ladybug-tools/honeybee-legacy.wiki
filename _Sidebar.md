@@ -45,16 +45,18 @@
 
 # Advanced Topics [WIP]
 
-[[WIP] Detailed Surface-by-Surface Zone Modeling](Surface‐by‐Surface-Zone-Modeling)
+[[WIP] Multi-Zone Model](Multi‐Zone-Model)
 
-[How to Model Open-Plan Spaces](Open-Plan-Spaces)
+[[WIP] Modeling Zones with Multiple Materials](Surface‐by‐Surface-Zone-Modeling)
 
-[Custom Equipment Schedules](Equipment-Schedules)
+[[WIP] Modeling Open-Plan Spaces](Open-Plan-Spaces)
 
-[Custom Materials and Constructions](Custom-Materials-and-Constructions)
+[[WIP] Custom Equipment Schedules](Equipment-Schedules)
 
-[Ventilation Networks](Ventilation-Networks)
+[[WIP] Custom Materials and Constructions](Custom-Materials-and-Constructions)
 
-[Seasonal Vegetation](Seasonal-Vegetation)
+[[WIP] Ventilation Networks](Ventilation-Networks)
 
-[Applicability of Comfort Models](Applicability-of-Comfort-Models)
+[[WIP] Seasonal Vegetation](Seasonal-Vegetation)
+
+[[WIP] Applicability of Comfort Models](Applicability-of-Comfort-Models)
