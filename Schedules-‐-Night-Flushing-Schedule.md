@@ -37,7 +37,7 @@
 **5.12** Here is the resulting Energy Balance Diagram. Note that almost all fo the cooling is attributed to natural ventilation now.
 ![008_night flush](https://user-images.githubusercontent.com/44324576/52487702-764c4000-2bbe-11e9-825a-b94dcb93cb4f.jpg)
 
-**5.13** Revisiting the comfort graph we created in step 4 on natural ventilation, we have now added the impat of night-flushing on the comforg generally. You can see that we have reduced the number of hours for which it is too hot, but the house is also too cold to be comfortable for a significant part of the year. 
+**5.13** Revisiting the comfort graph we created in step 4 on natural ventilation, we have now added the impact of night-flushing on the comfort generally. You can see that we have greatly reduced the number of hours for which it is too hot, but the house is also now too cold to be comfortable for a significant part of the year. 
 ![06_comfort-graph_gif](https://user-images.githubusercontent.com/44324576/52487737-95e36880-2bbe-11e9-8f0d-b4f8883b2a92.gif)
 
 
