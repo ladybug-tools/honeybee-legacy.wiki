@@ -59,4 +59,4 @@
 
 [[WIP] Seasonal Vegetation](Seasonal-Vegetation)
 
-[[WIP] Applicability of Comfort Models](Applicability-of-Comfort-Models)
+[[WIP] Comfort Maps](Comfort-Maps)
