@@ -45,7 +45,7 @@
 
 # Advanced Topics [WIP]
 
-[Detailed Surface-by-Surface Zone Modeling](Surface‐by‐Surface-Zone-Modeling)
+[[WIP] Detailed Surface-by-Surface Zone Modeling](Surface‐by‐Surface-Zone-Modeling)
 
 [How to Model Open-Plan Spaces](Open-Plan-Spaces)
 
