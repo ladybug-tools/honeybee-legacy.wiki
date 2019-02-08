@@ -9,6 +9,8 @@ In **Advanced Topics**, the format of these tutorials changes. Instead of walkin
 2. Designers are often looking for methods of evaluating a specific design problem, and this way the guide can act as a repository of methods / best-practices.
 3. This format makes it much easier for others to contribute to the guide.
 
+## Overview of Honeybee Energy Modeling Workflow
+
 The relationship between Rhino, Grasshopper, Ladybug, Honeybee and the simulation engines Honeybee communicates with is described in the diagram below. Ladybug is the simpler tool to use, and it provides many tools valuable to the early design phases. Honeybee makes it possible to delve much deeper and provide more nuanced analysis.
 
 ![depth of analysis](https://user-images.githubusercontent.com/44324576/51753145-60685680-20b9-11e9-8526-299586429511.png)
@@ -17,8 +19,6 @@ The relationship between Rhino, Grasshopper, Ladybug, Honeybee and the simulatio
 Both Honeybee and Ladybug are necessary for following this guide, but it is not necessary to read the guides on Ladybug before proceeding. Minimum knowledge of Ladybug is covered here. 
 If you are only interested in geometric analysis, Ladybug may be sufficient. For example, Ladybug can calculate the direction of sunlight at any given time, and even the number of hours of direct sunlight shining on a given piece of geometry over a year. However, Honeybee is necessary for anything that requires accounting for materials, like raytracing calculations of diffuse daylight, accounting for the resulting heat gains, simulating temperatures, or estimating total energy consumption.
 
-
-## Overview of Honeybee Energy Modeling Workflow
 ![000_honeybee relation to other engines](https://user-images.githubusercontent.com/44324576/49177299-298df280-f34d-11e8-9f48-40bc1bac363c.jpg)
 
 It's important to make one distinction clear: Honeybee does not actually run simulations.  Honeybee is an interface that creates instructions for other software programs ('engines') to run simulations.
