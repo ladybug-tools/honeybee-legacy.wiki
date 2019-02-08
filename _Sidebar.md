@@ -15,7 +15,7 @@
 
 # Single Zone Model
 
-[Example File Download](Example-File-Download)
+[[WIP] Example File Download](Example-File-Download)
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
 
@@ -30,6 +30,8 @@
 [Step 5 - Iterating to improve design](Iterating-to-improve-design)
 
 # Comparing Passive Strategies 
+
+[[WIP] Example File Download](CPS-Example-File-Download)
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
