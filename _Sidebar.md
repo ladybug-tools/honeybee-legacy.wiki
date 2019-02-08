@@ -29,7 +29,7 @@
 
 [Step 5 - Iterating to improve design](Iterating-to-improve-design)
 
-# Work in Progress - Comparing Passive Strategies 
+# Comparing Passive Strategies 
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
@@ -43,7 +43,7 @@
 
 [Passive 5 - Schedules - Night Flushing](Schedules-‐-Night-Flushing-Schedule)
 
-# Advanced Topics
+# Advanced Topics [WIP]
 
 [Detailed Surface-by-Surface Zone Modeling](Surface‐by‐Surface-Zone-Modeling)
 
