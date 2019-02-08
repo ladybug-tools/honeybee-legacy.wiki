@@ -28,7 +28,7 @@ _Note the distinction between **Transmittance**, which is the measured ratio of 
 
 **1.07** Now we can connect this construction to the Honeybee_AddHBGlz component to assign the material to the windows we modeled. ![gh_001_passive 1](https://user-images.githubusercontent.com/44324576/52228338-6b3d9b00-28b2-11e9-8cea-4fc05f449fbb.png)
 
-**1.08** Re-run the Simulation by clicking the false start toggle and examine the Energy Balance diagram. As you can see below, when we compare the Energy Balance Diagram of the house with and without the high performance window, it significantly reduces solar heat gain.
+**1.08** Re-run the Simulation by clicking the false start toggle and examine the Energy Balance Diagram. As you can see below, when we compare the Energy Balance Diagram of the house with and without the high performance window, it significantly reduces solar heat gain.
 ![001_nostrategyvshighperformancewindow](https://user-images.githubusercontent.com/44324576/52350919-e2496f80-2a29-11e9-9614-7e161f37bb3c.gif)
 
 
