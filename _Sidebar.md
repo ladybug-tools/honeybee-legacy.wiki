@@ -53,7 +53,7 @@
 
 [[WIP] Modeling Open-Plan Spaces](Open-Plan-Spaces)
 
-[[WIP] Custom Equipment Schedules](Equipment-Schedules)
+[[WIP] Custom Schedules](Custom-Schedules)
 
 [[WIP] Custom Materials and Constructions](Custom-Materials-and-Constructions)
 
