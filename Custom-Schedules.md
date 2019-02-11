@@ -11,7 +11,8 @@ Schedules
 - EPW national holidays 
 - assigning schedules to zones
 - searching for schedules 
-- 
+- internalizing data on schedules you use often
+
 - abbreviations for types of schedules
     - EQUIP - Equipment. A value between 0 and 1 representing the portion of the total equipment running at a given point in time. This amount is specified using the Honeybee_Set EnergyPlus Zone Loads component.
     - CLGSETP - cooling set point. A temperature. When the zone is above the temperature the cooling system to turn on, when it is below this temperature the cooling system will turn off.
