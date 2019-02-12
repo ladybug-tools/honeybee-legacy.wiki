@@ -31,10 +31,10 @@
 **5.10** You can see that Grasshopper is only passing the name of the IDF file by connecting a pannel to the schedule output.
 ![nightflush__0005_06](https://user-images.githubusercontent.com/44324576/52489024-81ed3600-2bc1-11e9-82a7-92b2bbda53af.jpg)
 
-**5.11** Finally, we will specify the size of the windows which is operable for night-flushing. We write 1 for demonstration purposes here, which assumes that the windows area all on hinged doors that can fully open. 
+**5.11** Finally, we will specify the size of the windows which is operable for night-flushing. We write 1 for demonstration purposes here, which assumes that the entire window area is open. In reality, this would mean a window on a a hinged door that can swing fully open, as opposed to a sliding window which cannot ever have more than 50% of its area open. 
 ![nightflush__0006_end](https://user-images.githubusercontent.com/44324576/52489025-81ed3600-2bc1-11e9-8781-8c948a26dbcc.jpg)
 
-**5.12** Here is the resulting Energy Balance Diagram. Note that almost all fo the cooling is attributed to natural ventilation now.
+**5.12** Here is the resulting Energy Balance Diagram. Note that almost all of the cooling is attributed to natural ventilation now.
 ![008_night flush](https://user-images.githubusercontent.com/44324576/52487702-764c4000-2bbe-11e9-825a-b94dcb93cb4f.jpg)
 
 **5.13** Revisiting the comfort graph we created in step 4 on natural ventilation, we have now added the impact of night-flushing on the comfort generally. You can see that we have greatly reduced the number of hours for which it is too hot, but the house is also now too cold to be comfortable for a significant part of the year. 
