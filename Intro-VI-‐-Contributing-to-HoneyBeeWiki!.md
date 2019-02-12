@@ -24,8 +24,8 @@ As for maintaining formatting, use the the Single Zone Model as a style and form
 To upload images in markdown, simply create a new issue on the wiki and drag-and-drop an image file into the issue comment section. Try this link: https://github.com/mostaphaRoudsari/honeybee/issues/new
 
 So, the overall process for making images, and uploading them is:
-1. Set up the example file you'd like to capture. 
-2. create a step-by-step series of images from a high-res image capture.
+1. Set up the example Grasshopper/Rhino file you'd like to capture. 
+2. create a step-by-step series of images by running a high-res image capture from grasshopper, or 'ViewCapturetoFile' in Rhino (note that Rhino 5 users may want to try _ViewCapturetoFile with an underscore in front).
 3. export these images to a folder on your computer
 4. drag those images into a 'new issue' topic (see link above) to automatically upload them to Github and create a piece of markdown code.
 5. Paste this markdown code into your code-editor, like VS Code for example (or directly into the HoneyBee Wiki)
