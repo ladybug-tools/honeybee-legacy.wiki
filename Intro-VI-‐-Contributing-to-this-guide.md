@@ -15,3 +15,15 @@ For those of you who would like to contribute to this project, let this page ser
 - On pages which are currently under development, here is a method for creating an exclamation icon. Use this to indicate that there is a problem with this area of the guide, and provide notes about your doubt in **bold**. 
 \<img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
  <img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
+
+### Creating Drawings Directly from Rhino
+All the images in this guide have been screen-printed directly from Rhino 6. Here are notes on creating the drawings themselves:
+- Use the 'arctic' preview setting 
+- Type 'LinetypeDisplay' into Rhino's command line and turn it on. 
+- Type 'SetLineTypeScale' into Rhino's command line and enter 250. 
+- You should now be able to edit line types and scales under Rhino Layers. 
+- I have been exporting images at 1000x600 pixels to keep files small.
+- 'Dot' can be helpful for labeling in Rhino.
+- Type 'Options' in Rhino command line, scroll to 'Display Modes' on the bottom, create a new one, and change the following inputs:
+ - Change the Background color to white.
+ - Under 'Objects' go to 'Curves' and set the diameter to 1 pixel. 
