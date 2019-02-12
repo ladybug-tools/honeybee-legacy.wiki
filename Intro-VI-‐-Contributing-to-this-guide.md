@@ -24,6 +24,4 @@ All the images in this guide have been screen-printed directly from Rhino 6. Her
 - You should now be able to edit line types and scales under Rhino Layers. 
 - I have been exporting images at 1000x600 pixels to keep files small.
 - 'Dot' can be helpful for labeling in Rhino.
-- Type 'Options' in Rhino command line, scroll to 'Display Modes' on the bottom, create a new one, and change the following inputs:
- - Change the Background color to white.
- - Under 'Objects' go to 'Curves' and set the diameter to 1 pixel. 
+- Type 'Options' in Rhino command line, scroll to 'Display Modes' on the bottom, create a new one, and change the following inputs: 1) Change the Background color to white. 2) Under 'Objects' go to 'Curves' and set the diameter to 1 pixel. 
