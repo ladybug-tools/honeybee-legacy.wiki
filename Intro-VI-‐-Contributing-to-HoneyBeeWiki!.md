@@ -27,10 +27,11 @@ So, the overall process for making images, and uploading them is:
 1. Set up the example Grasshopper/Rhino file you'd like to capture. 
 2. create a step-by-step series of images by running a high-res image capture from grasshopper, or 'ViewCapturetoFile' in Rhino (note that Rhino 5 users may want to try _ViewCapturetoFile with an underscore in front).
 3. export these images to a folder on your computer
-4. drag those images into a 'new issue' topic (see link above) to automatically upload them to Github and create a piece of markdown code.
-5. Paste this markdown code into your code-editor, like VS Code for example (or directly into the HoneyBee Wiki)
-6. Preview the image as it appears among your text formatted in markdown
-7. Once you're satisfied, then go to edit the HoneyBee Wiki page, and paste the markdown in.
+4. Edit these files in photoshop
+4. Drag the edited images into a 'new issue' topic on Github (see link above) to automatically upload them to Github and create a piece of markdown code and internet link to the image that can be inserted anywhere.
+5. Paste this markdown code into your code-editor, like VS Code for example (or directly into the HoneyBee Wiki if you don't care about previewing the result while writing code)
+6. Preview the image as it appears among your text formatted in markdown. 
+7. Once you're satisfied, then go to edit the HoneyBee Wiki page, and paste the markdown code in.
 8. Save the page.
 
 I managed this process by using multiple desktops in Windows 10. At the very far right I had Desktop 5 with rhino/grasshopper, then Desktop 4 with photoshop for editing the output, followed by Desktop 3 with side-by-side windows explorer and honeybee New Issue so I could drag the images to a new issue, followed by Desktop 2 with Visual Studio Code where I could test the markdown snippets generated and preview the output, and finally Desktop 1 with the HoneyBee Wiki page I was editing to upload the result.
