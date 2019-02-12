@@ -11,7 +11,7 @@ This wiki is written in Markdown, a very simple coding language that makes it ea
 Here is a cheatsheet on Markdown: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 ### Formatting
-As for maintaining formatting, use the the Single Zone Model as a style and formatting guide. The most important point to mention here is that all steps should be marked in bold, by typing two asterisks, '**' before and after the text. Eash step should be clearly numbered by section number, followed by a decimal point, followed by step number. For example, **iii.05** would refer to introduction III, step 5. **This will make it easy to refer to the guide on the forums when people need help!**
+As for maintaining formatting, use the the Single Zone Model as a style and formatting guide. The most important point to mention here is that all steps should be marked in bold and clearly numbered by section number, followed by a decimal point, followed by step number. For example, **iii.05** would refer to introduction III, step 5. **This will make it easy to refer to the guide on the forums when people need help!**
 
 
 ### When creating example grasshopper files
