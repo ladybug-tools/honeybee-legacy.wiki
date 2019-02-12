@@ -58,6 +58,8 @@ All the images in this guide have been screen-printed directly from Rhino 6. Her
 - Type 'LinetypeDisplay' into Rhino's command line and turn it on. 
 - Type 'SetLineTypeScale' into Rhino's command line and enter 250. 
 - You should now be able to edit line types and scales under Rhino Layers. 
-- I have been exporting images at 1000x600 pixels to keep files small.
+- Best practice is to create a named view for each file you export, so that if you need to come back an edit the file it is easy to create a duplicate. 
+- To start a drawing for a new step duplicate the layer and objects. This can be done by right-clicking the layer in the layer menu and click 'duplicate layer and objects', and then re-naming the layer with the step number. This way it is easy to go back and edit drawings.  
+- I have been exporting images at 1000x600 pixels to keep files small. This can be done using 'viewcapturetofile'
 - 'Dot' can be helpful for labeling in Rhino.
 - Type 'Options' in Rhino command line, scroll to 'Display Modes' on the bottom, create a new one, and change the following inputs: 1) Change the Background color to white. 2) Under 'Objects' go to 'Curves' and set the diameter to 1 pixel. 
