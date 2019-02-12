@@ -48,7 +48,7 @@ Tap the icon of a pencil above the table of contents to edit it. Each entry has 
 ### Marking Incomplete Pages
 - When working on a page or section which is in a very rough-state, either mark it with [WIP] for work in progress, or simply exclude it from the Table of Contents. It will show up in the 'pages' section above the table of contents, which makes it publicly accessible for other editors to pick up where you left off, but only those who are actively looking for the page will come across it.
 
-- On pages which are currently under development, here is a method for creating an exclamation icon. Use this to indicate that there is a problem with this area of the guide, and provide notes about your doubt in **bold**. 
+- If there is a problem on an existing page, here is a method for creating an exclamation icon. Use this to indicate that there is a problem with this area of the guide, and provide notes about your doubt in **bold**. 
 \<img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
  <img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
 
