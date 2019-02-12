@@ -36,7 +36,7 @@ So, the overall process for making images, and uploading them is:
 
 I managed this process by using multiple desktops in Windows 10. At the very far right I had Desktop 5 with rhino/grasshopper, then Desktop 4 with photoshop for editing the output, followed by Desktop 3 with side-by-side windows explorer and honeybee New Issue so I could drag the images to a new issue, followed by Desktop 2 with Visual Studio Code where I could test the markdown snippets generated and preview the output, and finally Desktop 1 with the HoneyBee Wiki page I was editing to upload the result.
 
-### To create step-by-step series of images using grasshopper and Photoshop
+### To create step-by-step series of images using Grasshopper and Photoshop
 Once you have created a Grasshopper file you would like to use in the tutorial as a step-by-step series of images, go to the grasshopper menu, go to file, and export a high-res image. This will create a hi-res image of the entire canvas. Then, take this file into Photoshop and crop the image as you see fit. Then, you can duplicate the layer, create an entirely black mask and paint with white in the layer masks to 'reveal' the first step of the high-res image. Duplicate that first layer (which shows the first step of your tutorial) and continue painting white in the layer mask to reveal the second step. Duplicate the layer again, and reveal up to the third step, and so-on. When this series of layers is complete, you can export all of them at once by going to the menu under File / Scripts / Export Layers to Files. 
 
 ### Capturing Grasshopper Canvas activity
