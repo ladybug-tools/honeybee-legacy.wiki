@@ -23,6 +23,18 @@ As for maintaining formatting, use the the Single Zone Model as a style and form
 ### Uploading Images
 To upload images in markdown, simply create a new issue on the wiki and drag-and-drop an image file into the issue comment section. Try this link: https://github.com/mostaphaRoudsari/honeybee/issues/new
 
+So, the overall process for making images, and uploading them is:
+1. Set up the example file you'd like to capture. 
+2. create a step-by-step series of images from a high-res image capture.
+3. export these images to a folder on your computer
+4. drag those images into a 'new issue' topic (see link above) to automatically upload them to Github and create a piece of markdown code.
+5. Paste this markdown code into your code-editor, like VS Code for example (or directly into the HoneyBee Wiki)
+6. Preview the image as it appears among your text formatted in markdown
+7. Once you're satisfied, then go to edit the HoneyBee Wiki page, and paste the markdown in.
+8. Save the page.
+
+I managed this process by using multiple desktops in Windows 10. At the very far right I had Desktop 1 with rhino/grasshopper, Then Desktop 2 with photoshop for editing the output, followed by Desktop 3 with side-by-side windows explorer and honeybee New Issue so I could drag the images to a new issue, followed by Desktop 4 with Visual Studio Code where I could test the markdown snippets generated and preview the output, and finally Desktop 5 with the HoneyBee Wiki page I was editing to upload the result.
+
 ### To create step-by-step series of images using grasshopper and Photoshop
 Once you have created a Grasshopper file you would like to use in the tutorial as a step-by-step series of images, go to the grasshopper menu, go to file, and export a high-res image. This will create a hi-res image of the entire canvas. Then, take this file into Photoshop and crop the image as you see fit. Then, you can duplicate the layer, create an entirely black mask and paint with white in the layer masks to 'reveal' the first step of the high-res image. Duplicate that first layer (which shows the first step of your tutorial) and continue painting white in the layer mask to reveal the second step. Duplicate the layer again, and reveal up to the third step, and so-on. When this series of layers is complete, you can export all of them at once by going to the menu under File / Scripts / Export Layers to Files. 
 
