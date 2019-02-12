@@ -1,6 +1,6 @@
 Hello and thanks for your interest in contributing to the HoneyBee Wiki!
 
-This page is intended to serve as a home for sharing Markdown tips, work-arounds, points of hygiene, and other important notes for contributing to this wiki itself. As I wrote this guide, there were many considerations for streamlining the process of creating tutorials that are worth sharing. This is to take the pain out of starting the process of contributing tutorials for Honeybee.
+This page is intended to serve as a home for sharing Markdown tips, work-arounds, points of hygiene, and other important notes for contributing to this wiki itself. As Alexander Jacobson wrote this guide, he came accross many considerations for streamlining the process of creating tutorials that are worth sharing. This page should take some of the pain out of creating future tutorials for Honeybee.
 
 ### Topics to contribute
 If you would like to take on a topic of your own, there is a list of important but still incomplete topics in the table of contents, all marked with [WIP] for Work In Progress.
