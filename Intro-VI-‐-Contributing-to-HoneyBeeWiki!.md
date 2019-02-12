@@ -3,7 +3,10 @@ Hello and thanks for your interest in contributing to the HoneyBee Wiki!
 This page is intended to serve as a home for sharing Markdown tips, work-arounds, points of hygiene, and other important notes for contributing to this wiki itself. As I wrote this guide, there were many considerations for streamlining the process of creating tutorials that are worth sharing. This is to take the pain out of starting the process of contributing tutorials for Honeybee.
 
 ### Topics to contribute
-If you would like to take on a topic of your own, there is a list of important but still incomplete topics in the table of contents, all marked with [WIP] for Work In Progress. Also important to know is that this wiki is written in Markdown, a very simple coding language that makes it easy to specify formatting in a universal format online. It is easy to learn, and there are free tools like VS Code from microsoft which make it easy to edit the raw code and preview the results simultaneously. https://code.visualstudio.com/ 
+If you would like to take on a topic of your own, there is a list of important but still incomplete topics in the table of contents, all marked with [WIP] for Work In Progress.
+
+### The Markdown Coding Language
+This wiki is written in Markdown, a very simple coding language that makes it easy to specify formatting in a universal format online. It is easy to learn, and there are free tools like VS Code from microsoft which make it easy to edit the raw code and preview the results simultaneously. https://code.visualstudio.com/ 
 
 ### Formatting
 As for maintaining formatting, use the the Single Zone Model as a style and formatting guide. The most important point to mention here is that all steps should be marked in bold, by typing two asterisks, '**' before and after the text. Eash step should be clearly numbered by section number, followed by a decimal point, followed by step number. For example, **iii.05** would refer to introduction III, step 5. **This will make it easy to refer to the guide on the forums when people need help!**
