@@ -1,18 +1,22 @@
 Hello and thanks for your interest in contributing to the HoneyBee Wiki!
 
-Topics which are acknowledge as important, but still incomplete are marked with [WIP] in the table of contents. If you would like to take on a topic of your own, this would be a great place to start. This page is intended to serve as a home for sharing Markdown tips, work-arounds, points of hygiene, and other important notes for contributing to the wiki itself. 
+This page is intended to serve as a home for sharing Markdown tips, work-arounds, points of hygiene, and other important notes for contributing to this wiki itself. As I wrote this guide, there were many considerations for streamlining the process of creating tutorials that are worth sharing. This is to take the pain out of starting the process of contributing tutorials for Honeybee.
 
-Importantly, this wiki is written in Markdown, a very simple coding language that makes it easy to specify formatting in a universal format online. It is easy to learn, and there are free tools like VS Code from microsoft which make it easy to edit the raw code and preview the results simultaneously. https://code.visualstudio.com/ 
+### Topics to contribute
+If you would like to take on a topic of your own, there is a list of important but still incomplete topics in the table of contents, all marked with [WIP] for Work In Progress. Also important to know is that this wiki is written in Markdown, a very simple coding language that makes it easy to specify formatting in a universal format online. It is easy to learn, and there are free tools like VS Code from microsoft which make it easy to edit the raw code and preview the results simultaneously. https://code.visualstudio.com/ 
 
-As for formatting, use the the Single Zone Model as a style and formatting guide. The most important point to mention here is that all steps should be clearly numbered by section number, followed by a decimal point, followed by step number. For example, **iii.05** would refer to introduction III, step 5. This will make it easy to refer to the guide on the forums when people need help!
+### Formatting
+As for maintaining formatting, use the the Single Zone Model as a style and formatting guide. The most important point to mention here is that all steps should be marked in bold, by typing two asterisks, '**' before and after the text. Eash step should be clearly numbered by section number, followed by a decimal point, followed by step number. For example, **iii.05** would refer to introduction III, step 5. **This will make it easy to refer to the guide on the forums when people need help!**
 
-- When creating example grasshopper files:
+
+### When creating example grasshopper files
 1. Create clearly labeled groups that correspond to the sections of the guide. This will prevent confusion and makes it easy for readers of the guide to follow-along.
 2. Provide at least one overview image of the entire script, with the distinct groups clearly visible.
 3. Always use a False-start Boolean Toggle for triggering large operations. We also recommend creating an individual group for each of these toggles, and coloring that group **RED** to distinguish these toggles from boolean toggles which simply specify settings.
 4. We recommend using the bi-focals component, available on food for rhino, and setting the display of components to 'icons'. This makes it possible for users to both see the name and the icon for each component, and makes it much easier for them to locate unfamiliar components in the grasshopper menus or by searching.
 
-- To upload images in markdown, simply create a new issue on the wiki and drag-and-drop an image file into the issue comment section. Try this link: https://github.com/mostaphaRoudsari/honeybee/issues/new
+### Uploading Images
+To upload images in markdown, simply create a new issue on the wiki and drag-and-drop an image file into the issue comment section. Try this link: https://github.com/mostaphaRoudsari/honeybee/issues/new
 
 - To create step-by-step series of images using grasshopper and Photoshop: Once you have created a Grasshopper file you would like to use in the tutorial as a step-by-step series of images, go to the grasshopper menu, go to file, and export a high-res image. This will create a hi-res image of the entire canvas. Then, take this file into Photoshop and crop the image as you see fit. Then, you can duplicate the layer, create an entirely black mask and paint with white in the layer masks to 'reveal' the first step of the high-res image. Duplicate that first step and continue painting in white in the layer mask for to reveal more for the second step, and so-on. When this series of layers is complete, you can export all of them at once by going to the menu under File / Scripts / Export Layers to Files. 
 
