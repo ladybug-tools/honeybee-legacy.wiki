@@ -1,12 +1,20 @@
-For those of you who would like to contribute to this project, let this page serve as a home for sharing markdown tips, work-arounds, points of hygiene, and other important notes.
+Hello and thanks for your interest in contributing to the HoneyBee Wiki!
 
-- The Single Zone Model serves as a formatting guide. The most important point to mention here is that all steps should be clearly numbered by section number followed by a decimal point followed by step number, as in **iii.05** to refer to introduction III, step 5. This will make it easy to refer to the guide on the forums when people need help. 
+Topics which are acknowledge as important, but still incomplete are marked with [WIP] in the table of contents. If you would like to take on a topic of your own, this would be a great place to start. This page is intended to serve as a home for sharing Markdown tips, work-arounds, points of hygiene, and other important notes for contributing to the wiki itself. 
+
+Importantly, this wiki is written in Markdown, a very simple coding language that makes it easy to specify formatting in a universal format online. It is easy to learn, and there are free tools like VS Code from microsoft which make it easy to edit the raw code and preview the results simultaneously. https://code.visualstudio.com/ 
+
+As for formatting, use the the Single Zone Model as a style and formatting guide. The most important point to mention here is that all steps should be clearly numbered by section number, followed by a decimal point, followed by step number. For example, **iii.05** would refer to introduction III, step 5. This will make it easy to refer to the guide on the forums when people need help!
 
 - When creating example grasshopper files:
-1.  Create clearly labeled groups that correspond to the sections of the guide. This will prevent confusion and makes it easy for readers of the guide to follow-along.
+1. Create clearly labeled groups that correspond to the sections of the guide. This will prevent confusion and makes it easy for readers of the guide to follow-along.
 2. Provide at least one overview image of the entire script, with the distinct groups clearly visible.
+3. Always use a False-start Boolean Toggle for triggering large operations. We also recommend creating an individual group for each of these toggles, and coloring that group **RED** to distinguish these toggles from boolean toggles which simply specify settings.
+4. 
 
 - To upload images in markdown, simply create a new issue on the wiki and drag-and-drop an image file into the issue comment section. Try this link: https://github.com/mostaphaRoudsari/honeybee/issues/new
+
+- To create step-by-step series of images using grasshopper. First, go to the grasshopper menu, go to file, and export a high-res image. Then, take this file into Photoshop and crop the image as you see fit. Then, you can duplicate the layer, create an entirely black mask and paint with white in the layer masks to 'reveal' the first step of the high-res image. Duplicate that first step and continue painting in white in the layer mask for to reveal more for the second step, and so-on. When this series of layers is complete, you can export all of them at once by going to the File menu / Export / Export Layers to Files 
 
 - To create a new page in the table of contents which includes a hyphen, it is necessary to use the unicode character '‐' instead of a standard hyphen. This is necessary because Gollum uses dashes in filenames on the filesystem to represent spaces (you should see 'a-b-c-d-e-f.md' on yours), so it assumes that dashes are really spaces. I worked around this using the unicode character ‐ (Hyphen or U+2010) as opposed to the - (Hyphen-Minus or U+002D). The solution is to simply copy paste this character: ‐
 
