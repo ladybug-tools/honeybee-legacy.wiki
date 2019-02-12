@@ -6,7 +6,7 @@ This page is intended to serve as a home for sharing Markdown tips, work-arounds
 If you would like to take on a topic of your own, there is a list of important but still incomplete topics in the table of contents, all marked with [WIP] for Work In Progress.
 
 ### The Markdown Coding Language
-This wiki is written in Markdown, a very simple coding language that makes it easy to specify formatting in a universal format online. It is easy to learn, and there are free tools like VS Code from microsoft which make it easy to edit the raw code and preview the results simultaneously. https://code.visualstudio.com/ 
+This wiki is written in Markdown, a very simple coding language that makes it easy to specify formatting in a universal format online. It is easy to learn, and there are free tools like VS Code from microsoft which make it easy to edit the raw code and preview the results simultaneously. https://code.visualstudio.com/ Here is a cheatsheet on Markdown: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 ### Formatting
 As for maintaining formatting, use the the Single Zone Model as a style and formatting guide. The most important point to mention here is that all steps should be marked in bold, by typing two asterisks, '**' before and after the text. Eash step should be clearly numbered by section number, followed by a decimal point, followed by step number. For example, **iii.05** would refer to introduction III, step 5. **This will make it easy to refer to the guide on the forums when people need help!**
