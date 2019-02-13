@@ -47,6 +47,8 @@
 
 # Advanced Topics [WIP]
 
+[Advanced Topics](Advanced-Topics)
+
 [[WIP] Multi-Zone Model](Multi‐Zone-Model)
 
 [[WIP] Modeling Zones with Multiple Materials](Surface‐by‐Surface-Zone-Modeling)
