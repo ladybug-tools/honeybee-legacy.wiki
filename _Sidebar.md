@@ -31,7 +31,7 @@
 
 # Comparing Passive Strategies 
 
-[[WIP] Example File Download](CPS-Example-File-Download)
+[[WIP] Compare Passive Strategies](Compare-Passive-Strategies)
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
