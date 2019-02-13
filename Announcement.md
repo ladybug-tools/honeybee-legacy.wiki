@@ -1,0 +1,15 @@
+I'd like to announce the launch of the [HoneyBee Wiki!](https://github.com/mostaphaRoudsari/honeybee/wiki). Alexander Jacobson has written a thorough introductory guide for using Honeybee to get the wiki started. Moving forward, the wiki will serve as a repository for written materials on techniques and best practices for using Honeybee.
+
+The [Home Page](https://github.com/mostaphaRoudsari/honeybee/wiki) contains an overview of the Honeybee workflow. This is accompanied by a series of introductory sections, written in tiers to cater to everyone from the [complete grasshopper novice](https://github.com/mostaphaRoudsari/honeybee/wiki/Intro-II-%E2%80%90-Grasshopper-Interface) to experienced grasshopper users who only need an [overview of Honeybee](https://github.com/mostaphaRoudsari/honeybee/wiki/Intro-III-%E2%80%90-Honeybee-Interface).
+
+There are two step-by-step guides on creating an energy model. The first tutorial is on making a basic [Single Zone Model](https://github.com/mostaphaRoudsari/honeybee/wiki/Single-Zone-Model) that covers the entire workflow from creating geometry to generating an energy balance diagram. ![announcement](https://user-images.githubusercontent.com/44324576/52717454-6f984100-2fa1-11e9-9033-02bf20d1d854.jpg)
+![001_nostrategyvshighperformancewindow](https://user-images.githubusercontent.com/44324576/52718828-a2900400-2fa4-11e9-96b7-82a84db7e458.gif)
+
+The second tutorial elaborates on the first by showing how to [Compare Passive Strategies](https://github.com/mostaphaRoudsari/honeybee/wiki/Compare-Passive-Strategies). Together, these should provide a spring-board for getting started, and a basic vocabulary of techniques for combining Ladybug visualizations to explore Honeybee results.
+![003_contextshadingskydome_edit](https://user-images.githubusercontent.com/44324576/52424173-bb5a6e80-2af9-11e9-9460-a73456b6994a.jpg)
+![06_comfort-graph_gif](https://user-images.githubusercontent.com/44324576/52717710-fb11d200-2fa1-11e9-87df-92794e43cd50.gif)
+
+
+After users have completed the initial two energy modeling tutorials, they can move on to the advanced topics section. This will serve as a repository for specific best practices and more detailed coverage of techniques. 
+
+For those inclined to contribute, please see [Contributing to the Honeybee Wiki](https://github.com/mostaphaRoudsari/honeybee/wiki/Intro-VI-%E2%80%90-Contributing-to-HoneyBeeWiki!) for details! 
