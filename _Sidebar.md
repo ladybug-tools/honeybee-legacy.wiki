@@ -15,7 +15,7 @@
 
 # Single Zone Model
 
-[[WIP] Single Zone Model Intro / Example File](Single-Zone-Model)
+[[WIP] Single Zone Model](Single-Zone-Model)
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
 
