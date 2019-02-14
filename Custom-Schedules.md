@@ -11,14 +11,17 @@ Schedules work hand-in-hand with loads, which usually represent maximum values f
 HoneyBee has an extremely flexible system for defining schedules. 
 ## Daily Schedules
 A **daily schedule** is simply a list of 24 values representing the hours of the day. By itself, it cannot yet be used to run a simulation, but daily schedules are building blocks for weekly and annual schedules which can be used for EnergyPlus simulations. The Honeybee_Daily Schedule component works in tandem with the Galapagos Gene Pool component to quickly create this list of 24 values. Simply connect the Gene Pool component, connect a button, and then press the button. This makes it very easy to customize and read daily schedules. Several useful presets can be entered using panels or number sliders, as in the image below.
+![00_type_single day_crop](https://user-images.githubusercontent.com/44324576/52800948-1dc4e900-307d-11e9-8f62-dd9675df1918.png)
+
+It is possible to graphically verify that a daily schedule (which is just a list of 24 values) is correct by plugging it into the Ladybug_3D Chart component:
 ![00_type_single day](https://user-images.githubusercontent.com/44324576/52793417-f9154500-306d-11e9-8753-d90d09d5be19.png)
-It is possible to graphically verify that a daily schedule (which is just a list of 24 values) is correct by plugging it into the Ladybug_3D Chart component. It will appear as a single strip of color to the left of the legend.  
+It will appear as a single strip of color to the left of the legend.  
 ![00_single day](https://user-images.githubusercontent.com/44324576/52793420-fa467200-306d-11e9-9aae-820fb19b8c75.jpg)
 
 ## Constant Schdeules
 **Constant schedules** can create a very simple annual schedule that repeats the same day for the entire year. Connect a Gene Pool to the Honeybee_Constant Schedule component achieve this.
 ![00_type_constant_24](https://user-images.githubusercontent.com/44324576/52793550-45608500-306e-11e9-8a11-760a4ea73887.png)
-Graphing constant schedules, or any other schedule for EnergyPlus requires a conversion step.  When you pass an EnergyPlus Schedule to another component, you are actually just passing the name of the IDF file containing the schedule. To graph this schedule it's first necessary to convert this IDF file into a series of values that can be read by the Ladybug_3D Chart component. This is accomplished using the Honeybee_Convert EnergyPlus Schedule to Values component, as below: 
+Constant Schedules are a different form of data than Daily Schedules. When you create a Constant Schedule, you are actually creating an IDF file that can be passed to an EnergyPlus simuluation. So, whenever you connect a Constant Schedule to another component, you are actually just passing the name of the IDF file containing the schedule (try connecting a panel to the schedule output to confirm this for yourself). This creates an extra step when we want to graph the schedule, because it's first necessary to convert this IDF file into a series of values that can be read by the Ladybug_3D Chart component. This is accomplished using the Honeybee_Convert EnergyPlus Schedule to Values component, as below: 
 ![visualize a schedule](https://user-images.githubusercontent.com/44324576/52795712-a12d0d00-3072-11e9-83f1-aa2aad2201e1.png) 
 Observe that this results in a graph that repeats the same day for the entire year:
 ![types__0002_02_constant day jpg](https://user-images.githubusercontent.com/44324576/52794073-6d041d00-306f-11e9-8a42-3f0a19c293ef.jpg)
