@@ -49,7 +49,7 @@
 
 [Advanced Topics](Advanced-Topics)
 
-[Custom Schedules](Custom-Schedules)
+- [Custom Schedules](Custom-Schedules)
 
 [[WIP] Multi-Zone Model](Multi‐Zone-Model)
 
