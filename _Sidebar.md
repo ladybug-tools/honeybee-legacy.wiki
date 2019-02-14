@@ -49,13 +49,13 @@
 
 [Advanced Topics](Advanced-Topics)
 
+[Custom Schedules](Custom-Schedules)
+
 [[WIP] Multi-Zone Model](Multi‐Zone-Model)
 
 [[WIP] Modeling Zones with Multiple Materials](Surface‐by‐Surface-Zone-Modeling)
 
 [[WIP] Modeling Open-Plan Spaces](Open-Plan-Spaces)
-
-[[WIP] Custom Schedules](Custom-Schedules)
 
 [[WIP] Custom Materials and Constructions](Custom-Materials-and-Constructions)
 
