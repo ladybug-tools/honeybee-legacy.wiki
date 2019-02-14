@@ -6,7 +6,7 @@ There are several types of data entered into schedules for Energy+, here are the
 - **Temperature** is usually used for temperature setpoints on heating or cooling equipment. 
 - **Activity Level** represents the total heat gain per person measured in watts / person. This includes convective, radiant, and latent heat gain.
 
-Schedules work hand-in-hand with loads, which usually represent maximum values for each zone. For example, if the maximum occupancy of a room is 20 people, but it is only occupied by 4 people at 8AM, then a fractional schedule would read 0.2 in order to indicate that there are .02 * 20 max occupants or 4 people in the zone at 8AM. 
+Schedules work hand-in-hand with loads. Loads are usually defined as a maximum value for each zone, and then this maximum is reduced to its level at any given hour using a schedule. For example, if the maximum occupancy of a room is 20 people, but it is only occupied by 4 people at 8AM on a Tuesday, then a fractional schedule would read 0.2 at 8AM on Tuesdays in order to indicate that there are .02 * 20 max occupants or 4 people in the zone at that time. 
 
 HoneyBee has an extremely flexible system for defining schedules. 
 ## Daily Schedules
