@@ -11,7 +11,7 @@ There are several types of data entered into schedules for Energy+, here are the
 
 Schedules work hand-in-hand with loads. Loads are usually defined as a maximum value for each zone, and then this maximum is reduced to its expected level at any given hour by multiplying a fractional schedule. For example, if the maximum occupancy of a room is 20 people, but it is only occupied by 4 people at 8AM on a Tuesday, then a fractional schedule would read 0.2 at 8AM on Tuesdays in order to indicate that there are .02 * 20 max occupants = 4 people in the zone at that time. 
 
-HoneyBee has an extremely flexible system for defining schedules. 
+Honeybee has an extremely flexible system for defining schedules. 
 ## Daily Schedules
 A **daily schedule** is simply a list of 24 values representing the hours of the day. By itself, it cannot yet be used to run a simulation, but daily schedules are building blocks for weekly and annual schedules which can be used for EnergyPlus simulations. The Honeybee_Daily Schedule component works in tandem with the Galapagos Gene Pool component to quickly create this list of 24 values. Simply connect the Gene Pool component, connect a button, and then press the button. This makes it very easy to customize and read daily schedules. Several useful presets can be entered using panels or number sliders, as in the image below.
 ![00_type_single day_crop](https://user-images.githubusercontent.com/44324576/52800948-1dc4e900-307d-11e9-8f62-dd9675df1918.png)
