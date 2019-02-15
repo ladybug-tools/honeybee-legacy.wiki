@@ -11,7 +11,9 @@ The second tutorial elaborates on the first by showing how to [Compare Passive S
 
 After users have completed the initial two energy modeling tutorials, they can move on to the advanced topics section. This will serve as a repository for specific best practices and more detailed coverage of techniques. 
 
-To give you all a sense for the scale of this resource, here is a preview of the table of contents for the guides:
+For those inclined to contribute, please see [Contributing to the Honeybee Wiki](https://github.com/mostaphaRoudsari/honeybee/wiki/Intro-VI-%E2%80%90-Contributing-to-HoneyBeeWiki!) for details! 
+
+Here is a preview of the table of contents to provide an idea of what has been covered thus far:
 
 ### Honeybee Wiki Home
 
@@ -69,4 +71,3 @@ Custom Schedules
 
 
 
-For those inclined to contribute, please see [Contributing to the Honeybee Wiki](https://github.com/mostaphaRoudsari/honeybee/wiki/Intro-VI-%E2%80%90-Contributing-to-HoneyBeeWiki!) for details! 
