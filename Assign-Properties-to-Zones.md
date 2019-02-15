@@ -1,5 +1,3 @@
-## Step 2.2 - Assigning Zone Default Properties
-
 Assigning Zone Default Properties is the first of several steps necessary for running a simulation. This will also be our entry into Grasshopper and the Honeybee interface. If you are completely unfamiliar with Grasshopper and Honeybee, refer to the Intro sections which cover the basics. 
 
 This is an overview of the entire script we will create for a Single Zone Energy Model. This step on Assigning Zone Default Properties covers the portion highlighted in red. If you are following along, be certain that you let Honeybee and Ladybug fly, as covered in Intro III and as visible at the very left of the diagram below.  
