@@ -1,4 +1,6 @@
-I'd like to announce the launch of the [Official HoneyBee Wiki!](https://github.com/mostaphaRoudsari/honeybee/wiki) To kick it off, I have written a thorough introductory guide for using Honeybee, with more than **70 pages** of content and **200+ supporting images**. Moving forward, the wiki can serve as a repository for written materials on techniques and best practices.
+## I'd like to announce the launch of the [Official HoneyBee Wiki!](https://github.com/mostaphaRoudsari/honeybee/wiki) 
+
+To kick it off, I have written a thorough introductory guide for using Honeybee for energy modeling. The guide should take some of the mystery out of getting started with Honeybee, and includes more than **70 pages** of content in layman's terms and **200+ supporting images** with *step-by-step** instructions interwoven with *explanations of theory**. As it develops, the wiki can serve as a repository for written materials on techniques and best practices.
 
 The [Home Page](https://github.com/mostaphaRoudsari/honeybee/wiki) contains an overview of the Honeybee workflow. This is accompanied by a series of introductory sections, written in tiers to cater to everyone from the [complete grasshopper novice](https://github.com/mostaphaRoudsari/honeybee/wiki/Intro-II-%E2%80%90-Grasshopper-Interface) to experienced grasshopper users who only need an [overview of Honeybee](https://github.com/mostaphaRoudsari/honeybee/wiki/Intro-III-%E2%80%90-Honeybee-Interface).
 
