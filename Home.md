@@ -1,6 +1,6 @@
 _prepared by Alexander Matthias Jacobson_
-###
-.
+#.
+
 
 This is a walk-through for creating energy models using Honeybee. 
 
