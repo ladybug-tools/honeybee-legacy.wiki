@@ -64,9 +64,3 @@
 [[WIP] Seasonal Vegetation](Seasonal-Vegetation)
 
 [[WIP] Comfort Maps](Comfort-Maps)
-
-# Daylighting simulations 
-
-[Honeybee for Daylighting](Honeybee-for-Daylighting)
-
-[Step 0 - Geometry for Daylighting](Geometry-for-Daylighting)
