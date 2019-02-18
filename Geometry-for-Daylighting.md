@@ -78,3 +78,40 @@ Radiance Materials
     - % of time 
     - UDI Useful Daylight Illumination
     - Glare
+
+
+
+### Defining Radiance Materials
+
+Radiance Materials are divided into two types, opaque and transparent. Both of these types are defined by a simple text file in a very specific format. This format looks like this:
+
+    void pastic cieling_standard
+
+    0 
+    0 
+    5 0.700 0.700 0.700 0.000 0.000
+
+
+Here are some notes on how to interpet this format:
+
+    void pastic cieling_standard
+
+'void' is simply a place-holder for a modifier. If you see 'void' it means that a modifier could be placed here, but is not currently applied. 
+
+'void' is followed by a space, and then the type of the material. In this case the type is 'plastic' which just means opaque (it is not literally plastic). A transparent material would have 'glass' here instead of 'plastic'. 
+
+The material type is followed by another space, and then the name of the material. In this case the name is 'cieling_standard'.
+
+_Note: Remember when we mentioned it's important not to include spaces in the names? This is because Radiance uses a space to separate between types of data. If we had named our material 'cieling standard', with a space ( ) instead of an underscore ( \_ ), Radiance would think that the name of our material ended after 'ceiling' and it would understand there to be a fourth data entry-field: as in (1) 'void' (2) plastic (3) cieling (4) standard. This is why spaces in material names will cause errors!_
+
+    0 
+    
+This zero indicates a specialized material property, zero means there is no data here.
+
+    0
+This zero _also_ indicates a second specialized material property, zero again means there is no data here.
+
+    5 0.100 0.200 0.300 0.40 0.500_
+The '5' indicates a material property, and it should be followed by five values each separated by a space. These five values are Red value (0.100), Green value (0.200), Blue value (0.300), Specularity (0.40), and Roughness (0.500).
+
+This last line must also be followed by a line-break. In Grasshopper, you would insert this by pressing 'enter' in the panel. This is important for Radiance to parse through files with multiple materials, especially on macs.
