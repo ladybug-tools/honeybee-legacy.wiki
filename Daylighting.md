@@ -1,5 +1,18 @@
 Daylighting Outline
 
+This is a tutorial for daylighting simulations using Radiance. 
+
+Radiance is a lighting simulation engine that has been verified by the scientific community.  There are essentially four elements to defining the inputs for a Radiance simulation, 
+1. Sun / sky 
+2. Geometry 
+3. Materials 
+4. Reverse-ray tracing settings for Radiance
+5. Specifying a metric / Output format for results
+
+Radiance uses reverse ray-tracing. Ray-tracing would mean that the simulation starts with the Sun / Sky calculates every possible ray of light until some of them reach our camera or sensor points. Reverse ray-tracing is much more efficient, because it starts with our camera or sensors and then 'hunts' for the light that can reach them.
+
+ In the spirit of reverse ray-tracing, the guide will begin with defining the geometry and materials. These determine how light bounces around our building, and how much light is absorbed / reflected at each bounce. Then, the guide will cover different sky and sun models which generate light. Then, we will cover the settings that affect the quality of reverse ray-tracing. Finally, we conclude with types of simulations and formats for results. 
+
 
 ### Geometry for Daylighting
 This section will show how to assign geometry for Daylighting. First we will import geometry from Rhino into Grasshopper, and then cover how to use that geometry to create Honeybee Surfaces. This step is important because Honeybee Surfaces make it possible to assign material information to the surfaces. This is a necessary for a daylight simulation using Radiance.
@@ -28,6 +41,7 @@ _Note that there is a danger of Pipeline excluding some geometry based upon it's
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
 **00.00** Now that you have imported your geometry it is time to use this geometry to create Honeybee Surfaces. This is accomplished by dragging a Honeybee_Create Honeybee Surfaces component onto the canvas, and connecting your geometry to the \_geometry input terminal.
+
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
 **00.00** Duplicate this step for each type of material you intend to use.
@@ -63,7 +77,7 @@ These first three lines are optional, we include them here only because you may 
 
 **void** - 'void' is simply a place-holder for a modifier. If you see 'void' it means that a modifier could be placed here, but is not currently applied. Modifiers might be patterns or image-based textures that affect the brightness of a material. Modifiers is an advanced topic, we don't cover it further in this tutorial.
 
-**material type** - 'void' is followed by a space, and then the type of the material. In this case the type is 'plastic' which just means opaque (it is not literally plastic). A transparent material would have 'glass' here instead of 'plastic'. A metal material would have 'metal'.
+**material type** - 'void' is followed by a space, and then the type of the material. In this case the type is 'plastic' which just means opaque (it is not literally plastic).  There are twelve basic types of Radiance material, but the most commonly five types are:'plastic', 'metal', 'trans', 'glass', and 'BSDF'. More detail on these follows later.
 
 **material name** - The material type is followed by another space, and then the name of the material. In this case the name is 'cieling_standard'.
 
@@ -88,16 +102,20 @@ _Note that the last two values (Specularity and Roughness) are switched when com
 
 # Defining Radiance Materials - 4 Methods
 
-There are four ways to define a Radiance material in Honeybee. Method 3 is the most straight-forward and is recommended for beginners. Accordingly, the section on Method three (below) also contains details on the meaning of material types:
-1.  Provide the name of a Radiance Material that is in the Radiance Material Library
+There are four ways to define a Radiance material in Honeybee, all of which use the Honeybee_createHBSrfs component. Method 3 is the most error-proof and is recommended for beginners. However, we recommned reading about all four methods because they build on one another. The four types are as follows:
+1. Provide the name of a Radiance Material that is in the Radiance Material Library
 2. Write the Radiance Material defintion (as in the code from step **00.00** above) into a Grasshopper panel
 3. Use one of Honeybee's components to define the material value-by-value (These components include: Honeybee_Radiance Glass Material, Honeybeee_Radiance Opaque Material, Honeybee_Radiance Metal Material, Honeybee_Radiance BSDF Material, Honeybee_Radiance Trans Material, etc.)
 4. Specify the surface type and apply a default value for that type.
 
+_Note: Don't confuse the\_RADMaterial\_ with the \_EPConstruction\_ input. Both inputs are used for defining materials, but \_RAD materials\_ is for daylighting simulations whereas the \_EPConstruction\_ input is used for energy simulations. See either step **1.01** of [Single Zone Model - Assign Properties to Zones](https://github.com/mostaphaRoudsari/honeybee/wiki/Assign-Properties-to-Zones) or step **1.04** of [Comparing Passive Strategies - High Performance Window](https://github.com/mostaphaRoudsari/honeybee/wiki/Materials-%E2%80%90-High-Performance-Window) for more on Energy Plus Materials._
+
+
 # Method 1 - Radiance Material Library 
 
+![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
-**00.00** This method requires using the Radiance Material Library. The default Radiance Material Library can be accessed using the Honeybee_Call from Radiance Library component.
+**00.00** The basic idea of this method is to store a list of materials in a text file that will serve as a Radiance Material Library. Then, we use the name of the material from the library to assign materials to particular surfaces. The default Radiance Material Library can be accessed using the Honeybee_Call from Radiance Library component.
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
@@ -105,19 +123,20 @@ There are four ways to define a Radiance material in Honeybee. Method 3 is the m
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
-**00.00** You can also create your own Radiance Material Library. This is done using the Honeybee_Add to Radiance Library component.
+**00.00** You can also create your own Radiance Material Libraries. This is done using the Honeybee_Add to Radiance Library component.
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
-**00.00** When you add to the Radiance library, you are simply writing a text file containing a list of Radiance materials. Each time you add a material, you are adding to the default library above. Use a boolean toggle and change it to True to write the file:
+**00.00** When you add to the Radiance library, you are simply writing a text file containing a list of Radiance materials. Each time you add a material, you are adding to the default library above. When you connect a boolean toggle and change it from False to True, this triggers the process of writing the file:
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
+_Note The values stored in this file will not be updated if you donot change the boolean toggle to False, and then to True again. Alternatively, you can middle-mouse click and choose Recompute Canvas when the boolean toggle is in the True position._ 
 
 **00.00** You have the option of writing at text file that is used only for this document, or for all documents you open in Honeybee. Whichever you choose, it is important that all of your materials have unique names, otherwise Honeybee and Radiance will not be able to distinguish among the materials you specify. 
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
-**00.00** You have the option of over-writing materials of the same name. 
+**00.00** You have the option of over-writing materials of the same name. Use a boolean toggle to indicate your choice:
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
@@ -125,90 +144,108 @@ There are four ways to define a Radiance material in Honeybee. Method 3 is the m
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
-# Method 2. Create a text file using a Grasshopper Panel
 
-**00.00** This method is straight-forward. Simply type the text file you wish to create into a Grasshopper panel, and connect it to the \_RADMaterial_ input. See the example below:
 
+# Method 2. Text-based Radiance Materials
+
+![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+
+**00.00** Radiance materials are simply a short text file. So, one method of defining a material is to simply type up a Radiance material definition using a Grasshopper panel component. This panel can then be connected to the \_RADMaterial_ input of a Honeybee_createHBSrfs component. The format for the Radiance Material definition is desribed above, and more details on specifying materials are under Method 3 below. Here is an example with a panel connected:
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
-_Note If you use this method, just be certain that you press 'enter' at the end of the document to include a line-break. (this is explained above, in step **00.00**)_
+_IMPORTANT: If you use this method, be sure of two things:_
+1. _The sequence of the material properties in the line starting with 5 is Red, Green, Blue, Specularity, Roughness. In the Honeybee component these properties appear in a different order, so be sure that it is NOT Red, Green, Blue, Roughness, Specularity._
+2. _Be sure to press 'enter' at the end of the the last line to insert a line-break as explained above in step **00.00**)_
 
-# Method 3. - Define a material using a Honeybee component
-
-Honeybee also has several components for defining Radiance materials. These will avoid problems in formatting the text correctly if you are uncomfortable with the text form materials described above. Here is an overview of Honeybee's components for creating Radiance materials:
+# Method 3. - Honeybee Radiance Materials Components
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
-The following descriptions are directly from the [Radiance Users Manual](http://radsite.lbl.gov/radiance/refer/usman2.pdf)
+**00.00** Honeybee also has several components for defining Radiance materials. These will avoid problems in formatting the text correctly if you are uncomfortable with the text form materials described above. Here is an overview of Honeybee's components for creating Radiance materials:
 
-**Honeybeee_Radiance Opaque Material** is appropriate for all opaque materials which are not metallic. Plastic is a material with uncoloured highlights. It is defined by a red green and blue reflectance value, a specularity value and by a roughness value. A positive roughness value will display highlights ( uncoloured by the materials modifier ) but not show any reflections from other objects.
+![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+ 
+## Material Types
+**00.00** Here are the descriptions of the different material types from the [Radiance Users Manual](http://radsite.lbl.gov/radiance/refer/usman2.pdf), with a few links to material libraries:
 
-### **Honeybee_Radiance Metal Material**
-The metal material is similar to plastic except that its highlights are modified by the material colour.
+- **Honeybeee_Radiance Opaque Material** is appropriate for all opaque materials which are not metallic. Plastic is a material with uncoloured highlights. It is defined by a red green and blue reflectance value, a specularity value and by a roughness value. A positive roughness value will display highlights ( uncoloured by the materials modifier ) but not show any reflections from other objects.
 
-### **Honeybee_Radiance Glass Material** 
+    List of common Radiance Materials: https://github.com/tbleicher/su2rad/blob/master/su2rad/su2radlib/ray/materials.rad
+
+    List of Radiance materials: www.lighting-materials.com
+
+-  **Honeybee_Radiance Metal Material** The metal material is similar to plastic except that its highlights are modified by the material colour.
+
+-  **Honeybee_Radiance Glass Material** 
 The glass type primitive is a specially modified dielectric. The material has been optimised to only produce one reflected ray and one transmitted ray through a single thin surface. In this way internal reflections are avoided. The glass type has a standard refractive index of 1.52 and all
 that is needed to be defined is the transmission at normal incidence.
 
-### **Honeybee_Radiance Trans Material** 
+    International Glazing Dabase from Lawrence Berkeley National Laboratories: https://windows.lbl.gov/software/igdb
+
+-  **Honeybee_Radiance Trans Material** 
 The trans material is basically a translucent plastic. It takes the same parameters as plastic as well as transmission factor and a transmitted specularity value. The transmission factor is the fraction of penetrating light that travels through the material. The fraction of transmitted light that is not 15 diffusely scattered is the specular transmitted value. This material is infinitely thin and will modify the colour of the scattered light.
 
-### **Honeybee_Radiance BSDF Material** 
+    Complex Glazing Database of translucent materials from Lawrence Berkeley National Laboratories: https://windows.lbl.gov/software/CGDB/
+
+- **Honeybee_Radiance BSDF Material** 
  for Bidirectional Scattering Distribution Function that offer the possibility of estimating the light-scattering effect of complex geometries. This would be appropriate for simulating louvers or complex shading systems. Radiance treats BSDFs like specific plastic materials that get accurate specular distributions from either procedurally defined functions or from data files. This is also considered an advanced topic and it is beyond the scope of this tutorial.
 
-### **Mirror** 
+-  **Mirror** 
 Note that it is also possible to have a Radiance material of type 'mirror', but Honeybee does not have a component to specify such materials, so these must be specified using another method. This is considered an advanced topic, but the introductory description from Radiance's User Mannual follows:
 
-"The mirror material is used to produce secondary source reflections. It can only be used on planar surfaces ( eg rings and polygons ) and is defined by red, green and blue reflectance values. An optional string argument may be included in the primitive to specify a different material to be used for shading non-source rays."
+    "The mirror material is used to produce secondary source reflections. It can only be used on planar surfaces ( eg rings and polygons ) and is defined by red, green and blue reflectance values. An optional string argument may be included in the primitive to specify a different material to be used for shading non-source rays."
 
-### **Specifying Color** 
-You can see that most contain an RGB reflectance value, indicating how much of the Red, Green, and Blue components of light are absorbed versus reflected by the material. If you check in the Honeybee | 01 | Daylight Materials tab, you will see a series of components called **Honeybee_Radiance "..." By Color**. These offer the option of using an input color instead of specifying three individual RGB values. See the following example:
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
-
-_Note Axel Jacobs has created a [Colour Picker for Radiance Materials](http://www.jaloxa.eu/resources/radiance/colour_picker.shtml) that may also be useful._
-
-
-# Method 4. 
-
-Resources for Opaque Materials:
-
-
-
-List of common Radiance Materials: https://github.com/tbleicher/su2rad/blob/master/su2rad/su2radlib/ray/materials.rad
-
-List of Radiance materials: www.lighting-materials.com
-
-Resources for Glass Materials:
-
-International Glazing Dabase from Lawrence Berkeley National Laboratories: https://windows.lbl.gov/software/igdb
-
-Complex Glazing Database of translucent materials from Lawrence Berkeley National Laboratories: https://windows.lbl.gov/software/CGDB/
-
-Resources for Metal Materials:
-
-
- and indicate which material from the Radiance Materil Library you would like to use. 
+## Specifying Color
+**00.00** You can see that most contain an RGB reflectance value, indicating how much of the Red, Green, and Blue components of light are absorbed versus reflected by the material. If you check in the Honeybee | 01 | Daylight Materials tab, you will see a series of components called **Honeybee_Radiance "..." By Color**. These offer the option of using an input color instead of specifying three individual RGB values. See the following example:
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
+**00.00** Axel Jacobs has created a [Colour Picker for Radiance Materials](http://www.jaloxa.eu/resources/radiance/colour_picker.shtml) that may also be useful.
 
-**00.00** The most important input to define for daylighting simulations is the \_RADMaterial\_ input, which specifies the material to use in Radiance. Connect a panel containing the name of the Radiance material you would like to assign to the surface. If you intend to create your own material, you can specify any name you like, as long as it uses only ASCI II characters and no spaces. It is also possible to use materials from a pre-existing Radiance Material library, in which case you must copy the name from the library.
+![colour picker_screenshot](https://user-images.githubusercontent.com/44324576/52973054-1e32ec00-33bd-11e9-81a6-549f48b453b1.png)
+
+
+## Naming Materials 
+
+**00.00** There are several imporant things to remember when naming materials. First, only use ASCI II characters (See right-hand column of the chart from wikipedia below), and never use spaces. These are the only characters Radiance can accept. 
+
+ ![asciii_cropped](https://user-images.githubusercontent.com/44324576/52949946-0a1bca00-337e-11e9-8394-b9e2f23031a4.png)
+
+**00.00** Second, we've said it twice already but don't use spaces in the name of Radiance materials. Radiance uses the space character to seprate data types, so this will cause errors.
+
+**00.00** Third, include a description of the material you're using. Rather than simply 'wall' use 'internal_wall', so that later down the line you will be able to see if you accidently assigned a material intended for internal walls to the exterior.
+
+**00.00** Fourth, it is a good idea to include the values you are using in the name of your material. For example, if you only write interior_wall, no one will know what the values you used are unless they return to the grasshopper definition. However, if you name the material internal_wall_0.7 and you assign each of the RGB values as 0.7, then this name and this value will be carried throughout your definition. 
+
+# Method 4. Specifying Radiance Material by Surface Type
+
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
-_Note: Don't confuse it with the \_EPConstruction\_ input, which refers to the EnergyPlus materials and is used for Energy simulations. See either step **1.01** of [Single Zone Model - Assign Properties to Zones](https://github.com/mostaphaRoudsari/honeybee/wiki/Assign-Properties-to-Zones) or step **1.04** of [Comparing Passive Strategies - High Performance Window](https://github.com/mostaphaRoudsari/honeybee/wiki/Materials-%E2%80%90-High-Performance-Window) for more on Energy Plus Materials._
+**00.00** This method allows you to use default materials for various surface types. The available types are as follows: 
+- 0- 'WALL'
+- 0.5- 'UndergroundWall'
+- 1- 'ROOF'
+- 1.5- 'UndergroundCeiling'
+- 2- 'FLOOR'
+- 2.25- 'UndergroundSlab'
+- 2.5- 'SlabOnGrade'
+- 2.75- 'ExposedFloor'
+- 3- 'CEILING'
+- 4- 'AIRWALL'
+- 5- 'WINDOW'
+- 6- 'SHADING'
+
+This can be achieved by creating a panel, filling it with the number associated with each type above, and connecting it to the srfType_ input of the Honeybee_createHBSrfs component. See below:
+
+![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+
+
+This concludes the section on creating Radiance Materials! Next up we will cover different models for the sky. 
 
 
 
 
-
-
-**00.00** 
-Radiance Materials
-    - Only use ASCI II characters (See right-hand column of the chart from wikipedia below), and never use spaces. 
-
-    ![asciii_cropped](https://user-images.githubusercontent.com/44324576/52949946-0a1bca00-337e-11e9-8394-b9e2f23031a4.png)
 
 - Radiance Material Library
 - Opaque Materials
