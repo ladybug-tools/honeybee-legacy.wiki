@@ -1,6 +1,12 @@
 Daylighting Outline
 
 
+# Daylighting simulations 
+
+[Honeybee for Daylighting](Honeybee-for-Daylighting)
+
+[Step 0 - Geometry for Daylighting](Geometry-for-Daylighting)
+
 ### Geometry for Daylighting
 This section will show how to assign geometry for Daylighting. First we will import geometry from Rhino into Grasshopper, and then cover how to use that geometry to create Honeybee Surfaces. This step is important because Honeybee Surfaces make it possible to assign material information to the surfaces. This is a necessary for a daylight simulation using Radiance.
 
