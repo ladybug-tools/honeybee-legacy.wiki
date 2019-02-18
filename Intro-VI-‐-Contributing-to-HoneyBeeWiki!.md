@@ -11,7 +11,7 @@ This wiki is written in Markdown, a lightweight markup language that makes it po
 Here is a cheatsheet on Markdown: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 Note that our use of Markdown makes makes it necessary to distinguish between some characters that specify Markdown formatting and characters we actually intend to display in the guide. For example, an underscore (_) on either side of a word or phrase indicates italics in Markdown. However, the convention in Honeybee is to use the underscore in front to indicate necessary inputs and an underscore behind to indicate optional inputs. This can be overcome using a backslash in between the two underscores, which cancels the command to display italics. 
-- For example, in Markdown: '\_RADMaterial\_' must be written '_\_\RADMaterial\\_', otherwise it will display as _RADMaterial_
+- For example, in Markdown: '\_RADMaterial\_' must be written '\_\_RADMaterial\\_\', otherwise it will display as _RADMaterial_
 
 ### Formatting
 As for maintaining formatting, use the the Single Zone Model as a style and formatting guide. The most important point to mention here is that all steps should be marked in bold and clearly numbered by section number, followed by a decimal point, followed by step number. For example, **iii.05** would refer to introduction III, step 5. **This will make it easy to refer to the guide on the forums when people need help!**
