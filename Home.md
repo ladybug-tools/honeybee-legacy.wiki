@@ -1,5 +1,5 @@
 _Contributors_:
-<a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a> Alexander Matthias Jacobson
+<a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
 
