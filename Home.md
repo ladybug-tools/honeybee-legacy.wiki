@@ -2,8 +2,9 @@ _Contributors_:
 <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
+### Honeybee Wiki Home
 
-This is a walk-through for creating energy models using Honeybee. 
+Welcome to the Official Honeybee Wiki! This is a home for guides for creating energy models using Honeybee. 
 
 The **Single Zone Model** guide covers creating suitable geometry in Rhino, specifying inputs and settings for an energy model, sending the energy model to a simulation engine, and interpreting the results of that simulation. Honeybee uses components from Ladybug, which is another open-source plugin for Grasshopper designed for importing climate data, visualizing the data, and performing geometric analysis. 
 
