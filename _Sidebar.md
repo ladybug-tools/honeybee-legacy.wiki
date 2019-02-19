@@ -47,7 +47,7 @@
 
 # Topics [WIP]
 
-[Topics Home](Advanced-Topics)
+[Topics Home](Topics)
 
 [Custom Schedules](Custom-Schedules)
 
