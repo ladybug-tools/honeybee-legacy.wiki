@@ -34,7 +34,7 @@ It is possible to graphically verify that a daily schedule (which is just a list
 It will appear as a single strip of color to the left of the legend.  
 ![00_single day](https://user-images.githubusercontent.com/44324576/52793420-fa467200-306d-11e9-9aae-820fb19b8c75.jpg)
 
-## Constant Schdeules
+## Constant Schedules
 **Constant schedules** can create a very simple annual schedule that repeats the same day for the entire year. Connect a Gene Pool to the Honeybee_Constant Schedule component to achieve this.
 ![00_type_constant_24](https://user-images.githubusercontent.com/44324576/52793550-45608500-306e-11e9-8a11-760a4ea73887.png)
 Constant Schedules are a different form of data than Daily Schedules. When you create a Constant Schedule, you are actually creating an IDF file that can be passed to an EnergyPlus simuluation. So, whenever you connect a Constant Schedule to another component, you are actually just passing the name of the IDF file containing the schedule (try connecting a panel to the schedule output to confirm this for yourself). This creates an extra step when we want to graph the schedule, because it's first necessary to convert this IDF file into a series of values that can be read by the Ladybug_3D Chart component. This is accomplished using the Honeybee_Convert EnergyPlus Schedule to Values component, as below: 
