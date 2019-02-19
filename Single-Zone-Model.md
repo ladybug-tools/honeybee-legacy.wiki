@@ -2,11 +2,11 @@ _Contributors_:
 <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
-Welcome to the tutorial on using Honeybee to create a single-zone energy model.
+Welcome to the tutorial on using Honeybee to create a single-zone energy model. There is a download link below for the example file. We will be creating a model for the house below, which is located in Van Nuys California. 
 
 **Download the example file for a** [Single Zone Model on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=SingleZoneModel_00_EnergyBalance&slide=0&scale=1&offset=0,0)
 
- We will be creating a model for the house below, which is located in Van Nuys California.
+
 ![000_axo](https://user-images.githubusercontent.com/44324576/53011852-af4ba680-3441-11e9-9cae-97986451a3e3.jpg)
 
 'Single Zone' means that the house itself is the unit of analysis, we are not breaking it up into individual rooms.
