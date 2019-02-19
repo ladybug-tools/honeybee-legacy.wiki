@@ -55,6 +55,12 @@ Tap the icon of a pencil above the table of contents to edit it. Each entry has 
 \<img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
  <img src="https://user-images.githubusercontent.com/44324576/49518217-67839d00-f89e-11e8-9b63-e16b5618a9af.png" width="50" height="50" />
 
+### Crediting Contributors
+     _Contributors_:
+     <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img 
+     src="https://github.com/alexandermatthias.png" height="24"></a>
+     # 
+
 ### Creating Drawings Directly from Rhino
 All the images in this guide have been screen-printed directly from Rhino 6. Here are notes on creating the drawings themselves:
 - Use the 'arctic' preview setting 
