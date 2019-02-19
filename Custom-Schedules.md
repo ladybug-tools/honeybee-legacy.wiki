@@ -12,7 +12,7 @@ This page discusses various methods for creating schedules in Honeybee. We will 
 
 **Download** [Antonello Di Nuzio's example for Schedule Creation on Hydra](http://hydrashare.github.io/hydra/viewer?owner=AntonelloDN&fork=hydra&id=Honeybee_Schedules_Creation&slide=0&scale=1&offset=11.524914040484845,-22.842574579106923)
 
-### Schedules
+# Schedules Overview
 
 Schedules are lists of data that indicate settings which change from time-step to time-step over the course of the simulation. For example, the temperature set point for an heating system, the the number of occupants in a space at a given hour, or the activity level of those occupants. 
 
