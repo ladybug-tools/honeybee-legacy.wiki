@@ -11,9 +11,6 @@ We will be making a model of a single family house in Van Nuys California, pictu
 **Download the example file for a** [Single Zone Model on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=SingleZoneModel_00_EnergyBalance&slide=0&scale=1&offset=0,0)
 
 
-![000_axo](https://user-images.githubusercontent.com/44324576/53011852-af4ba680-3441-11e9-9cae-97986451a3e3.jpg)
-
-
 ## Tutorial Contents
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
