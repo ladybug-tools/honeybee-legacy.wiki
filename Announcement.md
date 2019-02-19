@@ -19,7 +19,7 @@ For those inclined to contribute, please see [Intro VI - Contributing to Honeybe
 
 Here is a preview of the table of contents to provide an idea of what has been covered thus far:
 
-# Overview
+## Overview
 [Honeybee Wiki Home](Home)
 
 [Intro I - Installing Honeybee](Intro-I-‐-Installing-Honeybee)
@@ -34,7 +34,7 @@ Here is a preview of the table of contents to provide an idea of what has been c
 
 [Intro VI - Contributing to Honeybee Wiki!](Intro-VI-‐-Contributing-to-Honeybee-Wiki!)
 
-# Single Zone Model
+## Single Zone Model
 
 [Single Zone Model Home](Single-Zone-Model)
 
@@ -50,7 +50,7 @@ Here is a preview of the table of contents to provide an idea of what has been c
 
 [Step 5 - Iterating to improve design](Iterating-to-improve-design)
 
-# Comparing Passive Strategies 
+## Comparing Passive Strategies 
 
 [Compare Passive Strategies Home](Compare-Passive-Strategies)
 
@@ -66,7 +66,7 @@ Here is a preview of the table of contents to provide an idea of what has been c
 
 [Passive 5 - Schedules - Night Flushing](Schedules-‐-Night-Flushing-Schedule)
 
-# Topics
+## Topics
 
 [Topics Home](Topics)
 
