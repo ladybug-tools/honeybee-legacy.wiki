@@ -114,7 +114,9 @@ You can read more about these schedules and the abbreviations on EnergyPlus' web
 - **OCC** - occupancy. A value between 0 and 1 representing the the portion of total occupancy at a given point in time. The full occupancy is specified using the Honeybee_Set EnergyPlus Zone Loads component.
 - **LIGHT** - lighting. A value between 0 and 1 representing the portion of the total lighting load assigned using the Honeybee_Set EnergyPlus Zone Loads component.
 - **INFIL** - infiltration. A value between 0 and 1 representing the portion of infiltration rate specified in the Honeybee_Set EnergyPlus Zone Loads component.
-- **ACTIVITY** - activity. A value measured in watts / person the average activity level per occupant. (The overall number of occupants is specified as a multiple of the occupancy schedule, and the number specified in the Honeybee_set Energy Plus Zone Loads component.)  The table below provides typical values. 
+- **ACTIVITY** - activity. A value measured in watts / person the average activity level per occupant. (The overall number of occupants is specified as a multiple of the occupancy schedule, and the number specified in the Honeybee_set Energy Plus Zone Loads component.)  
+
+The table below provides typical values. 
 
 _Note that the right column is measured in watts per person, the central column is watts per meter squared (area), and the right hand column is in met._
 
