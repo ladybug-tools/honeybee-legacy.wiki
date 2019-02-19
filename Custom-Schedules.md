@@ -1,4 +1,5 @@
-_prepared by Alexander Matthias Jacobson_
+_Contributors_:
+<a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
 Schedules are lists of data that indicate settings which change from time-step to time-step over the course of the simulation. For example, the temperature set point for an heating system, the the number of occupants in a space at a given hour, or the activity level of those occupants. 
