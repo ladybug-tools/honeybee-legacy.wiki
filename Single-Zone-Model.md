@@ -4,4 +4,4 @@ _Contributors_:
 
 This tutorial will explain how to create a single-zone energy model in Honeybee.
 
-You can download the example files from [Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=SingleZoneModel_00_EnergyBalance&slide=0&scale=1&offset=0,0)
+You can download the example file for [Comparing Passive Strategies on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=SingleZoneModel_00_EnergyBalance&slide=0&scale=1&offset=0,0)
