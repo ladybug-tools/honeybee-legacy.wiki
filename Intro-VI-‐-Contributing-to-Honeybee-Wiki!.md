@@ -60,6 +60,7 @@ Tap the icon of a pencil above the table of contents to edit it. Each entry has 
      <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img 
      src="https://github.com/alexandermatthias.png" height="24"></a>
      # 
+Contributors to the wiki can be credited with the above snippet of code (which of course link to the contributor's github profile instead of Alexander's). For longer tutorials, the credit can be placed on the home page, for **Topics** the credit can be placed at the top of each page.
 
 ### Creating Drawings Directly from Rhino
 All the images in this guide have been screen-printed directly from Rhino 6. Here are notes on creating the drawings themselves:
