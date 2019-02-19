@@ -4,7 +4,7 @@ _Contributors_:
 
 Welcome to the **Topics** page on Schedules! 
 
-This page discusses various methods for creating schedules in Honeybee. We will use the first example file below, but there are several others available on Hydra. Chris Mackey's example of how to assign schedules (including those which have holidays) is a particularly important complement to the material here.
+This page discusses various methods for creating schedules in Honeybee. We will use the first example file below, but there the other two are also helpful. Chris Mackey's example of how to assign schedules (including those which have holidays) is a particularly important complement to the material here.
 
 **Download the example file this tutorial uses for** [Schedules Types on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=AdvancedEnergyModeling_00_ScheduleTypes&slide=0&scale=2.297396709994071&offset=-786.871104611404,-484.0506037693506)
 
