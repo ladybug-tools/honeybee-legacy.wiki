@@ -4,10 +4,12 @@ _Contributors_:
 
 This tutorial will cover how to use a single-zone model to compare the effectiveness of several passive strategies.
 
-**You can download the example file for** [Comparing Passive Strategies on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_00_AllStrategies&slide=0&scale=1&offset=0,0)
+
 
 
 ### Comparing Passive Strategies
+
+**You can download the example file for** [Comparing Passive Strategies on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_00_AllStrategies&slide=0&scale=1&offset=0,0)
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
