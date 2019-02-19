@@ -1,6 +1,6 @@
 I'd like to announce the launch of the [Official Honeybee Wiki!](https://github.com/mostaphaRoudsari/honeybee/wiki) 
 
-To kick off the Official Honeybee Wiki, I have written an introductory guide for using Honeybee for energy modeling. The software has been a fundamental for my own development as a professional, and I hope this guide paves the way for more architects to address energy use and climate change through design. 
+To kick off the Honeybee Wiki, I have written a thorough introductory guide for using Honeybee for energy modeling. The software has been a fundamental for my own development as a professional, and I hope this guide paves the way for more architects to address energy use and climate change through design. 
 
 The guide includes more than **70 pages** of content written in layman's terms, **5 new example files**, **200+ supporting images**, and **step-by-step** instructions inter-woven with **explanations of theory**. As it develops, the wiki can serve as a repository for written materials on techniques and best practices.
 
