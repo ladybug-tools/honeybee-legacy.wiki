@@ -2,6 +2,14 @@ _Contributors_:
 <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
+Welcome to the Topics page on Schedules! 
+
+**Download the example file this tutorial uses for [Schedules Types on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=AdvancedEnergyModeling_00_ScheduleTypes&slide=0&scale=2.297396709994071&offset=-786.871104611404,-484.0506037693506)
+
+**Download [Chris Mackey's example for assigning schedules on Hydra](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Creating_Custom_Schedules&slide=0&scale=1&offset=0,0)
+
+**Download [Antonello Di Nuzio's example for Schedule Creation on Hydra](http://hydrashare.github.io/hydra/viewer?owner=AntonelloDN&fork=hydra&id=Honeybee_Schedules_Creation&slide=0&scale=1&offset=11.524914040484845,-22.842574579106923)
+
 Schedules are lists of data that indicate settings which change from time-step to time-step over the course of the simulation. For example, the temperature set point for an heating system, the the number of occupants in a space at a given hour, or the activity level of those occupants. 
 
 There are several types of data entered into schedules for Energy+, here are the most typical:
