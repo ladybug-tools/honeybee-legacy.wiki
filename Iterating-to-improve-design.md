@@ -1,6 +1,6 @@
 We will now illustrate how you can use the model to explore potential design strategies.
 
-**5.00** This will require three changes to the script we completed in Section 4. you can download a version with the changes on [Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=SingleZoneModel_01_IteratingToImprove&slide=0&scale=1&offset=0,0). The changes are highlighted in yellow below:
+**5.00** This will require three changes to the script we completed in Section 4. **You can download a version with the changes on** [Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=SingleZoneModel_01_IteratingToImprove&slide=0&scale=1&offset=0,0). The changes are highlighted in yellow below:
 ![06_iterating through designs](https://user-images.githubusercontent.com/44324576/51693280-f2f7ef80-1ffe-11e9-8163-9c24766b27bb.png)
 
 **5.01** The very first thing we will do is apply a high and low bound to the graph, so that our results are drawn on the same y-axis and are therefore comparable to one another. Connect two panels to the Ladybug_Legend Parameters component containing .03 and -.03 as shown below:
