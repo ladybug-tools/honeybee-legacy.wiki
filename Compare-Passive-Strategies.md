@@ -4,12 +4,12 @@ _Contributors_:
 
 This tutorial will cover how to use a single-zone model to compare the effectiveness of several passive strategies.
 
-
-
+**You can download the example file for** [Comparing Passive Strategies on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_00_AllStrategies&slide=0&scale=1&offset=0,0)
+**Step 2 has an additional support example file. Download the example for** [Ladybug Sky Dome on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_01_SkyDome&slide=0&scale=1.741101126592249&offset=-510.1485919393124,-101.2282397632955)
 
 ### Comparing Passive Strategies
 
-**You can download the example file for** [Comparing Passive Strategies on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_00_AllStrategies&slide=0&scale=1&offset=0,0)
+
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
@@ -17,7 +17,7 @@ This tutorial will cover how to use a single-zone model to compare the effective
 
 [Passive 2 - Geometry - Shade](Geometry-‐-Shade)
 
-**Download the support example file for the** [Ladybug Sky Dome on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_01_SkyDome&slide=0&scale=1.741101126592249&offset=-510.1485919393124,-101.2282397632955)
+
 
 [Passive 3 - Equipment - Lighting](Equipment-‐-Lighting)
 
