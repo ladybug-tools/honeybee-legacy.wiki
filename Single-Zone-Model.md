@@ -2,7 +2,7 @@ _Contributors_:
 <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
-This tutorial will explain how to use Honeybee to create a single-zone energy model for the house below, located in Van Nuys California.
+Welcome to the tutorial on using Honeybee to create a single-zone energy model. We will be creating a model for the house below, which is located in Van Nuys California.
 ![000_axo](https://user-images.githubusercontent.com/44324576/53011852-af4ba680-3441-11e9-9cae-97986451a3e3.jpg)
 
 'Single Zone' means that the house itself is the unit of analysis, we are not breaking it up into individual rooms.
