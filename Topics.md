@@ -10,7 +10,7 @@ Welcome to the **Topics** home page! Topics is an area of the Honeybee Wiki inte
 
 The [Ladybug Forum](https://discourse.ladybug.tools/) is of course another resource to explore.
 
-If you would like to create a page here on a given topic, check out the [Intro VI on Contributing to this Guide](Intro-VI-‐-Contributing-to-Honeybee-Wiki!). 
+If you would like to create a page here, check out the [Intro VI on Contributing to this Guide](Intro-VI-‐-Contributing-to-Honeybee-Wiki!). 
 
 ## Topics Contents
 
