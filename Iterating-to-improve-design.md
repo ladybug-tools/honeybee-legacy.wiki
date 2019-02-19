@@ -1,4 +1,4 @@
-We will now illustrate how you can use the model to explore potential design strategies.
+We will now illustrate how you can use the model to explore potential design strategies. This section builds upon the original example file, you can download this amended version on [Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=SingleZoneModel_01_IteratingToImprove&slide=0&scale=1&offset=0,0)
 
 **5.00** This will require three changes to the script we completed in Section 4. These are highlighted in yellow below:
 ![06_iterating through designs](https://user-images.githubusercontent.com/44324576/51693280-f2f7ef80-1ffe-11e9-8163-9c24766b27bb.png)
