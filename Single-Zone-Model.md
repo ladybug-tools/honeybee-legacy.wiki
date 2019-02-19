@@ -10,7 +10,7 @@ Welcome to the tutorial on using Honeybee to create a single-zone energy model. 
 ![000_axo](https://user-images.githubusercontent.com/44324576/53011852-af4ba680-3441-11e9-9cae-97986451a3e3.jpg)
 
 
-## Single Zone Model - Table of Contents
+## Tutorial Contents
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
 
