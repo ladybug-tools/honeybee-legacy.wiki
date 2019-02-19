@@ -8,17 +8,13 @@ Welcome to the tutorial on Comparing Passive Strategies. This tutorial builds up
 
 **Download a supporting example for Step 2:** [Ladybug Sky Dome on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_01_SkyDome&slide=0&scale=1.741101126592249&offset=-510.1485919393124,-101.2282397632955)
 
-### Comparing Passive Strategies
-
-
+### Tutorial Contents
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
 [Passive 1 - Materials - High Performance Window](Materials-‐-High-Performance-Window)
 
 [Passive 2 - Geometry - Shade](Geometry-‐-Shade)
-
-
 
 [Passive 3 - Equipment - Lighting](Equipment-‐-Lighting)
 
