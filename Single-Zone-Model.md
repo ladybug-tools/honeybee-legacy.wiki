@@ -8,7 +8,7 @@ Welcome to the tutorial on using Honeybee to create a single-zone energy model. 
 'Single Zone' means that the house itself is the unit of analysis, we are not breaking it up into individual rooms.
 ![005_single zone_overlay](https://user-images.githubusercontent.com/44324576/53011855-b07cd380-3441-11e9-83d4-a3855bda1dbf.jpg)
 
-The result will be an Energy Balance Diagram, like the one below:
+The result will be an Energy Balance Diagram, which describes heat moving in and out of the house. See the example diagram below:
 ![001_energy_balance](https://user-images.githubusercontent.com/44324576/53011857-b1ae0080-3441-11e9-9b42-d075ae401e17.JPG)
 
 **You can download the example file for a** [Single Zone Model on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=SingleZoneModel_00_EnergyBalance&slide=0&scale=1&offset=0,0)
