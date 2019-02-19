@@ -1,5 +1,5 @@
 # Overview
-[Honeybee Wiki Home](Official-Honeybee-Wiki)
+[Honeybee Wiki Home](Home)
 
 [Intro I - Installing Honeybee](Intro-I-‐-Installing-Honeybee)
 
