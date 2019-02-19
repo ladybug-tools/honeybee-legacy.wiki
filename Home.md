@@ -2,7 +2,7 @@ _Contributors_:
 <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
-## Honeybee Wiki Home
+# Honeybee Wiki Home
 
 Welcome to the Official Honeybee Wiki! This is a home for guides for creating energy models using Honeybee. 
 
