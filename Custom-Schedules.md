@@ -2,13 +2,15 @@ _Contributors_:
 <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
-Welcome to the Topics page on Schedules! 
+Welcome to the Topics page on Schedules! This page discusses various methods for creating schedules in Honeybee. We will use the first example file below, but there are several others available on Hydra. Chris Mackey's example of how to assign schedules which include holidays is a particularly important complement to the material here.
 
-**Download the example file this tutorial uses for [Schedules Types on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=AdvancedEnergyModeling_00_ScheduleTypes&slide=0&scale=2.297396709994071&offset=-786.871104611404,-484.0506037693506)
+**Download the example file this tutorial uses for** [Schedules Types on Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=AdvancedEnergyModeling_00_ScheduleTypes&slide=0&scale=2.297396709994071&offset=-786.871104611404,-484.0506037693506)
 
-**Download [Chris Mackey's example for assigning schedules on Hydra](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Creating_Custom_Schedules&slide=0&scale=1&offset=0,0)
+**Download** [Chris Mackey's example for assigning schedules on Hydra](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Creating_Custom_Schedules&slide=0&scale=1&offset=0,0)
 
-**Download [Antonello Di Nuzio's example for Schedule Creation on Hydra](http://hydrashare.github.io/hydra/viewer?owner=AntonelloDN&fork=hydra&id=Honeybee_Schedules_Creation&slide=0&scale=1&offset=11.524914040484845,-22.842574579106923)
+**Download** [Antonello Di Nuzio's example for Schedule Creation on Hydra](http://hydrashare.github.io/hydra/viewer?owner=AntonelloDN&fork=hydra&id=Honeybee_Schedules_Creation&slide=0&scale=1&offset=11.524914040484845,-22.842574579106923)
+
+### Schedules
 
 Schedules are lists of data that indicate settings which change from time-step to time-step over the course of the simulation. For example, the temperature set point for an heating system, the the number of occupants in a space at a given hour, or the activity level of those occupants. 
 
