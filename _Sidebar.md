@@ -45,9 +45,9 @@
 
 [Passive 5 - Schedules - Night Flushing](Schedules-‐-Night-Flushing-Schedule)
 
-# Advanced Topics [WIP]
+# Topics [WIP]
 
-[Advanced Topics Home](Advanced-Topics)
+[Topics Home](Advanced-Topics)
 
 [Custom Schedules](Custom-Schedules)
 
