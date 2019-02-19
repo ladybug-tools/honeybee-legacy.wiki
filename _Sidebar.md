@@ -13,7 +13,7 @@
 
 [Intro VI - Contributing to Honeybee Wiki!](Intro-VI-‐-Contributing-to-Honeybee-Wiki!)
 
-## Single Zone Model
+### Single Zone Model
 
 [Single Zone Model Home](Single-Zone-Model)
 
@@ -29,7 +29,7 @@
 
 [Step 5 - Iterating to improve design](Iterating-to-improve-design)
 
-## Comparing Passive Strategies 
+### Comparing Passive Strategies 
 
 [Compare Passive Strategies Home](Compare-Passive-Strategies)
 
@@ -45,7 +45,7 @@
 
 [Passive 5 - Schedules - Night Flushing](Schedules-‐-Night-Flushing-Schedule)
 
-## Topics [WIP]
+### Topics [WIP]
 
 [Topics Home](Topics)
 
