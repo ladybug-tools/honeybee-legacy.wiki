@@ -2,7 +2,7 @@ _Contributors_:
 <a href="https://github.com/alexandermatthias" title="Alexander Matthias Jacobson"><img src="https://github.com/alexandermatthias.png" height="24"></a>
 # 
 
-Welcome to the tutorial on using Honeybee to create a single-zone energy model. This tutorial assumes a working knowledge of Rhino, and some knowledge of Grasshopper. If you are totally new to Grasshopper, start at the [Intro III] section which provides some important background knowledge for this guide.
+Welcome to the tutorial on using Honeybee to create a single-zone energy model. This tutorial assumes a working knowledge of Rhino, and some knowledge of Grasshopper. If you are totally new to Grasshopper, start at [Intro II - Grasshopper Interface](Intro-II-‐-Grasshopper-Interface) which provides some important background knowledge for this guide.
 
 We will be making a model of a single family house in Van Nuys California, pictured below. There is a download link below for the example file below as well. 
 
