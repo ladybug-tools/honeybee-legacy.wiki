@@ -6,11 +6,11 @@ Welcome to the **Topics** home page! Topics is an area of the Honeybee Wiki inte
 
 [Hydra](https://hydrashare.github.io/hydra/) is a great resource for example files if the topic your looking for is not covered here. 
 
-[Chris Mackey's Youtube](https://www.youtube.com/user/chrismackey88/videos) and [Mostapha Roudsari's Youtube Channel](https://www.youtube.com/user/MostaphaSad/videos) are also good resources.
+[Chris Mackey's Youtube](https://www.youtube.com/user/chrismackey88/videos) and [Mostapha Roudsari's Youtube Channel](https://www.youtube.com/user/MostaphaSad/videos) contain many video tutorials.
 
-The [Ladybug Forum](https://discourse.ladybug.tools/) is another resource to explore.
+The [Ladybug Forum](https://discourse.ladybug.tools/) is of course another resource to explore.
 
-If you would like to create a page on a given topic, check out the [Intro VI on Contributing to this Guide](Intro-VI-‐-Contributing-to-Honeybee-Wiki!). 
+If you would like to create a page here on a given topic, check out the [Intro VI on Contributing to this Guide](Intro-VI-‐-Contributing-to-Honeybee-Wiki!). 
 
 ## Topics Contents
 
