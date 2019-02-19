@@ -11,7 +11,7 @@
 
 [Intro V - Conventions and Code Hygiene](Intro-V-‐-Conventions-and-Code-Hygiene)
 
-[Intro VI - Contributing to HoneyBeeWiki!](Intro-VI-‐-Contributing-to-HoneyBeeWiki!)
+[Intro VI - Contributing to HoneybeeWiki!](Intro-VI-‐-Contributing-to-HoneyBeeWiki!)
 
 # Single Zone Model
 
