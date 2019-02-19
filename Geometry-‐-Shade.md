@@ -20,7 +20,7 @@ _Note these steps are explained more fully here: https://github.com/mostaphaRoud
 ![003_contextshadingskydome_legend](https://user-images.githubusercontent.com/44324576/52426104-a5e74380-2afd-11e9-98d5-1cf0292000a4.jpg)
 _A full explanation of the Ladybug_skyDome component is beyond the scope of this tutorial, but you can download an example file on Hydra._
 
-**Download example file on** [Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_01_SkyDome&slide=0&scale=1&offset=0,0).[gh_skydome](https://user-images.githubusercontent.com/44324576/52426779-e5625f80-2afe-11e9-958b-c9f70f2d32c3.png) 
+**Download example file on** [Hydra](http://hydrashare.github.io/hydra/viewer?owner=alexandermatthias&fork=hydra&id=ComparingPassiveStrategies_01_SkyDome&slide=0&scale=1&offset=0,0).
 
 **2.04** Here is an axonometric view of the same diagram, which is easier to read spatially.
 ![003_contextshadingskydome](https://user-images.githubusercontent.com/44324576/52426407-358cf200-2afe-11e9-82fe-3ce4d4781fd5.jpg)
