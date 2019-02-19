@@ -15,7 +15,7 @@
 
 # Single Zone Model
 
-[[WIP] Single Zone Model](Single-Zone-Model)
+[Single Zone Model Home](Single-Zone-Model)
 
 [Step 0 - Modeling Zone Geometry](Modeling-Zone-Geometry)
 
@@ -31,7 +31,7 @@
 
 # Comparing Passive Strategies 
 
-[[WIP] Compare Passive Strategies](Compare-Passive-Strategies)
+[Compare Passive Strategies Home](Compare-Passive-Strategies)
 
 [Passive 0 - Comfort Models](Comfort-Models)
 
@@ -47,7 +47,7 @@
 
 # Advanced Topics [WIP]
 
-[Advanced Topics](Advanced-Topics)
+[Advanced Topics Home](Advanced-Topics)
 
 [Custom Schedules](Custom-Schedules)
 
