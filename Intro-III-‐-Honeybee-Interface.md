@@ -22,7 +22,7 @@ As an example of how these groupings work, take the current tutorial on single-z
 ![s03_09_interface_energy simulation](https://user-images.githubusercontent.com/44324576/49173591-76b99680-f344-11e8-8a88-550f37222797.png)
 
 ### Locating Components in Honeybee
-To help you locate components, we will start by referring to them using the Grasshopper tab name, section name or number, and component name. For example HoneyBee | 04 Energy Material | Honeybee_Energy Plus Window Material would mean that you need to look in the HoneyBee tab, under section 04 which is for specifying materials in energy simulations, and you would look for the name Honeybee_Energy Plus Window Material. You can also simply double-click in the canvas and type 'Energy Plus Window Material' (without the quotation marks), and select from the dynamic search list. 
+To help you locate components, we will start by referring to them using the Grasshopper tab name, section name or number, and component name. For example HoneyBee | 04 Energy Material | Honeybee_Energy Plus Window Material would mean that you need to look in the Honeybee tab, under section 04 which is for specifying materials in energy simulations, and you would look for the name Honeybee_Energy Plus Window Material. You can also simply double-click in the canvas and type 'Energy Plus Window Material' (without the quotation marks), and select from the dynamic search list. 
 
 If you encounter a component you do not recognize, there are a couple things you can do: 
 - You can hover the mouse over the icon in the middle of the component to see the name of the component.
@@ -34,7 +34,7 @@ If you encounter a component you do not recognize, there are a couple things you
 
 ## Creating a Honeybee Definition
 
-**iii.00** The first step for creating any Honeybee script is _always_ to place the Honeybee component on the grasshopper canvas. This is important because this component contains several internal libraries that are necessary for nearly all other Honeybee components to function. Unlike most grasshopper scripts, it is not necessary to connect a wire beteween the Honeybee component and other components, simply placing it in the Grasshopper canvas activates the libraries. It is located on the 0 Honeybee | Honeybee tab, and dragging the Honeybee component onto the canvas is known as 'letting Honeybee fly'.
+**iii.00** The first step for creating any Honeybee script is _always_ to place the Honeybee component on the grasshopper canvas. This is important because this component contains several internal libraries that are necessary for nearly all other Honeybee components to function. Unlike most grasshopper scripts, it is not necessary to connect a wire between the Honeybee component and other components, simply placing it in the Grasshopper canvas activates the libraries. It is located on the 0 Honeybee | Honeybee tab, and dragging the Honeybee component onto the canvas is known as 'letting Honeybee fly'.
 ![s03_01_honeybee](https://user-images.githubusercontent.com/44324576/49170763-2d197d80-f33d-11e8-96fb-ca46f7fa79df.png)
 
 **iii.01** Many Honeybee components work in tandem with Ladybug components, so we will _almost always_ need to let Ladybug fly too. Find the Ladybug Tab and look in Section 0 for the Ladybug component, and drag it onto the canvas.
@@ -54,7 +54,7 @@ This data is from the US Department of Energy, collected at the airport in Van N
 ![s03_04_panel_full](https://user-images.githubusercontent.com/44324576/49170770-2e4aaa80-f33d-11e8-9a83-fa2d5160dc66.JPG)
 _Tip on panels: We will use panels to enter information frequently. Rather than dragging a panel into the canvas each time, simply double-click on the canvas and type '//' followed by the data you wish to enter into the panel._
 
- **iii.05** Connect the panel containing the weatherfile URL to the _weatherFileURL input of the Open EPW and STAT Weather Files component. You should notice that the Open EWP and STAT Weather Files component has turned from orange to grey, indicating that it has collected data without errors. 
+ **iii.05** Connect the panel containing the weather file URL to the _weatherFileURL input of the Open EPW and STAT Weather Files component. You should notice that the Open EWP and STAT Weather Files component has turned from orange to grey, indicating that it has collected data without errors. 
 ![s03_06_panel_connected](https://user-images.githubusercontent.com/44324576/49170772-2ee34100-f33d-11e8-8a8f-07541ecf2991.JPG)
 
 **iii.06** If you connect a panel to the epwFile output of Open EPW and STAT Weather Files component, and hover over the 'epwFile' text, you will see that Ladybug has downloaded an EPW file and saved it on your local drive. The default location is here: c:\ladybug\
@@ -81,7 +81,7 @@ _Note how disconnecting the URL address we entered earlier affects this ouput:_
 **iii.12** The latitude will provide the latitude at which the data was collected. This is extremely important for confirming that accuracy of solar geometry. 
 ![intro iii_panels_0003_03](https://user-images.githubusercontent.com/44324576/51680593-7525eb00-1fe2-11e9-865d-83531de1f298.jpg)
 
-**iii.13** The next output provides more informationa bout the location such as the name of the location, latitude, longitude, timezone, and elevaiton. The timezone is expressed by the number of hours difference from Greenwhich, UK. Positive values are east, negative values are west. The elevation is in meters.
+**iii.13** The next output provides more information bout the location such as the name of the location, latitude, longitude, timezone, and elevation. The timezone is expressed by the number of hours difference from Greenwhich, UK. Positive values are east, negative values are west. The elevation is in meters.
 ![intro iii_panels_0002_04](https://user-images.githubusercontent.com/44324576/51680594-75be8180-1fe2-11e9-97e2-668a53e7c247.jpg)
 
 **iii.14** All the following outputs contain hourly data. Lets take dry bulb temperature as an example. 
@@ -102,7 +102,7 @@ The first seven entries contain information about the data, and the following 87
 **iii.16** Finally, we will drag a Ladybug_Sunpath component onto the canvas to explain a few important conventions and to show how you can use the Ladybug and Honeybee interface to learn about the components available to you. The sunpath component creates geometry that shows the movement of the sun over the course of an entire year.
 ![intro iii_sunpath](https://user-images.githubusercontent.com/44324576/51682324-6ee63d80-1fe7-11e9-9421-faf5311f8ceb.JPG)
 
-**ii.17** Observe that some of the inputs for the sunpath component are preceeded by an underscrore, and others have a trailing underscore. For example, the first input terminal is labelled 'north_', whereas the second is labeled '_location'. This is a convention used throughout Ladybug and Honeybee to distinguish necessary inputs from optional inputs. If a necessary input is left empty, the component will not run. Notice that even though the sunpath component is on the Grasshopper canvas, nothing appears in Rhino's modeling space. 
+**ii.17** Observe that some of the inputs for the sunpath component are preceded by an underscore, and others have a trailing underscore. For example, the first input terminal is labelled 'north_', whereas the second is labeled '_location'. This is a convention used throughout Ladybug and Honeybee to distinguish necessary inputs from optional inputs. If a necessary input is left empty, the component will not run. Notice that even though the sunpath component is on the Grasshopper canvas, nothing appears in Rhino's modeling space. 
 ![intro iii_basic script_plus sunpath](https://user-images.githubusercontent.com/44324576/51682973-0ac47900-1fe9-11e9-8d89-cdfbcb40ddef.png)
 
 **ii.18** Once we connect the location output of the Ladybug_Import EPW component to the location input of the Ladybug_SunPath component, there is enough information for the Ladybug_SunPath component to run.
@@ -111,7 +111,7 @@ The first seven entries contain information about the data, and the following 87
 **ii.19** You should now see something like this in your Rhino modelling space. Be aware that the default scale of this diagram is 400 Rhino units wide, and it will be located at 0,0,0 so you may need to zoom in or out to see it.
 ![sunpath](https://user-images.githubusercontent.com/44324576/51682958-fed8b700-1fe8-11e9-9389-639f119addbb.jpg)
 
-**ii.20** You may have noticed that there are many inputs which are preceeded by an underscore, but still left empty. Yet, the component still runs. This is because many inputs can assume a sensible default value. It would be meaningless to assume a default location for the sun's path because the geometry depends entirely upon the latitude of the location of study. However, one could assume that the default period of analysis is an entire year.
+**ii.20** You may have noticed that there are many inputs which are preceded by an underscore, but still left empty. Yet, the component still runs. This is because many inputs can assume a sensible default value. It would be meaningless to assume a default location for the sun's path because the geometry depends entirely upon the latitude of the location of study. However, one could assume that the default period of analysis is an entire year.
 
 **ii.21** Hover your mouse over different areas of the component to learn more about required inputs, default assumptions, formats for inputting data, and sometimes even references for research papers upon which the components calculations are based. 
 
