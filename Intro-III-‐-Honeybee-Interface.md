@@ -102,18 +102,18 @@ The first seven entries contain information about the data, and the following 87
 **iii.16** Finally, we will drag a Ladybug_Sunpath component onto the canvas to explain a few important conventions and to show how you can use the Ladybug and Honeybee interface to learn about the components available to you. The sunpath component creates geometry that shows the movement of the sun over the course of an entire year.
 ![intro iii_sunpath](https://user-images.githubusercontent.com/44324576/51682324-6ee63d80-1fe7-11e9-9421-faf5311f8ceb.JPG)
 
-**ii.17** Observe that some of the inputs for the sunpath component are preceded by an underscore, and others have a trailing underscore. For example, the first input terminal is labelled 'north_', whereas the second is labeled '_location'. This is a convention used throughout Ladybug and Honeybee to distinguish necessary inputs from optional inputs. If a necessary input is left empty, the component will not run. Notice that even though the sunpath component is on the Grasshopper canvas, nothing appears in Rhino's modeling space. 
+**iii.17** Observe that some of the inputs for the sunpath component are preceded by an underscore, and others have a trailing underscore. For example, the first input terminal is labelled 'north_', whereas the second is labeled '_location'. This is a convention used throughout Ladybug and Honeybee to distinguish necessary inputs from optional inputs. If a necessary input is left empty, the component will not run. Notice that even though the sunpath component is on the Grasshopper canvas, nothing appears in Rhino's modeling space. 
 ![intro iii_basic script_plus sunpath](https://user-images.githubusercontent.com/44324576/51682973-0ac47900-1fe9-11e9-8d89-cdfbcb40ddef.png)
 
-**ii.18** Once we connect the location output of the Ladybug_Import EPW component to the location input of the Ladybug_SunPath component, there is enough information for the Ladybug_SunPath component to run.
+**iii.18** Once we connect the location output of the Ladybug_Import EPW component to the location input of the Ladybug_SunPath component, there is enough information for the Ladybug_SunPath component to run.
 ![intro iii_basic script_plus sunpath_connected](https://user-images.githubusercontent.com/44324576/51682979-0c8e3c80-1fe9-11e9-927a-ec5cb6b29399.png)
 
-**ii.19** You should now see something like this in your Rhino modelling space. Be aware that the default scale of this diagram is 400 Rhino units wide, and it will be located at 0,0,0 so you may need to zoom in or out to see it.
+**iii.19** You should now see something like this in your Rhino modelling space. Be aware that the default scale of this diagram is 400 Rhino units wide, and it will be located at 0,0,0 so you may need to zoom in or out to see it.
 ![sunpath](https://user-images.githubusercontent.com/44324576/51682958-fed8b700-1fe8-11e9-9389-639f119addbb.jpg)
 
-**ii.20** You may have noticed that there are many inputs which are preceded by an underscore, but still left empty. Yet, the component still runs. This is because many inputs can assume a sensible default value. It would be meaningless to assume a default location for the sun's path because the geometry depends entirely upon the latitude of the location of study. However, one could assume that the default period of analysis is an entire year.
+**iii.20** You may have noticed that there are many inputs which are preceded by an underscore, but still left empty. Yet, the component still runs. This is because many inputs can assume a sensible default value. It would be meaningless to assume a default location for the sun's path because the geometry depends entirely upon the latitude of the location of study. However, one could assume that the default period of analysis is an entire year.
 
-**ii.21** Hover your mouse over different areas of the component to learn more about required inputs, default assumptions, formats for inputting data, and sometimes even references for research papers upon which the components calculations are based. 
+**iii.21** Hover your mouse over different areas of the component to learn more about required inputs, default assumptions, formats for inputting data, and sometimes even references for research papers upon which the components calculations are based. 
 
 Here is what you will see when hovering over the location input:
 ![intro iii_learning 2](https://user-images.githubusercontent.com/44324576/51683837-0e58ff80-1feb-11e9-9f9b-449f71302681.JPG)
@@ -122,7 +122,7 @@ Here is what you will see when hovering over the center of the sunpath component
 Finally, hovering over one of the outputs:
 ![intro iii_learning 3](https://user-images.githubusercontent.com/44324576/51683838-0e58ff80-1feb-11e9-9f23-e094a8718f46.JPG)
 
-**ii.22** The sequence in which components run on Grasshopper canvas is also important to mention. Grasshopper components usually run in the sequence that they are placed and connected to each other on the canvas. So ordinarily components would run in the following sequence:
+**iii.22** The sequence in which components run on Grasshopper canvas is also important to mention. Grasshopper components usually run in the sequence that they are placed and connected to each other on the canvas. So ordinarily components would run in the following sequence:
 ![intro iii_sequence of calculations_normal](https://user-images.githubusercontent.com/44324576/53178720-b6fe7d00-35f2-11e9-8179-ebfa9c356bcf.png)
 
 However, the Ladybug_Ladybug and Honeybee_Honeybee components _always_ run first. This is good, because it means that data, functions, and libraries contained in those two components are made accessible to all the others that run afterwards. This is true _even if a wire is not connected_. So, the true order of calculation is below:
