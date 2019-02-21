@@ -29,7 +29,25 @@ If you are still early in the design process and still undecided about materials
 
 _Note: The reason for this set of distinctions is that vegetation and dark or rough surfaces absorb more light than light smooth surfaces. It is also clearly important to distinguish between opaque and transparent materials. Much more detail follows in the section on Radiance materials._ 
 
-**00.00** Separate your geometry by material in Grasshopper. The Pipeline component can be useful for picking up geometry automatically from Rhino, which avoids the need for re-assigning geometry to the Geometry component each time you make a change. The Pipeline comonent is availalbe in Grasshopper's Params tab, as seen below:
+**00.00** For this tutorial, we will be modeling an office space facing a courtyard between two buildings in Copenhagen. This axonometric view is capture from south looking north. 
+![njialsgade 17_view from south](https://user-images.githubusercontent.com/44324576/53183512-c635f880-35fb-11e9-8967-b39668da2b97.png)
+
+**00.00** Here is the Rhino model we will use, the room of interest is marked in red:
+![01_geometry](https://user-images.githubusercontent.com/44324576/53188708-45c8c500-3606-11e9-8769-8bbf38923deb.jpg)
+
+**00.00** When modeling your geometry, it's important that you do not have duplicate surfaces, especially if these surfaces have different materials. This will cause errors during ray-tracing and can invalidate your results. 
+
+**00.00** The more complex the geometry is, the longer the calculation time will be. So it is good to simplify the geometry to a minimum number of surfaces. Here is the initial model:
+![02_geometry simplify](https://user-images.githubusercontent.com/44324576/53190511-0d2aea80-360a-11e9-8cec-b7752e6c2d44.jpg)
+
+**00.00** Here is a simlified version that eliminates details around windows that will not have any impact upon the room we are intersted in:
+![03_geometry simplified](https://user-images.githubusercontent.com/44324576/53190621-44010080-360a-11e9-9bfe-a24e7c5585d4.jpg)
+
+
+**00.00** One word of caution here is that the geometry around the window openings can have quite a big impact on the resuts of your simulation, so be precise in these areas. We include window frames.
+![04_zoom](https://user-images.githubusercontent.com/44324576/53191151-60516d00-360b-11e9-88e6-fcbff741e989.jpg)
+
+**00.00** Separate your geometry by material in Grasshopper. The Pipeline component can be useful for picking up geometry automatically from Rhino, which avoids the need for re-assigning geometry to the Geometry component each time you make a change. The Pipeline component is availalbe in Grasshopper's Params tab, as seen below:
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
@@ -123,11 +141,21 @@ _Note: Don't confuse the\_RADMaterial\_ with the \_EPConstruction\_ input. Both 
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
-**00.00** You can also create your own Radiance Material Libraries. This is done using the Honeybee_Add to Radiance Library component.
+**00.00** The way that Honeybee accesses the Radiance Material Library is different from the way that many Grasshopper components usually access data. Usually, you have to connect a wire between two components in order to transfer data from one to another. This is not the case here. The library is made available because the Honeybee_Honeybee component is running in the background. 
+
+_Note The following explanation overlaps with **iii.00** and **iii.22** in [Intro III - Honeybee Interface](Intro-III-‐-Honeybee-Interface)._
+
+Grasshopper components usually run in the sequence that they are placed and connected to each other on the canvas. So ordinarily components would run in the following sequence:
+![intro iii_sequence of calculations_normal](https://user-images.githubusercontent.com/44324576/53178720-b6fe7d00-35f2-11e9-8179-ebfa9c356bcf.png)
+
+However, the Ladybug_Ladybug and Honeybee_Honeybee components _always_ run first. This is good, because it means that data, functions, and libraries contained in those two components are made accessible to all the others that run afterwards. This is true _even if a wire is not connected_. So, the true order of calculation is below:
+![intro iii_sequence of calculations_hb and lb](https://user-images.githubusercontent.com/44324576/53178724-b82faa00-35f2-11e9-8761-0f7477b18c63.png)
+
+**00.00** This method of accessing data makes it possible for you to create your own Radiance Material Libraries. This is done using the Honeybee_Add to Radiance Library component.
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
-**00.00** When you add to the Radiance library, you are simply writing a text file containing a list of Radiance materials. Each time you add a material, you are adding to the default library above. When you connect a boolean toggle and change it from False to True, this triggers the process of writing the file:
+**00.00** When you add to the Radiance library, you are simply writing a text file containing a list of Radiance materials. Each time you add a material, you are adding to the default library through the Honeybee_Honeybee component. When you connect a boolean toggle and change it from False to True, this triggers the process of writing the file:
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 _Note The values stored in this file will not be updated if you donot change the boolean toggle to False, and then to True again. Alternatively, you can middle-mouse click and choose Recompute Canvas when the boolean toggle is in the True position._ 
