@@ -122,6 +122,17 @@ Here is what you will see when hovering over the center of the sunpath component
 Finally, hovering over one of the outputs:
 ![intro iii_learning 3](https://user-images.githubusercontent.com/44324576/51683838-0e58ff80-1feb-11e9-9f23-e094a8718f46.JPG)
 
+**ii.21** The sequence in which components run on Grasshopper canvas is also important to mention. Grasshopper components usually run in the sequence that they are placed and connected to each other on the canvas. So ordinarily components would run in the following sequence:
+![intro iii_sequence of calculations_normal](https://user-images.githubusercontent.com/44324576/53178720-b6fe7d00-35f2-11e9-8179-ebfa9c356bcf.png)
+
+However, the Ladybug_Ladybug and Honeybee_Honeybee components _always_ run first. This is good, because it means that data, functions, and libraries contained in those two components are made accessible to all the others that run afterwards. This is true _even if a wire is not connected_. So, the true order of calculation is below:
+![intro iii_sequence of calculations_hb and lb](https://user-images.githubusercontent.com/44324576/53178724-b82faa00-35f2-11e9-8761-0f7477b18c63.png)
+
+This brings us full circle to the explanation in **ii.00** above. Usually, you have to connect a wire between two components in order to transfer data from one to another. This is not the case here. The library is made available because the Honeybee_Honeybee component runs first, and this makes it possible for it to perform many functions "in the background."
+
+As you learn more about Honeybee, you will come to understand some of the advantages of writing the code this way. For example, it makes it easy to create a standard library of Radiance Materials that can be accessed from multiple grasshopper definitions.
+
+
 This concludes the Honeybee Basics section. You should now be familiar with the following:
 1. The layout of the Ladybug and Honeybee interface
 2. The importance of letting Honeybee and Ladybug fly 
