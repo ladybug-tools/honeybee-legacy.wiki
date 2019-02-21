@@ -51,16 +51,3 @@
 
 [Custom Schedules](Custom-Schedules)
 
-[[WIP] Multi-Zone Model](Multi‐Zone-Model)
-
-[[WIP] Modeling Zones with Multiple Materials](Surface‐by‐Surface-Zone-Modeling)
-
-[[WIP] Modeling Open-Plan Spaces](Open-Plan-Spaces)
-
-[[WIP] Custom Materials and Constructions](Custom-Materials-and-Constructions)
-
-[[WIP] Ventilation Networks](Ventilation-Networks)
-
-[[WIP] Seasonal Vegetation](Seasonal-Vegetation)
-
-[[WIP] Comfort Maps](Comfort-Maps)
