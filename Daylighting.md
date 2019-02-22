@@ -47,22 +47,56 @@ _Note: The reason for this set of distinctions is that vegetation and dark or ro
 **00.00** One word of caution here is that the geometry around the window openings can have quite a big impact on the resuts of your simulation, so be precise in these areas. We include window frames.
 ![04_zoom](https://user-images.githubusercontent.com/44324576/53191151-60516d00-360b-11e9-88e6-fcbff741e989.jpg)
 
-**00.00** Separate your geometry by material in Grasshopper. The Pipeline component can be useful for picking up geometry automatically from Rhino, which avoids the need for re-assigning geometry to the Geometry component each time you make a change. The Pipeline component is availalbe in Grasshopper's Params tab, as seen below:
+**00.00** The next step is to separate the geometry by material. If you have decided on materials for you design, then you can separate the geometry accordingly. For this example, we will use generic materials. Our test case is in Denmark, and we are preparing a simulation for Daylight Factor, so we will divide our geometry according to the Danish standards for Daylight Factor simulations, which can be found [here](http://bygningsreglementet.dk/Historisk/BR18_Version1/Tekniske-bestemmelser/18/Vejledninger/Generel_vejledning/Dagslys) and are summarized as follows:
 
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+| Surface  |Reflectance   | Colour | Colour Chart RGB |
+|:----------|:------------|:----------|:----------|
+|Cieling   | 0.7 | <img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">| 216,216,216|
+|Window frames       |    0.7|<img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">|216,216,216|
+|Interior wall| 0.5|<img src="https://user-images.githubusercontent.com/44324576/53250342-7ec27180-36ba-11e9-9c39-41d1b31d5f7c.jpg" width="24">|186,186,186| 
+|Floors              |    0.2|<img src="https://user-images.githubusercontent.com/44324576/53250341-7ec27180-36ba-11e9-834c-16b0d4d611e5.jpg" width="24">| 122,122,122|
+|Surrounding buildings|   0.2|<img src="https://user-images.githubusercontent.com/44324576/53250341-7ec27180-36ba-11e9-834c-16b0d4d611e5.jpg" width="24">|122,122,122|
+|Glass surfaces      |    0.15|<img src="https://user-images.githubusercontent.com/44324576/53250479-c6e19400-36ba-11e9-9a19-ff5916641a94.jpg" width="24">|107,107,107|
+|Surrounding vegetation|  0.1|<img src="https://user-images.githubusercontent.com/44324576/53250460-b6c9b480-36ba-11e9-9537-36bc8ec7b948.jpg" width="24">|89,89,89|
 
-**00.** You will need to specify the layer name, and double-click on the BREP filter in order for Pipeline to start picking geometry. 
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+_Note: The colors in the chart above come from Axel Jacobs colour picker, not the Danish regulations themselves. See **00.00** below_
 
-_Note that there is a danger of Pipeline excluding some geometry based upon it's type. There can be a distinction between BREPs (boundary representations) and Extrusions (a curve extruded into a surface). Best practice is to visually confirm that Grasshopper is previewing all the geometry you intend to use. Even better, check the number of objects output from Pipeline (below, left) against the number of objects selected when you 'Select objects in Layer' through Rhino's Layers Panel (below, right)_
+**00.00** Applying this to the Rhino model yields a new layer structure:
 
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+![07_layer structure](https://user-images.githubusercontent.com/44324576/53255918-f1d1e500-36c6-11e9-9c3f-5e449fa64e10.jpg)
 
-**00.00** Now that you have imported your geometry it is time to use this geometry to create Honeybee Surfaces. This is accomplished by dragging a Honeybee_Create Honeybee Surfaces component onto the canvas, and connecting your geometry to the \_geometry input terminal.
+**00.00** and the following model:
+![05_materials](https://user-images.githubusercontent.com/44324576/53255631-4d4fa300-36c6-11e9-9731-0c25c25fed03.jpg)
 
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+**00.00** Note also that the context buildings materials has been applied to our two surrounding buildings:
+![06_zoomout](https://user-images.githubusercontent.com/44324576/53255634-4e80d000-36c6-11e9-8bb0-716be525cd49.jpg)
+
+_The colours in the Rhino model are from Axel Jacob's Colour picker, see **00.00** below. It can also be helpful ot label the layer structure with the layer name and Radiance Material value if known._
+
+**00.00** Now that we have created the geometry we need in Rhino, it is time to bring it into Grasshopper. The Pipeline component can be useful for picking up geometry from layers in Rhino, because it avoids the need to right clicking and re-assigning geometry to a Geometry component each time you make a change. The Pipeline component is availalbe in Grasshopper's Params tab. 
+![08_pipeline](https://user-images.githubusercontent.com/44324576/53257352-30b56a00-36ca-11e9-9875-ccf53bd83bdd.JPG)
+
+
+**00.00** It is necessary to specify the layer name, and double-click on the BREP filter (green icon below) in order for Pipeline to start picking up geometry:
+![09_pipeline](https://user-images.githubusercontent.com/44324576/53256877-33638f80-36c9-11e9-936d-b8009bb52f97.png)
+_Note that there is a danger of Pipeline excluding some geometry based upon it's type. There can be a distinction between BREPs (boundary representations) and Extrusions (a curve extruded into a surface). Best practice is to visually confirm that Grasshopper is previewing all the geometry you intend to use. Even better, check the number of objects output from Pipeline (below, left) against the number of objects selected when you 'Select objects in Layer' through Rhino's Layers Panel (below, right) Another solution to this is to downoad [Human](https://www.food4rhino.com/app/human) and use their Dynamic Pipeline component, as below_
+![10_dynamicpipeline](https://user-images.githubusercontent.com/44324576/53256872-3199cc00-36c9-11e9-813b-e2eab2995a25.png)
+
+**00.00** Although the geometry pipelines can be much faster, we will use a simple geometry component for this example in order to maxmize compatibility and minimize the potential for errors.
+
+
+
+**00.00** Now that you have imported your geometry it is time to use this geometry to convert that geometry into Honeybee Surfaces. There are primarily two differences between Honeybee Surfaces and Rhino Surfaces: 
+1. **Honeybee Surfaces contain a lot more information about material and thermal properties.** Honeybee Surfaces can be assigned separate materials for Radiance simulations versus EnergyPlus simulations, each surface can be assigned a name, and several other properties within energy modeling.
+2. **Honeybee Surfaces cannot be curved.** The Honeybee_CreateHBSrfs component automatically converts curved geometry into flat planes. This can result in a very large number of surfaces, which will create long simulation times. See the tutorial for Single Zone Model step **0.13** for more detail. 
+ 
+The conversion is accomplished by dragging a Honeybee_Create Honeybee Surfaces component onto the canvas, and connecting your geometry to the \_geometry input terminal.
+
+![12_honeybeesrf](https://user-images.githubusercontent.com/44324576/53258576-411b1400-36cd-11e9-9f7e-157bce61ae12.png)
 
 **00.00** Duplicate this step for each type of material you intend to use.
+
+![11_honeybeesrf](https://user-images.githubusercontent.com/44324576/53258580-424c4100-36cd-11e9-85bc-200393d700e6.png)
 
 You have now created a set of Honeybee Surfaces! Proceed to the next step to learn how to create Radiance Materials, and assign them to these surfaces!
 
@@ -227,11 +261,19 @@ Note that it is also possible to have a Radiance material of type 'mirror', but 
 ## Specifying Color
 **00.00** You can see that most contain an RGB reflectance value, indicating how much of the Red, Green, and Blue components of light are absorbed versus reflected by the material. If you check in the Honeybee | 01 | Daylight Materials tab, you will see a series of components called **Honeybee_Radiance "..." By Color**. These offer the option of using an input color instead of specifying three individual RGB values. See the following example:
 
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+**00.00** Be aware that Radiance reflectance values are on a scale of 0-1, where zero is black and 1 is white. RGB values, by contrast, are on a scale of 0-255, where 0 is black and 255 is white. It might seem that you could simply multiply 255 by .7 to get a representative RGB value, but the relationship **is not linear**. This has to do with the way that our eyes perceive colour, and subsequenly the way that colours are mapped for computer displays. Here is a graph comparing Radiance values from 0-1 and the RGB 0-255 spectrum, as they are mapped to one another via the colour picker:
 
-**00.00** Axel Jacobs has created a [Colour Picker for Radiance Materials](http://www.jaloxa.eu/resources/radiance/colour_picker.shtml) that may also be useful.
+![grey scale graph](https://user-images.githubusercontent.com/44324576/53254318-6c990100-36c3-11e9-8a2f-f5adaab5a751.jpg)
+
+ Axel Jacobs has created a [Colour Picker for Radiance Materials](http://www.jaloxa.eu/resources/radiance/colour_picker.shtml) that can create an accurate preview of Radiance colors.
 
 ![colour picker_screenshot](https://user-images.githubusercontent.com/44324576/52973054-1e32ec00-33bd-11e9-81a6-549f48b453b1.png)
+
+To demonstrate this point, a 0.7 Radiance material from the Colour Picker is on the left, whereas a 178 grey RGB swatch (255 * 0.7 =  178) is on the right.:
+
+![colourpicker__0004_0 7preview png](https://user-images.githubusercontent.com/44324576/53251285-97338b80-36bc-11e9-9c18-2c982e2eed9a.jpg)
+![178grey](https://user-images.githubusercontent.com/44324576/53251273-93076e00-36bc-11e9-9841-c9d13c30cb2a.png)
+
 
 
 ## Naming Materials 
