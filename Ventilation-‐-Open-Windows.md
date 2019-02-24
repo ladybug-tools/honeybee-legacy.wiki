@@ -4,7 +4,7 @@ In this section we will provide a simple example of how to indicate ventilation 
 
 ![gh_04_overview_open windows](https://user-images.githubusercontent.com/44324576/52432381-96222c00-2b0a-11e9-9107-22d6dc01e8b9.png)
 
-**4.01** Zooming in, we can see that the ventilation component offers quite a few options. Modeling ventilation is complex, but Energy+ has many simplifications that do not require much computation time. The trade-off here is that it is **extremely important that you assign the correct type of ventilation**. The natural ventilation that this component models is mostly meant for single zones and cases where there is not much airflow between zones. Specifically, this component can model a few common types of natural ventilation:
+**4.01** Zooming in, we can see that the ventilation component offers quite a few options. Modeling ventilation is complex, but EnergyPlus has many simplifications that do not require much computation time. The trade-off here is that it is **extremely important that you assign the correct type of ventilation**. The natural ventilation that this component models is mostly meant for single zones and cases where there is not much airflow between zones. Specifically, this component can model a few common types of natural ventilation:
 
 1. Single-sided Ventilation - ventilation driven by the height difference across individual windows on a single side of a building.
 2. Cross Ventilation - ventilation driven by the pressure difference across windows on two opposite sides of a building.
@@ -14,7 +14,7 @@ In this section we will provide a simple example of how to indicate ventilation 
 
 ![gh_04_open windows](https://user-images.githubusercontent.com/44324576/52433831-47769100-2b0e-11e9-90d8-bb75513e89b4.png)
 
-_Note that each of these forms of ventilation work more like an on-off switch. This is particularly important to understand in relationship to wind direction because Energy Plus does not make adjustments for wind blocked by surrounding context, nor does it adjust the amount of ventilation based upon how directly a window faces the wind._
+_Note that each of these forms of ventilation work more like an on-off switch. This is particularly important to understand in relationship to wind direction because EnergyPlus does not make adjustments for wind blocked by surrounding context, nor does it adjust the amount of ventilation based upon how directly a window faces the wind._
 
 **4.02** Hover your mouse above the _naturalVentilationType terminal to read more. As you can see, we are modeling single-sided ventilation, which is like opening a single window for one room. This is distinct from cross-ventilation which is when there is a window open on both sides of a room with a breeze passing through.
 ![006_openwindows_read](https://user-images.githubusercontent.com/44324576/52435631-a1795580-2b12-11e9-9fd8-ca989490c835.jpg)
