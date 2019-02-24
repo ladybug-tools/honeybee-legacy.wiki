@@ -150,6 +150,7 @@ _Note: It's important not to include spaces in the names. This is because Radian
     5 0.100 0.200 0.300 0.40 0.500_
 **Material Property Definitions** - The '5' indicates a material property, and it should be followed by five values each separated by a space. These five values are Red value (0.100), Green value (0.200), Blue value (0.300), Specularity (0.40), and Roughness (0.500).
 
+> 
 >
 
 **Line Break** - This last line must also be followed by a line-break. In Grasshopper, you would insert this by pressing 'enter' in the panel. This is important for Radiance to parse through files with multiple materials, especially on macs.
