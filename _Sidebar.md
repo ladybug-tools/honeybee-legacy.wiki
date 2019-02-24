@@ -7,7 +7,7 @@
 
 [Intro III - Honeybee Interface](Intro-III-‐-Honeybee-Interface)
 
-[Intro IV - Energy+ Modeling Assumptions](Intro-IV-‐-Energy-Modeling-Assumptions)
+[Intro IV - EnergyPlus Modeling Assumptions](Intro-IV-‐-Energy-Modeling-Assumptions)
 
 [Intro V - Conventions and Code Hygiene](Intro-V-‐-Conventions-and-Code-Hygiene)
 
