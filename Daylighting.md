@@ -138,7 +138,7 @@ This line contains information about the material type and name.
 
 **material name** - The material type is followed by another space, and then the name of the material. In this case the name is 'ceiling_standard'.
 
-_Note: Remember when we mentioned it's important not to include spaces in the names? This is because Radiance uses a space to separate between types of data. If we had named our material 'ceiling standard', with a space ( ) instead of an underscore ( \_ ), Radiance would think that the name of our material ended after 'ceiling' and it would understand there to be a fourth data entry-field: as in (1) 'void' (2) plastic (3) ceiling (4) standard. This is why spaces in material names will cause errors!_
+_Note: It's important not to include spaces in the names. This is because Radiance uses a space to separate between types of data. If we had named our material 'ceiling standard', with a space ( ) instead of an underscore ( \_ ), Radiance would think that the name of our material ended after 'ceiling' and it would understand there to be a fourth data entry-field: as in (1) 'void' (2) plastic (3) ceiling (4) standard. This is why spaces in material names will cause errors!_
 
     0 
     
