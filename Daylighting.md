@@ -89,7 +89,7 @@ _Note that there is a danger of Pipeline excluding some geometry based upon it's
 ![geometry component](https://user-images.githubusercontent.com/44324576/53299916-249fe880-3841-11e9-8034-6c51160368e2.png)
 
 
-**00.00** Now that you have imported your geometry it is time to use this geometry to convert that geometry into Honeybee Surfaces. There are primarily two differences between Honeybee Surfaces and Rhino Surfaces: 
+**00.00** Now that the geometry is referenced in Grasshopper, we need to convert it into Honeybee Surfaces. There are primarily two differences between Honeybee Surfaces and Rhino Surfaces: 
 1. **Honeybee Surfaces contain a lot more information about material and thermal properties.** Honeybee Surfaces can be assigned separate materials for Radiance simulations versus EnergyPlus simulations, each surface can be assigned a name, and several other properties within energy modeling.
 2. **Honeybee Surfaces cannot be curved.** The Honeybee_CreateHBSrfs component automatically converts curved geometry into flat planes. This can result in a very large number of surfaces, which will create long simulation times. See the tutorial for Single Zone Model step **0.13** for more detail. 
  
