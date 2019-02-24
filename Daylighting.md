@@ -106,7 +106,7 @@ You have now created a set of Honeybee Surfaces! Proceed to the next step to lea
 
 ### Reading a Radiance Material Definition
 
-Radiance Materials are divided into two types, opaque and transparent. Both of these types are defined by a simple text file in a very specific format. This format looks like this:
+Radiance Materials are defined by a simple text file in a very specific format. This format looks like this:
 
     #
     # ceiling_standard
