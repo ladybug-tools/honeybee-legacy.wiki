@@ -134,7 +134,7 @@ This line contains information about the material type and name.
 
 **void** - 'void' is simply a place-holder for a modifier. If you see 'void' it means that a modifier could be placed here, but is not currently applied. Modifiers might be patterns or image-based textures that affect the brightness of a material. Modifiers is an advanced topic, we don't cover it further in this tutorial.
 
-**material type** - 'void' is followed by a space, and then the type of the material. In this case the type is 'plastic' which just means opaque (it is not literally plastic).  There are twelve basic types of Radiance material, but the most commonly five types are:'plastic', 'metal', 'trans', 'glass', and 'BSDF'. More detail on these follows later.
+**material type** - 'void' is followed by a space, and then the type of the material. In this case the type is 'plastic' which just means opaque (it is not literally plastic).  There are twelve basic types of Radiance material, but the most commonly used five types are:'plastic', 'metal', 'trans', 'glass', and 'BSDF'. More detail on these follows later.
 
 **material name** - The material type is followed by another space, and then the name of the material. In this case the name is 'ceiling_standard'.
 
