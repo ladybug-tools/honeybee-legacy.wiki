@@ -29,7 +29,7 @@ If you are still early in the design process and still undecided about materials
 
 _Note: The reason for this set of distinctions is that vegetation and dark or rough surfaces absorb more light than light smooth surfaces. It is also clearly important to distinguish between opaque and transparent materials. Much more detail follows in the section on Radiance materials._ 
 
-**00.00** For this tutorial, we will be modeling an office space facing a courtyard between two buildings in Copenhagen. This axonometric view is capture from south looking north. 
+**00.00** For this tutorial, we will be modeling an office space facing a courtyard between two buildings in Copenhagen. This axonometric view is captured from south looking north. 
 ![njialsgade 17_view from south](https://user-images.githubusercontent.com/44324576/53183512-c635f880-35fb-11e9-8967-b39668da2b97.png)
 
 **00.00** Here is the Rhino model we will use, the room of interest is marked in red:
@@ -40,7 +40,7 @@ _Note: The reason for this set of distinctions is that vegetation and dark or ro
 **00.00** The more complex the geometry is, the longer the calculation time will be. So it is good to simplify the geometry to a minimum number of surfaces. Here is the initial model:
 ![02_geometry simplify](https://user-images.githubusercontent.com/44324576/53190511-0d2aea80-360a-11e9-8cec-b7752e6c2d44.jpg)
 
-**00.00** Here is a simlified version that eliminates details around windows that will not have any impact upon the room we are intersted in:
+**00.00** Here is a simplified version that eliminates details around windows that will not have any impact upon the room we are interested in:
 ![03_geometry simplified](https://user-images.githubusercontent.com/44324576/53190621-44010080-360a-11e9-9bfe-a24e7c5585d4.jpg)
 
 
@@ -73,7 +73,7 @@ _Note: The colors in the chart above come from Axel Jacobs Colour Picker, not th
 
 _The colors in the Rhino model are from Axel Jacob's Color picker, see **00.00** below. It can also be helpful ot label the layer structure with the layer name and Radiance Material value if known._
 
-**00.00** Now that we have created the geometry we need in Rhino, it is time to bring it into Grasshopper. The Pipeline component can be useful for picking up geometry from layers in Rhino, because it avoids the need to right clicking and re-assigning geometry to a Geometry component each time you make a change. The Pipeline component is availalbe in Grasshopper's Params tab. 
+**00.00** Now that we have created the geometry we need in Rhino, it is time to bring it into Grasshopper. The Pipeline component can be useful for picking up geometry from layers in Rhino, because it avoids the need to right clicking and re-assigning geometry to a Geometry component each time you make a change. The Pipeline component is available in Grasshopper's Params tab. 
 ![08_pipeline](https://user-images.githubusercontent.com/44324576/53257352-30b56a00-36ca-11e9-9875-ccf53bd83bdd.JPG)
 
 
@@ -82,11 +82,11 @@ _The colors in the Rhino model are from Axel Jacob's Color picker, see **00.00**
 _Note that there is a danger of Pipeline excluding some geometry based upon it's type. There can be a distinction between BREPs (boundary representations) and Extrusions (a curve extruded into a surface)._ 
 - _Best practice is to visually confirm that Grasshopper is previewing all the geometry you intend to use._ 
 - _Even better, check the number of objects output from Pipeline against the number of objects selected when you 'Select objects in Layer' through Rhino's Layers Panel._ 
-- _Another solution to this is to downoad [Human](https://www.food4rhino.com/app/human) and use their Dynamic Pipeline component, as below_
+- _Another solution to this is to download [Human](https://www.food4rhino.com/app/human) and use their Dynamic Pipeline component, as below_
 ![10_dynamicpipeline](https://user-images.githubusercontent.com/44324576/53256872-3199cc00-36c9-11e9-813b-e2eab2995a25.png)
 
-**00.00** Although the geometry pipelines can be much faster, we will use a simple geometry component for this example in order to maxmize compatibility and minimize the potential for errors.
-
+**00.00** Although the geometry pipelines can be much faster, we will use a simple geometry component for this example in order to maximize compatibility and minimize the potential for errors.
+![geometry component](https://user-images.githubusercontent.com/44324576/53299916-249fe880-3841-11e9-8034-6c51160368e2.png)
 
 
 **00.00** Now that you have imported your geometry it is time to use this geometry to convert that geometry into Honeybee Surfaces. There are primarily two differences between Honeybee Surfaces and Rhino Surfaces: 
@@ -109,9 +109,9 @@ You have now created a set of Honeybee Surfaces! Proceed to the next step to lea
 Radiance Materials are divided into two types, opaque and transparent. Both of these types are defined by a simple text file in a very specific format. This format looks like this:
 
     #
-    # cieling_standard
+    # ceiling_standard
     #
-    void pastic cieling_standard
+    void plastic ceiling_standard
 
     0 
     0 
@@ -119,24 +119,24 @@ Radiance Materials are divided into two types, opaque and transparent. Both of t
 
 
 
-Here are some notes on how to interpet this format:
+Here are some notes on how to interpret this format:
 
 
     #
-    # cieling_standard
+    # ceiling_standard
     #
 
-These first three lines are optional, we include them here only because you may find them in some libraries of Radiance Materials. These lines are always preceeded by a pound sign (#) and they just label the name of the material for someone reading the file.
+These first three lines are optional, we include them here only because you may find them in some libraries of Radiance Materials. These lines are always preceded by a pound sign (#) and they just label the name of the material for someone reading the file.
 
-    void pastic cieling_standard
+    void plastic ceiling_standard
 
 **void** - 'void' is simply a place-holder for a modifier. If you see 'void' it means that a modifier could be placed here, but is not currently applied. Modifiers might be patterns or image-based textures that affect the brightness of a material. Modifiers is an advanced topic, we don't cover it further in this tutorial.
 
 **material type** - 'void' is followed by a space, and then the type of the material. In this case the type is 'plastic' which just means opaque (it is not literally plastic).  There are twelve basic types of Radiance material, but the most commonly five types are:'plastic', 'metal', 'trans', 'glass', and 'BSDF'. More detail on these follows later.
 
-**material name** - The material type is followed by another space, and then the name of the material. In this case the name is 'cieling_standard'.
+**material name** - The material type is followed by another space, and then the name of the material. In this case the name is 'ceiling_standard'.
 
-_Note: Remember when we mentioned it's important not to include spaces in the names? This is because Radiance uses a space to separate between types of data. If we had named our material 'cieling standard', with a space ( ) instead of an underscore ( \_ ), Radiance would think that the name of our material ended after 'ceiling' and it would understand there to be a fourth data entry-field: as in (1) 'void' (2) plastic (3) cieling (4) standard. This is why spaces in material names will cause errors!_
+_Note: Remember when we mentioned it's important not to include spaces in the names? This is because Radiance uses a space to separate between types of data. If we had named our material 'ceiling standard', with a space ( ) instead of an underscore ( \_ ), Radiance would think that the name of our material ended after 'ceiling' and it would understand there to be a fourth data entry-field: as in (1) 'void' (2) plastic (3) ceiling (4) standard. This is why spaces in material names will cause errors!_
 
     0 
     
@@ -157,9 +157,9 @@ _Note that the last two values (Specularity and Roughness) are switched when com
 
 # Defining Radiance Materials - 4 Methods
 
-There are four ways to define a Radiance material in Honeybee, all of which use the Honeybee_createHBSrfs component. Method 3 is the most error-proof and is recommended for beginners. However, we recommned reading about all four methods because they build on one another. The four types are as follows:
+There are four ways to define a Radiance material in Honeybee, all of which use the Honeybee_createHBSrfs component. Method 3 is the most error-proof and is recommended for beginners. However, we recommend reading about all four methods because they build on one another. The four types are as follows:
 1. Provide the name of a Radiance Material that is in the Radiance Material Library
-2. Write the Radiance Material defintion (as in the code from step **00.00** above) into a Grasshopper panel
+2. Write the Radiance Material definition (as in the code from step **00.00** above) into a Grasshopper panel
 3. Use one of Honeybee's components to define the material value-by-value (These components include: Honeybee_Radiance Glass Material, Honeybeee_Radiance Opaque Material, Honeybee_Radiance Metal Material, Honeybee_Radiance BSDF Material, Honeybee_Radiance Trans Material, etc.)
 4. Specify the surface type and apply a default value for that type.
 
@@ -195,7 +195,7 @@ However, the Ladybug_Ladybug and Honeybee_Honeybee components _always_ run first
 **00.00** When you add to the Radiance library, you are simply writing a text file containing a list of Radiance materials. Each time you add a material, you are adding to the default library through the Honeybee_Honeybee component. When you connect a boolean toggle and change it from False to True, this triggers the process of writing the file:
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
-_Note The values stored in this file will not be updated if you donot change the boolean toggle to False, and then to True again. Alternatively, you can middle-mouse click and choose Recompute Canvas when the boolean toggle is in the True position._ 
+_Note The values stored in this file will not be updated if you do not change the boolean toggle to False, and then to True again. Alternatively, you can middle-mouse click and choose Recompute Canvas when the boolean toggle is in the True position._ 
 
 **00.00** You have the option of writing at text file that is used only for this document, or for all documents you open in Honeybee. Whichever you choose, it is important that all of your materials have unique names, otherwise Honeybee and Radiance will not be able to distinguish among the materials you specify. 
 
@@ -215,7 +215,7 @@ _Note The values stored in this file will not be updated if you donot change the
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
 
-**00.00** Radiance materials are simply a short text file. So, one method of defining a material is to simply type up a Radiance material definition using a Grasshopper panel component. This panel can then be connected to the \_RADMaterial_ input of a Honeybee_createHBSrfs component. The format for the Radiance Material definition is desribed above, and more details on specifying materials are under Method 3 below. Here is an example with a panel connected:
+**00.00** Radiance materials are simply a short text file. So, one method of defining a material is to simply type up a Radiance material definition using a Grasshopper panel component. This panel can then be connected to the \_RADMaterial_ input of a Honeybee_createHBSrfs component. The format for the Radiance Material definition is described above, and more details on specifying materials are under Method 3 below. Here is an example with a panel connected:
 
 ![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
 
@@ -243,7 +243,7 @@ _IMPORTANT: If you use this method, be sure of two things:_
 -  **Honeybee_Radiance Metal Material** The metal material is similar to plastic except that its highlights are modified by the material color.
 
 -  **Honeybee_Radiance Glass Material** 
-The glass type primitive is a specially modified dielectric. The material has been optimised to only produce one reflected ray and one transmitted ray through a single thin surface. In this way internal reflections are avoided. The glass type has a standard refractive index of 1.52 and all
+The glass type primitive is a specially modified dielectric. The material has been optimized to only produce one reflected ray and one transmitted ray through a single thin surface. In this way internal reflections are avoided. The glass type has a standard refractive index of 1.52 and all
 that is needed to be defined is the transmission at normal incidence.
 
     International Glazing Dabase from Lawrence Berkeley National Laboratories: https://windows.lbl.gov/software/igdb
@@ -257,14 +257,14 @@ The trans material is basically a translucent plastic. It takes the same paramet
  for Bidirectional Scattering Distribution Function that offer the possibility of estimating the light-scattering effect of complex geometries. This would be appropriate for simulating louvers or complex shading systems. Radiance treats BSDFs like specific plastic materials that get accurate specular distributions from either procedurally defined functions or from data files. This is also considered an advanced topic and it is beyond the scope of this tutorial.
 
 -  **Mirror** 
-Note that it is also possible to have a Radiance material of type 'mirror', but Honeybee does not have a component to specify such materials, so these must be specified using another method. This is considered an advanced topic, but the introductory description from Radiance's User Mannual follows:
+Note that it is also possible to have a Radiance material of type 'mirror', but Honeybee does not have a component to specify such materials, so these must be specified using another method. This is considered an advanced topic, but the introductory description from Radiance's User Manual follows:
 
     "The mirror material is used to produce secondary source reflections. It can only be used on planar surfaces ( eg rings and polygons ) and is defined by red, green and blue reflectance values. An optional string argument may be included in the primitive to specify a different material to be used for shading non-source rays."
 
 ## Specifying Color
 **00.00** You can see that most contain an RGB reflectance value, indicating how much of the Red, Green, and Blue components of light are absorbed versus reflected by the material. If you check in the Honeybee | 01 | Daylight Materials tab, you will see a series of components called **Honeybee_Radiance "..." By Color**. These offer the option of using an input color instead of specifying three individual RGB values. See the following example:
 
-**00.00** Be aware that Radiance reflectance values are on a scale of 0-1, where zero is black and 1 is white. RGB values, by contrast, are on a scale of 0-255, where 0 is black and 255 is white. It might seem that you could simply multiply 255 by .7 to get a representative RGB value, but the relationship **is not linear**. This has to do with the way that our eyes perceive color, and subsequenly the way that colors are mapped for computer displays. Here is a graph comparing Radiance values from 0-1 and the RGB 0-255 spectrum, as they are mapped to one another via the color picker:
+**00.00** Be aware that Radiance reflectance values are on a scale of 0-1, where zero is black and 1 is white. RGB values, by contrast, are on a scale of 0-255, where 0 is black and 255 is white. It might seem that you could simply multiply 255 by .7 to get a representative RGB value, but the relationship **is not linear**. This has to do with the way that our eyes perceive color, and subsequently the way that colors are mapped for computer displays. Here is a graph comparing Radiance values from 0-1 and the RGB 0-255 spectrum, as they are mapped to one another via the color picker:
 
 ![grey scale graph](https://user-images.githubusercontent.com/44324576/53254318-6c990100-36c3-11e9-8a2f-f5adaab5a751.jpg)
 
@@ -281,13 +281,13 @@ To demonstrate this point, a 0.7 Radiance material from the Color Picker is on t
 
 ## Naming Materials 
 
-**00.00** There are several imporant things to remember when naming materials. First, only use ASCI II characters (See right-hand column of the chart from wikipedia below), and never use spaces. These are the only characters Radiance can accept. 
+**00.00** There are several important things to remember when naming materials. First, only use ASCI II characters (See right-hand column of the chart from wikipedia below), and never use spaces. These are the only characters Radiance can accept. 
 
  ![asciii_cropped](https://user-images.githubusercontent.com/44324576/52949946-0a1bca00-337e-11e9-8394-b9e2f23031a4.png)
 
 **00.00** Second, we've said it twice already but don't use spaces in the name of Radiance materials. Radiance uses the space character to seprate data types, so this will cause errors.
 
-**00.00** Third, include a description of the material you're using. Rather than simply 'wall' use 'internal_wall', so that later down the line you will be able to see if you accidently assigned a material intended for internal walls to the exterior.
+**00.00** Third, include a description of the material you're using. Rather than simply 'wall' use 'internal_wall', so that later down the line you will be able to see if you accidentally assigned a material intended for internal walls to the exterior.
 
 **00.00** Fourth, it is a good idea to include the values you are using in the name of your material. For example, if you only write interior_wall, no one will know what the values you used are unless they return to the grasshopper definition. However, if you name the material internal_wall_0.7 and you assign each of the RGB values as 0.7, then this name and this value will be carried throughout your definition. 
 
