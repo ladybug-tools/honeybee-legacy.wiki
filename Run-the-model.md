@@ -13,7 +13,7 @@ Zooming in, observe that we will connect outputs from both Step 1 and Step 2.
 
 _Note on versions: Do not confuse the Honeybee_Export to OpenStudio with the out-dated Honeybee_Run Energy Simulation component! The OpenStudio component does everything the old component does and more. We retain the old component in the Honeybee library only for the sake of allowing users to continue using scripts that are already written_
 ![05_verions](https://user-images.githubusercontent.com/44324576/49256977-0fc5db80-f431-11e8-8448-498c69de5edd.png)
-_The relationship between the OpenStudio component and the old Energy+ only component is related to the development of Honeybee more generally, as described in the following two diagrams. OpenStudio acts as a hub between Honeybee and Energy+, which expands the set of functions and features from those available in Energy+ alone._
+_The relationship between the OpenStudio component and the old EnergyPlus only component is related to the development of Honeybee more generally, as described in the following two diagrams. OpenStudio acts as a hub between Honeybee and EnergyPlus, which expands the set of functions and features from those available in EnergyPlus alone._
 ![software evolution 02](https://user-images.githubusercontent.com/44324576/51989233-e5cb7c80-24a6-11e9-8762-4f506e842115.JPG)
 ![software evolution 01](https://user-images.githubusercontent.com/44324576/51989236-e6fca980-24a6-11e9-83a8-413f623443b3.JPG)
 
