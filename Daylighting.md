@@ -154,9 +154,9 @@ _Note: It's important not to include spaces in the names. This is because Radian
 
 **Line Break** - This last line must also be followed by a line-break. In Grasshopper, you would insert this by pressing 'enter' in the panel. This is important for Radiance to parse through files with multiple materials, especially on macs.
 
-_Note that the last two values (Specularity and Roughness) are switched when compared to the values on a Honeybee_Radiance Opaque Material component! This is important to know when you start writing your own materials, otherwise you will be assigning the wrong values for roughness and specularity_
+_Note that the last two values (Specularity and Roughness) are switched when compared to the values on a Honeybee_Radiance Opaque Material component! This is important to know when you start writing your own materials, otherwise you will be switching the values you assign for roughness and specularity._
 
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+![14_radiance opaque material](https://user-images.githubusercontent.com/44324576/53300197-2a4afd80-3844-11e9-84f2-d62c766040db.png)
 
 
 # Defining Radiance Materials - 4 Methods
