@@ -1,4 +1,4 @@
-The Energy+ simulation engine has existing established conventions for creating zone geometry. This section shows how to describe a single-family house using a single zone, and how to describe the same house with a more nuanced multiple zone method. The first section focuses on creating zone geometry, followed by additional notes which are required reading for creating multiple-zone models.
+The EnergyPlus simulation engine has existing established conventions for creating zone geometry. This section shows how to describe a single-family house using a single zone, and how to describe the same house with a more nuanced multiple zone method. The first section focuses on creating zone geometry, followed by additional notes which are required reading for creating multiple-zone models.
 
 **0.01** Here is the example project we will analyze:
 ![00_axo](https://user-images.githubusercontent.com/44324576/48569753-de162600-e902-11e8-9be4-cc85de7eee54.jpg)
@@ -35,7 +35,7 @@ _Note_  The Honeybee | 0 Honeybee | Solve Adjacencies component is designed to d
 **0.10** This can be solved by drawing a 2D polyline around the base of zone 5 which has an extra anchor point at the junction between zones 1 and 2, and then extruding that polyline as a solid.
 ![09_extra control point_edit](https://user-images.githubusercontent.com/44324576/49099463-cda26b80-f271-11e8-85de-ce351ff72259.jpg)
 
-**0.11** When describing the geometry of building surfaces in EnergyPlus, all surfaces are a thin plane without any thickness. This creates some complication about where the 2D surface should be modeled in relationship to the 3D wall. Energy+'s documentation suggests using the outside dimensions for exterior surfaces, and centerline dimensions for interior surfaces. This produces fully connected geometry with an appropriate amount of floor area, zone volume, and thermal mass. See the relationship between the red line representing zones and the black lines representing walls in the diagram below:
+**0.11** When describing the geometry of building surfaces in EnergyPlus, all surfaces are a thin plane without any thickness. This creates some complication about where the 2D surface should be modeled in relationship to the 3D wall. EnergyPlus's documentation suggests using the outside dimensions for exterior surfaces, and centerline dimensions for interior surfaces. This produces fully connected geometry with an appropriate amount of floor area, zone volume, and thermal mass. See the relationship between the red line representing zones and the black lines representing walls in the diagram below:
  ![006_zone borders](https://user-images.githubusercontent.com/44324576/51616959-7c3df200-1f2b-11e9-932d-867f4afe6587.jpg)
  _Note that the thickness property of the materials which are assigned to the
 building surface are only used for heat conduction and thermal mass calculations. For most buildings, the difference is small, and the user may use whatever dimensions are most convenient. If desired, zone volume and floor area may be overridden by entering values in the Zone object. For buildings with very thick walls, such as centuries-old masonry buildings, it is recommended that centerline dimensions be used for all surfaces (exterior and interior) so that the model will have the correct amount of thermal mass._ 
@@ -44,18 +44,18 @@ building surface are only used for heat conduction and thermal mass calculations
 ![014_cleanliness](https://user-images.githubusercontent.com/44324576/48574730-3b64a400-e910-11e8-8a96-03959e2668c3.jpg)
 
 
-**0.13** Zones can be represented by curved geometry as well. However, the curves are simplified into flat surfaces and each additional zone surface increases the number of calculations Energy+ must make in order to describe the overall zone behavior. It is recommended that you simplify curved geometry with faceted geometry of a comparable surface area, as in the following diagram. 
+**0.13** Zones can be represented by curved geometry as well. However, the curves are simplified into flat surfaces and each additional zone surface increases the number of calculations EnergyPlus must make in order to describe the overall zone behavior. It is recommended that you simplify curved geometry with faceted geometry of a comparable surface area, as in the following diagram. 
 ![006_curved geometry](https://user-images.githubusercontent.com/44324576/51614761-a345f500-1f26-11e9-9c02-80a9f96d70d0.jpg)
 
-**0.14** Modelling atriums (like the blue one below) in Energy+ is an extremely nuanced exercise. This will be treated as a topic of its own later. 
+**0.14** Modelling atriums (like the blue one below) in EnergyPlus is an extremely nuanced exercise. This will be treated as a topic of its own later. 
 
 ![013_atrium](https://user-images.githubusercontent.com/44324576/48573942-26871100-e90e-11e8-8b5e-b6bc956db10c.jpg)
-One reason it is diffuclt to model stories of multiple height is because the temperature varies greatly from the top of the zone to the bottom, whereas Energy+ assumes that each zone is a single uniform temperature (more on this issue in Intro IV - Energy Modeling Assumptions). 
+One reason it is diffuclt to model stories of multiple height is because the temperature varies greatly from the top of the zone to the bottom, whereas EnergyPlus assumes that each zone is a single uniform temperature (more on this issue in Intro IV - Energy Modeling Assumptions). 
 
 ![013_doubleheight_cut](https://user-images.githubusercontent.com/44324576/48573943-27b83e00-e90e-11e8-919c-aa03bb6f75f0.jpg)
 The immediate temptation may be to model the atrium as a stack of several zones, but this creates two further problems:
 
-1.  As of January 2019 Energy+ cannot account for multi-directional heat exchange in a single time step. In layman's terms, this means that heat moving with air currents is difficult to represent with multiple zones, and this would require a simulation that uses computational fluid dynamics to solve. 
+1.  As of January 2019 EnergyPlus cannot account for multi-directional heat exchange in a single time step. In layman's terms, this means that heat moving with air currents is difficult to represent with multiple zones, and this would require a simulation that uses computational fluid dynamics to solve. 
 2. That stacking several zones creates has to do with the way that sunlight and radiation are handled, because the walls and floors of the stacked zones will be treated as surfaces that interefere with sunlight and radiation reaching the space.
 
 Suffice to say that modeling ateriums is an advanced topic that requires nuanced care and attention to the exact questions one is trying to answer.
