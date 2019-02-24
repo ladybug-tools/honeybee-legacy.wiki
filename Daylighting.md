@@ -168,7 +168,7 @@ There are four ways to define a Radiance material in Honeybee, all of which use 
 3. Use one of Honeybee's components to define the material value-by-value (These components include: Honeybee_Radiance Glass Material, Honeybeee_Radiance Opaque Material, Honeybee_Radiance Metal Material, Honeybee_Radiance BSDF Material, Honeybee_Radiance Trans Material, etc.)
 4. Specify the surface type and apply a default value for that type.
 
-_Note: Don't confuse the\_RADMaterial\_ with the \_EPConstruction\_ input. Both inputs are used for defining materials, but \_RAD materials\_ is for daylighting simulations whereas the \_EPConstruction\_ input is used for energy simulations. See either step **1.01** of [Single Zone Model - Assign Properties to Zones](https://github.com/mostaphaRoudsari/honeybee/wiki/Assign-Properties-to-Zones) or step **1.04** of [Comparing Passive Strategies - High Performance Window](https://github.com/mostaphaRoudsari/honeybee/wiki/Materials-%E2%80%90-High-Performance-Window) for more on Energy Plus Materials._
+_Note: Don't confuse the\_RADMaterial\_ with the \_EPConstruction\_ input. Both inputs are used for defining materials, but \_RAD materials\_ is for daylighting simulations whereas the \_EPConstruction\_ input is used for energy simulations. See either step **1.01** of [Single Zone Model - Assign Properties to Zones](https://github.com/mostaphaRoudsari/honeybee/wiki/Assign-Properties-to-Zones) or step **1.04** of [Comparing Passive Strategies - High Performance Window](https://github.com/mostaphaRoudsari/honeybee/wiki/Materials-%E2%80%90-High-Performance-Window) for more on EnergyPlus Materials._
 
 
 # Method 1 - Radiance Material Library 
