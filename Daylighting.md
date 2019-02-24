@@ -68,7 +68,7 @@ _Note: The colors in the chart above come from Axel Jacobs Colour Picker, not th
 **00.00** and the following model:
 ![05_materials](https://user-images.githubusercontent.com/44324576/53255631-4d4fa300-36c6-11e9-9731-0c25c25fed03.jpg)
 
-**00.00** Note also that the context buildings materials has been applied to our two surrounding buildings:
+**00.00** Note also that the context buildings material has also been applied to the two surrounding buildings:
 ![06_zoomout](https://user-images.githubusercontent.com/44324576/53255634-4e80d000-36c6-11e9-8bb0-716be525cd49.jpg)
 
 _The colors in the Rhino model are from Axel Jacob's Color picker, see **00.00** below. It can also be helpful ot label the layer structure with the layer name and Radiance Material value if known._
