@@ -79,7 +79,10 @@ _The colors in the Rhino model are from Axel Jacob's Color picker, see **00.00**
 
 **00.00** It is necessary to specify the layer name, and double-click on the BREP filter (green icon below) in order for Pipeline to start picking up geometry:
 ![09_pipeline](https://user-images.githubusercontent.com/44324576/53256877-33638f80-36c9-11e9-936d-b8009bb52f97.png)
-_Note that there is a danger of Pipeline excluding some geometry based upon it's type. There can be a distinction between BREPs (boundary representations) and Extrusions (a curve extruded into a surface). Best practice is to visually confirm that Grasshopper is previewing all the geometry you intend to use. Even better, check the number of objects output from Pipeline (below, left) against the number of objects selected when you 'Select objects in Layer' through Rhino's Layers Panel (below, right) Another solution to this is to downoad [Human](https://www.food4rhino.com/app/human) and use their Dynamic Pipeline component, as below_
+_Note that there is a danger of Pipeline excluding some geometry based upon it's type. There can be a distinction between BREPs (boundary representations) and Extrusions (a curve extruded into a surface). 
+- Best practice is to visually confirm that Grasshopper is previewing all the geometry you intend to use. 
+- Even better, check the number of objects output from Pipeline against the number of objects selected when you 'Select objects in Layer' through Rhino's Layers Panel. 
+- Another solution to this is to downoad [Human](https://www.food4rhino.com/app/human) and use their Dynamic Pipeline component, as below_
 ![10_dynamicpipeline](https://user-images.githubusercontent.com/44324576/53256872-3199cc00-36c9-11e9-813b-e2eab2995a25.png)
 
 **00.00** Although the geometry pipelines can be much faster, we will use a simple geometry component for this example in order to maxmize compatibility and minimize the potential for errors.
