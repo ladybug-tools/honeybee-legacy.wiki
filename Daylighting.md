@@ -49,7 +49,7 @@ _Note: The reason for this set of distinctions is that vegetation and dark or ro
 
 **00.00** The next step is to separate the geometry by material. If you have decided on materials for you design, then you can separate the geometry accordingly. For this example, we will use generic materials. Our test case is in Denmark, and we are preparing a simulation for Daylight Factor, so we will divide our geometry according to the Danish standards for Daylight Factor simulations, which can be found [here](http://bygningsreglementet.dk/Historisk/BR18_Version1/Tekniske-bestemmelser/18/Vejledninger/Generel_vejledning/Dagslys) and are summarized as follows:
 
-| Surface  |Reflectance   | Colour | Colour Chart RGB |
+| Surface  |Reflectance   | Color | Color Chart RGB |
 |:----------|:------------|:----------|:----------|
 |Cieling   | 0.7 | <img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">| 216,216,216|
 |Window frames       |    0.7|<img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">|216,216,216|
@@ -59,7 +59,7 @@ _Note: The reason for this set of distinctions is that vegetation and dark or ro
 |Glass surfaces      |    0.15|<img src="https://user-images.githubusercontent.com/44324576/53250479-c6e19400-36ba-11e9-9a19-ff5916641a94.jpg" width="24">|107,107,107|
 |Surrounding vegetation|  0.1|<img src="https://user-images.githubusercontent.com/44324576/53250460-b6c9b480-36ba-11e9-9537-36bc8ec7b948.jpg" width="24">|89,89,89|
 
-_Note: The colors in the chart above come from Axel Jacobs colour picker, not the Danish regulations themselves. See **00.00** below_
+_Note: The colors in the chart above come from Axel Jacobs Colour Picker, not the Danish regulations themselves. See **00.00** below_
 
 **00.00** Applying this to the Rhino model yields a new layer structure:
 
@@ -71,7 +71,7 @@ _Note: The colors in the chart above come from Axel Jacobs colour picker, not th
 **00.00** Note also that the context buildings materials has been applied to our two surrounding buildings:
 ![06_zoomout](https://user-images.githubusercontent.com/44324576/53255634-4e80d000-36c6-11e9-8bb0-716be525cd49.jpg)
 
-_The colours in the Rhino model are from Axel Jacob's Colour picker, see **00.00** below. It can also be helpful ot label the layer structure with the layer name and Radiance Material value if known._
+_The colors in the Rhino model are from Axel Jacob's Color picker, see **00.00** below. It can also be helpful ot label the layer structure with the layer name and Radiance Material value if known._
 
 **00.00** Now that we have created the geometry we need in Rhino, it is time to bring it into Grasshopper. The Pipeline component can be useful for picking up geometry from layers in Rhino, because it avoids the need to right clicking and re-assigning geometry to a Geometry component each time you make a change. The Pipeline component is availalbe in Grasshopper's Params tab. 
 ![08_pipeline](https://user-images.githubusercontent.com/44324576/53257352-30b56a00-36ca-11e9-9875-ccf53bd83bdd.JPG)
@@ -231,13 +231,13 @@ _IMPORTANT: If you use this method, be sure of two things:_
 ## Material Types
 **00.00** Here are the descriptions of the different material types from the [Radiance Users Manual](http://radsite.lbl.gov/radiance/refer/usman2.pdf), with a few links to material libraries:
 
-- **Honeybeee_Radiance Opaque Material** is appropriate for all opaque materials which are not metallic. Plastic is a material with uncoloured highlights. It is defined by a red green and blue reflectance value, a specularity value and by a roughness value. A positive roughness value will display highlights ( uncoloured by the materials modifier ) but not show any reflections from other objects.
+- **Honeybeee_Radiance Opaque Material** is appropriate for all opaque materials which are not metallic. Plastic is a material with uncolored highlights. It is defined by a red green and blue reflectance value, a specularity value and by a roughness value. A positive roughness value will display highlights (uncolored by the materials modifier) but not show any reflections from other objects.
 
     List of common Radiance Materials: https://github.com/tbleicher/su2rad/blob/master/su2rad/su2radlib/ray/materials.rad
 
     List of Radiance materials: www.lighting-materials.com
 
--  **Honeybee_Radiance Metal Material** The metal material is similar to plastic except that its highlights are modified by the material colour.
+-  **Honeybee_Radiance Metal Material** The metal material is similar to plastic except that its highlights are modified by the material color.
 
 -  **Honeybee_Radiance Glass Material** 
 The glass type primitive is a specially modified dielectric. The material has been optimised to only produce one reflected ray and one transmitted ray through a single thin surface. In this way internal reflections are avoided. The glass type has a standard refractive index of 1.52 and all
@@ -246,7 +246,7 @@ that is needed to be defined is the transmission at normal incidence.
     International Glazing Dabase from Lawrence Berkeley National Laboratories: https://windows.lbl.gov/software/igdb
 
 -  **Honeybee_Radiance Trans Material** 
-The trans material is basically a translucent plastic. It takes the same parameters as plastic as well as transmission factor and a transmitted specularity value. The transmission factor is the fraction of penetrating light that travels through the material. The fraction of transmitted light that is not 15 diffusely scattered is the specular transmitted value. This material is infinitely thin and will modify the colour of the scattered light.
+The trans material is basically a translucent plastic. It takes the same parameters as plastic as well as transmission factor and a transmitted specularity value. The transmission factor is the fraction of penetrating light that travels through the material. The fraction of transmitted light that is not 15 diffusely scattered is the specular transmitted value. This material is infinitely thin and will modify the color of the scattered light.
 
     Complex Glazing Database of translucent materials from Lawrence Berkeley National Laboratories: https://windows.lbl.gov/software/CGDB/
 
@@ -261,7 +261,7 @@ Note that it is also possible to have a Radiance material of type 'mirror', but 
 ## Specifying Color
 **00.00** You can see that most contain an RGB reflectance value, indicating how much of the Red, Green, and Blue components of light are absorbed versus reflected by the material. If you check in the Honeybee | 01 | Daylight Materials tab, you will see a series of components called **Honeybee_Radiance "..." By Color**. These offer the option of using an input color instead of specifying three individual RGB values. See the following example:
 
-**00.00** Be aware that Radiance reflectance values are on a scale of 0-1, where zero is black and 1 is white. RGB values, by contrast, are on a scale of 0-255, where 0 is black and 255 is white. It might seem that you could simply multiply 255 by .7 to get a representative RGB value, but the relationship **is not linear**. This has to do with the way that our eyes perceive colour, and subsequenly the way that colours are mapped for computer displays. Here is a graph comparing Radiance values from 0-1 and the RGB 0-255 spectrum, as they are mapped to one another via the colour picker:
+**00.00** Be aware that Radiance reflectance values are on a scale of 0-1, where zero is black and 1 is white. RGB values, by contrast, are on a scale of 0-255, where 0 is black and 255 is white. It might seem that you could simply multiply 255 by .7 to get a representative RGB value, but the relationship **is not linear**. This has to do with the way that our eyes perceive color, and subsequenly the way that colors are mapped for computer displays. Here is a graph comparing Radiance values from 0-1 and the RGB 0-255 spectrum, as they are mapped to one another via the color picker:
 
 ![grey scale graph](https://user-images.githubusercontent.com/44324576/53254318-6c990100-36c3-11e9-8a2f-f5adaab5a751.jpg)
 
@@ -269,7 +269,7 @@ Note that it is also possible to have a Radiance material of type 'mirror', but 
 
 ![colour picker_screenshot](https://user-images.githubusercontent.com/44324576/52973054-1e32ec00-33bd-11e9-81a6-549f48b453b1.png)
 
-To demonstrate this point, a 0.7 Radiance material from the Colour Picker is on the left, whereas a 178 grey RGB swatch (255 * 0.7 =  178) is on the right.:
+To demonstrate this point, a 0.7 Radiance material from the Color Picker is on the left, whereas a 178 grey RGB swatch (255 * 0.7 =  178) is on the right.:
 
 ![colourpicker__0004_0 7preview png](https://user-images.githubusercontent.com/44324576/53251285-97338b80-36bc-11e9-9c18-2c982e2eed9a.jpg)
 ![178grey](https://user-images.githubusercontent.com/44324576/53251273-93076e00-36bc-11e9-9841-c9d13c30cb2a.png)
