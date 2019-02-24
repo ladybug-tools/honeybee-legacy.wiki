@@ -162,7 +162,7 @@ _Note that the last two values (Specularity and Roughness) are switched when com
 
 # Defining Radiance Materials - 4 Methods
 
-There are four ways to define a Radiance material in Honeybee, all of which use the Honeybee_createHBSrfs component. Method 3 is the most error-proof and is recommended for beginners. However, we recommend reading about all four methods because they build on one another. The four types are as follows:
+There are four ways to define a Radiance material in Honeybee, all of which use the Honeybee_createHBSrfs component. Method 3 is the most error-proof and is recommended for beginners. However, we recommend reading about all four methods because they build on one another:
 1. Provide the name of a Radiance Material that is in the Radiance Material Library
 2. Write the Radiance Material definition (as in the code from step **00.00** above) into a Grasshopper panel
 3. Use one of Honeybee's components to define the material value-by-value (These components include: Honeybee_Radiance Glass Material, Honeybeee_Radiance Opaque Material, Honeybee_Radiance Metal Material, Honeybee_Radiance BSDF Material, Honeybee_Radiance Trans Material, etc.)
