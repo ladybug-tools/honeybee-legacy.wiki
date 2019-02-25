@@ -25,14 +25,14 @@ There are several other Ladybug components which can analyse solar geometry, ren
 
 | Ladybug Component  | Output   | 
 |:------------------|:------------|
-|Ladybug_Sun Path |Solar Geometry |
-|Ladybug_Solar Fan | Unobstructed Solar Fan |
-|Ladybug_Solar Fan Basic | Unobstructed Solar Fan |
-|Ladybug_Solar Envelope | Solar Obstruction Envelope |
-|Ladybug_Solar Envelope Basic | Solar Obstruction Envelope |
+|Ladybug_Sun Path |solar geometry |
+|Ladybug_Solar Fan | unobstructed solar fan |
+|Ladybug_Solar Fan Basic | unobstructed solar fan |
+|Ladybug_Solar Envelope | solar obstruction envelope |
+|Ladybug_Solar Envelope Basic | solar obstruction envelope |
 |Ladybug_Sky Dome | Tregenza or Reinhart Sky Dome |
-|Ladybug_Radiation Calla Dome | Sky Dome For Evaluating Radiation |
+|Ladybug_Radiation Calla Dome | Sky Dome for evaluating radiation |
 |Ladybug_Design Day Sky Model | Sky Dome for HVAC sizing |
 |Ladybug_Shading Mask | Sky Dome obstructed by context|
-|Ladybug_Sunrise Sunset | Sunrise and Sunset Times|
-|Ladybug_Radiation Rose | Direction of Solar Radiation |
+|Ladybug_Sunrise Sunset | sunrise and sunset times|
+|Ladybug_Radiation Rose | 2D direction of solar radiation |
