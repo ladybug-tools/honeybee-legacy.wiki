@@ -13,7 +13,7 @@
 || Visual Comfort Probability (VCP) 
 || Unified Glare Index (UGI) / Unified Glare Rating (UGR)
 || CIE Glare Index (CGI)
-|Honeybee_Vertical Sky Component |
+|Honeybee_Vertical Sky Component |Vertical Sky Component (VSC)||BREAM|
 |Ladybug_Radiation Analysis| Direct Solar Radiation| 
 |Ladybug_Sunlight Hours Analysis|Hours of Sunlight| |DGNB
 ||Annual Sunlight Exposure (ASE)||LEED
