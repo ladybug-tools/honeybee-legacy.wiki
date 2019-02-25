@@ -195,17 +195,18 @@ Note that it is also possible to have a Radiance material of type 'mirror', but 
 
 ## Radiance Material Names 
 
-**00.00** There are several important things to remember when naming materials. 
+**00.00** There are several important things to remember when naming materials: 
 
-- First, only use ASCI II characters (See right-hand column of the chart from wikipedia below). These are the only characters Radiance can accept. 
+1. Only use ASCI II characters (See right-hand column of the chart from wikipedia below). These are the only characters Radiance can accept. There is a chart of ASCI II characters below.
+2. Don't use spaces in the name of Radiance materials. Radiance uses the space character to seprate data types, so this will cause errors.
+3. Include a description of the material you're using. Rather than simply 'wall' use 'internal_wall', so that later down the line you will be able to see if you accidentally assigned a material intended for internal walls to the exterior.
+4. It is a good idea to include the values you are using in the name of your material. For example, if a material is only named 'interior_wall', it's not easy to see what values are assigned, whereas 'internal_wall_0.7' clearly indicates which values are associated with that name.
+
+Here is a chart of ASCI II characters from Wikipedia. use the right hand column only:
 
  ![asciii_cropped](https://user-images.githubusercontent.com/44324576/52949946-0a1bca00-337e-11e9-8394-b9e2f23031a4.png)
 
-**00.00** Second, don't use spaces in the name of Radiance materials. Radiance uses the space character to seprate data types, so this will cause errors.
 
-**00.00** Third, include a description of the material you're using. Rather than simply 'wall' use 'internal_wall', so that later down the line you will be able to see if you accidentally assigned a material intended for internal walls to the exterior.
-
-**00.00** Fourth, it is a good idea to include the values you are using in the name of your material. For example, if you only write interior_wall, no one will know what the values you used are unless they return to the grasshopper definition. However, if you name the material internal_wall_0.7 and you assign each of the RGB values as 0.7, then this name and this value will be carried throughout your definition. 
 
 # Defining Radiance Materials - 4 Methods
 
@@ -270,7 +271,7 @@ This means that instead of editing a variable saved only in this Grasshopper Doc
 
 ![16_library location](https://user-images.githubusercontent.com/44324576/53343901-b545f980-3911-11e9-8846-6ecf64a0a365.JPG)
 
-**00.00** Now we have a problem. There is a mistake in our material name! We wrote Interiore instead of Interior, but we didn't notice until after we'd added it to the generaly Honeybee Radiance Material Library. This means that every time we open a Grasshopper document, this mistake will appear. Fortunatley, we can just open this general library, edit it's contents, and then save it again using Notepad. 
+**00.00** Now we have a problem. There is a mistake in our material name! We wrote Interiore instead of Interior, but we didn't notice until after we'd added it to the global Honeybee Radiance Material Library. This means that every time we open a Grasshopper document, this mistake will appear. Fortunatley, we can just open this library, edit it's contents, and then save it again using Notepad. 
 
 ![library edit](https://user-images.githubusercontent.com/44324576/53347008-82533400-3918-11e9-89fb-e78807a67162.JPG)
 
@@ -283,12 +284,8 @@ Changes to:
 ![library edit_03](https://user-images.githubusercontent.com/44324576/53347218-eb3aac00-3918-11e9-911e-d1de39b9c148.JPG)
 
 
-**00.00** Whether you choose to save to the document library or the general library, it is important that all of your materials have unique names. Otherwise, Honeybee and Radiance will not be able to distinguish among the materials you specify. You also have the option of over-writing materials of the same name. Use a boolean toggle to indicate your choice:
+**00.00** Whether you choose to save to the document library or the general library, it is important that all of your materials have unique names. Otherwise, Honeybee and Radiance will not be able to distinguish among the materials you specify. If you examine the inputs on the HoneybeeAdd To Radiance Library component, you'll see that there is an option for over-writing materials of the same name. Use a boolean toggle to indicate your choice.
 
-_That concludes Method 1, you should now feel comfortable_ 
-- Reading the Radiance Material Library
-- Adding Materials to the Project Material Library
-- Editing the generaly Honeybee Radiance Material Library
 
 # Method 2. Text-based Radiance Materials
 
@@ -381,9 +378,64 @@ Hover the mouse over the input terminal to check the available types. They are a
 
 This concludes the section on creating Radiance Materials! Next up we will cover different models for the sky. 
 
+# Daylight Simulation Recipes 
+
+There are a bunch of different metrics one can use for Daylight simulation: 
+
+- Illuminance [Example on Hydra](http://hydrashare.github.io/hydra/viewer?owner=mostaphaRoudsari&fork=hydra_1&id=Honeybee_Grid-based_Daylight_Simulation_Example_I&slide=0&scale=1.741101126592249&offset=-750.5417638130868,19.547200651655217)
+- Daylight Factor 
+- Annual Dyalight Metrics [Example on Hydra](http://hydrashare.github.io/hydra/viewer?owner=mostaphaRoudsari&fork=hydra_1&id=Honeybee_Annual_Daylight_Simulation_Example&slide=0&scale=1&offset=0,0)
+    - Daylight Autonomy (DA)
+    - Continuous Daylight Autonomy (cDA)
+    - Spatial Daylight Autonomy (sDA)
+    - Useful Daylight Illuminance (UDI)
+    - Annual Sun Exposure (ASE) [Example on Hydra](http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Estimate_Glare_Potential_Over_a_Year&slide=0&scale=1&offset=0,0)
+- Image-basd Glare Analysis
+- Daylight Glare Probability (DGP)
+
+| Honeybee Recipe or Ladybug Component  |Daylight Metric   | Example File | Rating System |
+|:------------------|:------------|:----------|:----------|
+|Honeybee_Annual Daylight Simulation | Daylight Autonomy (DA)
+| | Continuous Daylight Autonomy (cDA)
+| | Spatial Daylight Autonomy (sDA) | | LEED
+| | Useful Daylight Illuminance (UDI)
+|Honeybee_Daylight Factor Simulation | Daylight Factor (DF) || BREAM, DGNB
+|Honeybee_Grid Based Simulation | Point-in-Time Illuminance ||LEED|
+|Honeybee_Image Based Simulation  | Image-based Glare Analysis
+|| Daylight Glare Probability (DGP)
+|| Daylight Glare Index (DGI)
+|| Visual Comfort Probability (VCP) 
+|| Unified Glare Index (UGI) / Unified Glare Rating (UGR)
+|| CIE Glare Index (CGI)
+|Honeybee_Vertical Sky Component |
+|Ladybug_Radiation Analysis| Direct Solar Radiation| 
+|Ladybug_Sunlight Hours Analysis|Hours of Sunlight| |DGNB
+||Annual Sunlight Exposure (ASE)||LEED
+||Uniformity Ratio ||BREAM
+||Average Daylit Illuminance ||BREAM
 
 
+There are several other Ladybug components which can analyse solar geometry, render sky domes, and analyse shading:
+| Ladybug Component  |Output   | 
+|:------------------|:------------|:----------|
+|Ladybug_Sun Path|Solar Geometry
+|Ladybug_Solar Fan| Unobstructed Solar Fan 
+|Ladybug_Solar Fan Basic| Unobstructed Solar Fan
+|Ladybug_Solar Envelope| Solar Obstruction Envelope
+|Ladybug_Solar Envelope Basic| Solar Obstruction Envelope
+|Ladybug_Sky Dome| Tregenza or Reinhart Sky Dome|
+|Ladybug_Radiation Calla Dome| Sky Dome For Evaluating Radiation
+|Ladybug_Design Day Sky Model| Sky Dome for HVAC sizing
+|Ladybug_Shading Mask| Sky Dome obstructed by context
+|Ladybug_Sunrise Sunset| Sunrise and Sunset Times
+|Ladybug_Radiation Rose| Direction of Solar Radiation
 
+
+[Daylight Simulation Technical Literature](https://github.com/ladybug-tools/honeybee/wiki/Daylight-Simulation-Technical-Literature)
+
+[Differences between Honeybee Legacy and Honeybee Plus](https://github.com/ladybug-tools/honeybee/wiki/Daylight-simulation-with-Honeybee%5B-%5D-vs-Honeybee-Legacy)
+
+[Review Article on Daylight Metrics](https://www.maxpierson.me/2012/05/19/an-overview-of-daylighting-metrics-with-examples/)
 
 - Radiance Material Library
 - Opaque Materials
