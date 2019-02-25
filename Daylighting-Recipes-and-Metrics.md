@@ -22,6 +22,7 @@
 
 
 There are several other Ladybug components which can analyse solar geometry, render sky domes, and analyse shading:
+
 | Ladybug Component  | Output   | 
 |:------------------|:------------|
 |Ladybug_Sun Path |Solar Geometry |
