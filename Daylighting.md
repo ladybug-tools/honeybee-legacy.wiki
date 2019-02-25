@@ -417,7 +417,7 @@ There are a bunch of different metrics one can use for Daylight simulation:
 
 There are several other Ladybug components which can analyse solar geometry, render sky domes, and analyse shading:
 | Ladybug Component  |Output   | 
-|:------------------|:------------|:----------|
+|:------------------|:------------|
 |Ladybug_Sun Path|Solar Geometry
 |Ladybug_Solar Fan| Unobstructed Solar Fan 
 |Ladybug_Solar Fan Basic| Unobstructed Solar Fan
