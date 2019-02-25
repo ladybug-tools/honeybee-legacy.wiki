@@ -47,7 +47,7 @@ _Note: The reason for this set of distinctions is that vegetation and dark or ro
 **00.00** One word of caution here is that the geometry around the window openings can have quite a big impact on the resuts of your simulation, so be precise in these areas. We include window frames.
 ![04_zoom](https://user-images.githubusercontent.com/44324576/53191151-60516d00-360b-11e9-88e6-fcbff741e989.jpg)
 
-**00.00** The next step is to separate the geometry by material. If you have decided on materials for you design, then you can separate the geometry accordingly. For this example, we will use generic materials. Our test case is in Denmark, and we are preparing a simulation for Daylight Factor, so we will divide our geometry according to the Danish standards for Daylight Factor simulations, which can be found [here](http://bygningsreglementet.dk/Historisk/BR18_Version1/Tekniske-bestemmelser/18/Vejledninger/Generel_vejledning/Dagslys) and are summarized as follows:
+**00.00** The next step is to separate the geometry by material. If you have decided on materials for you design, then you can separate the geometry accordingly. For this example, we will use generic materials. Our test case is in Denmark, so we will divide our geometry according to the Danish standards for Daylight Factor simulations, which can be found [here](http://bygningsreglementet.dk/Historisk/BR18_Version1/Tekniske-bestemmelser/18/Vejledninger/Generel_vejledning/Dagslys) and are summarized as follows:
 
 | Surface  |Reflectance   | Color | Color Chart RGB |
 |:----------|:------------|:----------|:----------|
@@ -59,7 +59,9 @@ _Note: The reason for this set of distinctions is that vegetation and dark or ro
 |Glass surfaces      |    0.15|<img src="https://user-images.githubusercontent.com/44324576/53250479-c6e19400-36ba-11e9-9a19-ff5916641a94.jpg" width="24">|107,107,107|
 |Surrounding vegetation|  0.1|<img src="https://user-images.githubusercontent.com/44324576/53250460-b6c9b480-36ba-11e9-9537-36bc8ec7b948.jpg" width="24">|89,89,89|
 
-_Note: The colors in the chart above come from Axel Jacobs Colour Picker, not the Danish regulations themselves. See **00.00** below_
+_Note: The colors in the chart above come from Axel Jacobs Colour Picker, not the Danish regulations themselves. See **00.00** below for more detail on Radiance Colors_
+
+
 
 **00.00** Applying this to the Rhino model yields a new layer structure:
 
@@ -104,7 +106,7 @@ The conversion is accomplished by dragging a Honeybee_Create Honeybee Surfaces c
 You have now created a set of Honeybee Surfaces! Proceed to the next step to learn how to create Radiance Materials, and assign them to these surfaces!
 
 
-### Reading a Radiance Material Definition
+# Reading a Radiance Material Definition
 
 Radiance Materials are defined by a simple text file in a very specific format. This format looks like this:
 
@@ -160,82 +162,6 @@ _Note that the last two values (Specularity and Roughness) are switched when com
 ![14_radiance opaque material](https://user-images.githubusercontent.com/44324576/53300197-2a4afd80-3844-11e9-84f2-d62c766040db.png)
 
 
-# Defining Radiance Materials - 4 Methods
-
-There are four ways to define a Radiance material in Honeybee, all of which use the Honeybee_createHBSrfs component. Method 3 is the most error-proof and is recommended for beginners. However, we recommend reading about all four methods because they build on one another:
-1. Provide the name of a Radiance Material that is in the Radiance Material Library
-2. Write the Radiance Material definition (as in the code from step **00.00** above) into a Grasshopper panel
-3. Use one of Honeybee's components to define the material value-by-value (These components include: Honeybee_Radiance Glass Material, Honeybeee_Radiance Opaque Material, Honeybee_Radiance Metal Material, Honeybee_Radiance BSDF Material, Honeybee_Radiance Trans Material, etc.)
-4. Specify the surface type and apply a default value for that type.
-
-_Note: Don't confuse the\_RADMaterial\_ with the \_EPConstruction\_ input. Both inputs are used for defining materials, but \_RAD materials\_ is for daylighting simulations whereas the \_EPConstruction\_ input is used for energy simulations. See either step **1.01** of [Single Zone Model - Assign Properties to Zones](https://github.com/mostaphaRoudsari/honeybee/wiki/Assign-Properties-to-Zones) or step **1.04** of [Comparing Passive Strategies - High Performance Window](https://github.com/mostaphaRoudsari/honeybee/wiki/Materials-%E2%80%90-High-Performance-Window) for more on EnergyPlus Materials._
-
-
-# Method 1 - Radiance Material Library 
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
-
-**00.00** The basic idea of this method is to store a list of materials in a text file that will serve as a Radiance Material Library. Then, we use the name of the material from the library to assign materials to particular surfaces. The default Radiance Material Library can be accessed using the Honeybee_Call from Radiance Library component.
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
-
-**00.00** Observe that the output of this component contains nine materials, labeled by type. If you import a larger library, or create a longer list, you can also enter keywords to search for materials. Try 'exterior' or 'interior' as search terms to test this. 
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
-
-**00.00** The way that Honeybee accesses the Radiance Material Library is different from the way that many Grasshopper components usually access data. Usually, you have to connect a wire between two components in order to transfer data from one to another. This is not the case here. The library is made available because the Honeybee_Honeybee component is running in the background. 
-
-_Note The following explanation overlaps with **iii.00** and **iii.22** in [Intro III - Honeybee Interface](Intro-III-‐-Honeybee-Interface)._
-
-Grasshopper components usually run in the sequence that they are placed and connected to each other on the canvas. So ordinarily components would run in the following sequence:
-![intro iii_sequence of calculations_normal](https://user-images.githubusercontent.com/44324576/53178720-b6fe7d00-35f2-11e9-8179-ebfa9c356bcf.png)
-
-However, the Ladybug_Ladybug and Honeybee_Honeybee components _always_ run first. This is good, because it means that data, functions, and libraries contained in those two components are made accessible to all the others that run afterwards. This is true _even if a wire is not connected_. So, the true order of calculation is below:
-![intro iii_sequence of calculations_hb and lb](https://user-images.githubusercontent.com/44324576/53178724-b82faa00-35f2-11e9-8761-0f7477b18c63.png)
-
-**00.00** This method of accessing data makes it possible for you to create your own Radiance Material Libraries. This is done using the Honeybee_Add to Radiance Library component.
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
-
-**00.00** When you add to the Radiance library, you are simply writing a text file containing a list of Radiance materials. Each time you add a material, you are adding to the default library through the Honeybee_Honeybee component. When you connect a boolean toggle and change it from False to True, this triggers the process of writing the file:
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
-_Note The values stored in this file will not be updated if you do not change the boolean toggle to False, and then to True again. Alternatively, you can middle-mouse click and choose Recompute Canvas when the boolean toggle is in the True position._ 
-
-**00.00** You have the option of writing at text file that is used only for this document, or for all documents you open in Honeybee. Whichever you choose, it is important that all of your materials have unique names, otherwise Honeybee and Radiance will not be able to distinguish among the materials you specify. 
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
-
-**00.00** You have the option of over-writing materials of the same name. Use a boolean toggle to indicate your choice:
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
-
-**00.00** Here is where you can specify the option for writing your radiance materials to your Honebyee library. This means that the library will be available any time you open Honeybee. You can always download another copy of this library by downloading a new copy of Honeybee. You can also edit this library by hand using a program like Notepad. By default, this file is saved here: C:\ladybug\HoneybeeRadMaterials.mat.
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
-
-
-
-# Method 2. Text-based Radiance Materials
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
-
-**00.00** Radiance materials are simply a short text file. So, one method of defining a material is to simply type up a Radiance material definition using a Grasshopper panel component. This panel can then be connected to the \_RADMaterial_ input of a Honeybee_createHBSrfs component. The format for the Radiance Material definition is described above, and more details on specifying materials are under Method 3 below. Here is an example with a panel connected:
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg) 
-
-_IMPORTANT: If you use this method, be sure of two things:_
-1. _The sequence of the material properties in the line starting with 5 is Red, Green, Blue, Specularity, Roughness. In the Honeybee component these properties appear in a different order, so be sure that it is NOT Red, Green, Blue, Roughness, Specularity._
-2. _Be sure to press 'enter' at the end of the the last line to insert a line-break as explained above in step **00.00**)_
-
-# Method 3. - Honeybee Radiance Materials Components
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
-
-**00.00** Honeybee also has several components for defining Radiance materials. These will avoid problems in formatting the text correctly if you are uncomfortable with the text form materials described above. Here is an overview of Honeybee's components for creating Radiance materials:
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
- 
 ## Material Types
 **00.00** Here are the descriptions of the different material types from the [Radiance Users Manual](http://radsite.lbl.gov/radiance/refer/usman2.pdf), with a few links to material libraries:
 
@@ -266,41 +192,176 @@ Note that it is also possible to have a Radiance material of type 'mirror', but 
 
     "The mirror material is used to produce secondary source reflections. It can only be used on planar surfaces ( eg rings and polygons ) and is defined by red, green and blue reflectance values. An optional string argument may be included in the primitive to specify a different material to be used for shading non-source rays."
 
-## Specifying Color
-**00.00** You can see that most contain an RGB reflectance value, indicating how much of the Red, Green, and Blue components of light are absorbed versus reflected by the material. If you check in the Honeybee | 01 | Daylight Materials tab, you will see a series of components called **Honeybee_Radiance "..." By Color**. These offer the option of using an input color instead of specifying three individual RGB values. See the following example:
 
-**00.00** Be aware that Radiance reflectance values are on a scale of 0-1, where zero is black and 1 is white. RGB values, by contrast, are on a scale of 0-255, where 0 is black and 255 is white. It might seem that you could simply multiply 255 by .7 to get a representative RGB value, but the relationship **is not linear**. This has to do with the way that our eyes perceive color, and subsequently the way that colors are mapped for computer displays. Here is a graph comparing Radiance values from 0-1 and the RGB 0-255 spectrum, as they are mapped to one another via the color picker:
+## Radiance Material Names 
 
-![grey scale graph](https://user-images.githubusercontent.com/44324576/53254318-6c990100-36c3-11e9-8a2f-f5adaab5a751.jpg)
+**00.00** There are several important things to remember when naming materials. 
 
- Axel Jacobs has created a [Colour Picker for Radiance Materials](http://www.jaloxa.eu/resources/radiance/colour_picker.shtml) that can create an accurate preview of Radiance colors.
-
-![colour picker_screenshot](https://user-images.githubusercontent.com/44324576/52973054-1e32ec00-33bd-11e9-81a6-549f48b453b1.png)
-
-To demonstrate this point, a 0.7 Radiance material from the Color Picker is on the left, whereas a 178 grey RGB swatch (255 * 0.7 =  178) is on the right.:
-
-![colourpicker__0004_0 7preview png](https://user-images.githubusercontent.com/44324576/53251285-97338b80-36bc-11e9-9c18-2c982e2eed9a.jpg)
-![178grey](https://user-images.githubusercontent.com/44324576/53251273-93076e00-36bc-11e9-9841-c9d13c30cb2a.png)
-
-
-
-## Naming Materials 
-
-**00.00** There are several important things to remember when naming materials. First, only use ASCI II characters (See right-hand column of the chart from wikipedia below), and never use spaces. These are the only characters Radiance can accept. 
+- First, only use ASCI II characters (See right-hand column of the chart from wikipedia below). These are the only characters Radiance can accept. 
 
  ![asciii_cropped](https://user-images.githubusercontent.com/44324576/52949946-0a1bca00-337e-11e9-8394-b9e2f23031a4.png)
 
-**00.00** Second, we've said it twice already but don't use spaces in the name of Radiance materials. Radiance uses the space character to seprate data types, so this will cause errors.
+**00.00** Second, don't use spaces in the name of Radiance materials. Radiance uses the space character to seprate data types, so this will cause errors.
 
 **00.00** Third, include a description of the material you're using. Rather than simply 'wall' use 'internal_wall', so that later down the line you will be able to see if you accidentally assigned a material intended for internal walls to the exterior.
 
 **00.00** Fourth, it is a good idea to include the values you are using in the name of your material. For example, if you only write interior_wall, no one will know what the values you used are unless they return to the grasshopper definition. However, if you name the material internal_wall_0.7 and you assign each of the RGB values as 0.7, then this name and this value will be carried throughout your definition. 
 
+# Defining Radiance Materials - 4 Methods
+
+There are four ways to define a Radiance material in Honeybee, all of which use the Honeybee_createHBSrfs component. Method 3 is the most error-proof and is recommended for beginners. However, we recommend reading about all four methods because they build on one another:
+1. Provide the name of a Radiance Material that is in the Radiance Material Library
+2. Write the Radiance Material definition (as in the code from step **00.00** above) into a Grasshopper panel
+3. Use one of Honeybee's components to define the material value-by-value (These components include: Honeybee_Radiance Glass Material, Honeybeee_Radiance Opaque Material, Honeybee_Radiance Metal Material, Honeybee_Radiance BSDF Material, Honeybee_Radiance Trans Material, etc.)
+4. Specify the surface type and apply a default value for that type.
+
+_Note: Don't confuse the\_RADMaterial\_ with the \_EPConstruction\_ input. Both inputs are used for defining materials, but \_RAD materials\_ is for daylighting simulations whereas the \_EPConstruction\_ input is used for energy simulations. See either step **1.01** of [Single Zone Model - Assign Properties to Zones](https://github.com/mostaphaRoudsari/honeybee/wiki/Assign-Properties-to-Zones) or step **1.04** of [Comparing Passive Strategies - High Performance Window](https://github.com/mostaphaRoudsari/honeybee/wiki/Materials-%E2%80%90-High-Performance-Window) for more on EnergyPlus Materials._
+
+
+# Method 1 - Radiance Material Library 
+
+
+
+**00.00** The basic idea of this method is to store a list of materials in a text file that will serve as a Radiance Material Library. Then, we use the name of the material from the library to assign materials to particular surfaces. The default Radiance Material Library can be accessed using the Honeybee_Call from Radiance Library component.
+
+
+![radmedthod1__0002_01](https://user-images.githubusercontent.com/44324576/53342535-76fb0b00-390e-11e9-8c81-1c7b4c8d4563.jpg)
+
+
+
+**00.00** Observe that the output of this component contains nine materials, labeled by type. If you import a larger library, or create a longer list, you can also enter keywords to search for materials. Try 'exterior' or 'interior' as search terms to test this. 
+
+![radmedthod1__0001_02](https://user-images.githubusercontent.com/44324576/53342538-7793a180-390e-11e9-9e0a-aea738aacb80.jpg)
+
+**00.00** Now, just enter the name of one of the materials in the library, and connect it to the \_RADMaterial input terminal on the Honeybee Surfaces you'd like to apply the material to. 
+
+![radmedthod1__0000_02](https://user-images.githubusercontent.com/44324576/53342542-7b272880-390e-11e9-90c3-b72c9fb74cab.jpg)
+
+**00.00** The way that Honeybee accesses the Radiance Material Library is different from the way that most Grasshopper components access data. Usually, you have to connect a wire between two components in order to transfer data from one to another. This is not the case here. The call from library component is reading a list of names from a file. The library is made available because the Honeybee_Honeybee component is running in the background. 
+
+_Note The following explanation overlaps with **iii.00** and **iii.22** in [Intro III - Honeybee Interface](Intro-III-‐-Honeybee-Interface)._
+
+Grasshopper components usually run in the sequence that they are placed and connected to each other on the canvas. So ordinarily components would run in the following sequence:
+![intro iii_sequence of calculations_normal](https://user-images.githubusercontent.com/44324576/53178720-b6fe7d00-35f2-11e9-8179-ebfa9c356bcf.png)
+
+However, the Ladybug_Ladybug and Honeybee_Honeybee components _always_ run first. This is good, because it means that data, functions, and libraries contained in those two components are made accessible to all the others that run afterwards. This is true _even if a wire is not connected_. So, the true order of calculation is below:
+![intro iii_sequence of calculations_hb and lb](https://user-images.githubusercontent.com/44324576/53178724-b82faa00-35f2-11e9-8761-0f7477b18c63.png)
+
+**00.00** This method of accessing data makes it possible for you to create your own Radiance Material Libraries. This is done using the Honeybee_Add to Radiance Library component.
+![radaddtolib__0000_01](https://user-images.githubusercontent.com/44324576/53343241-2dabbb00-3910-11e9-9c17-f7ec7a5b38f5.jpg)
+
+
+**00.00** We now connect a panel, that we have typed a Radiance Material definition into. The Honeybee_Add to Radiance Library component adds this material to a central text file containing a list of Radiance materials.
+![radaddtolib__0001_02](https://user-images.githubusercontent.com/44324576/53343242-2e445180-3910-11e9-9998-70e63a20e2be.jpg)
+
+
+**00.00** The process of actually writing the file is controlled by a boolean toggle. Change it from False to True, to add the material definition to the library.
+![radaddtolib__0002_03](https://user-images.githubusercontent.com/44324576/53343243-2e445180-3910-11e9-9ee2-1de773053125.jpg)
+
+_Note The values stored in this file will not be updated if you do not change the boolean toggle to False, and then to True again. Alternatively, you can middle-mouse click and choose Recompute Canvas when the boolean toggle is in the True position._ 
+
+
+**00.00** You have the option of writing at text file that is used only for this document, or for all documents you open in Honeybee. By connecting a boolean toggle with True to the addToHoneybeeLib\_ input terminal, you specify that this material should be added to the general Honeybee Materials Library:
+
+![16_radmaterial_addtogloballib](https://user-images.githubusercontent.com/44324576/53346731-e7f2f080-3917-11e9-89d7-5cdd246043a0.png)
+
+
+This means that instead of editing a variable saved only in this Grasshopper Document, we are editing a text file which is a file saved here by default: C:\ladybug\HoneybeeRadMaterials.mat.
+
+![16_library location](https://user-images.githubusercontent.com/44324576/53343901-b545f980-3911-11e9-8846-6ecf64a0a365.JPG)
+
+**00.00** Now we have a problem. There is a mistake in our material name! We wrote Interiore instead of Interior, but we didn't notice until after we'd added it to the generaly Honeybee Radiance Material Library. This means that every time we open a Grasshopper document, this mistake will appear. Fortunatley, we can just open this general library, edit it's contents, and then save it again using Notepad. 
+
+![library edit](https://user-images.githubusercontent.com/44324576/53347008-82533400-3918-11e9-89fb-e78807a67162.JPG)
+
+Changes to:
+
+![library edit_02](https://user-images.githubusercontent.com/44324576/53347226-ee359c80-3918-11e9-95c3-67ba34e8fbfd.JPG)
+
+...and don't forget to save your changes.
+
+![library edit_03](https://user-images.githubusercontent.com/44324576/53347218-eb3aac00-3918-11e9-911e-d1de39b9c148.JPG)
+
+
+**00.00** Whether you choose to save to the document library or the general library, it is important that all of your materials have unique names. Otherwise, Honeybee and Radiance will not be able to distinguish among the materials you specify. You also have the option of over-writing materials of the same name. Use a boolean toggle to indicate your choice:
+
+_That concludes Method 1, you should now feel comfortable_ 
+- Reading the Radiance Material Library
+- Adding Materials to the Project Material Library
+- Editing the generaly Honeybee Radiance Material Library
+
+# Method 2. Text-based Radiance Materials
+
+
+**00.00** As discussed above in step **00.00**, Radiance materials are simply a short text file. So, one method of defining a material is to simply type up a Radiance material definition using a Grasshopper panel component. This panel can then be connected to the \_RADMaterial_ input of a Honeybee_createHBSrfs component. The format for the Radiance Material definition is described above, this can be typed into a panel in Grasshopper:
+
+![17_radmaterialmethod2](https://user-images.githubusercontent.com/44324576/53348694-d4e21f80-391b-11e9-8859-dd91d0baec15.png)
+
+
+_IMPORTANT: If you try this method, here are several common mistakes to avoid:_
+1. _The sequence of the material properties in the line starting with 5 is Red, Green, Blue, Specularity, Roughness. In the Honeybee component these properties appear in a different order, so be sure that you are not switching the last tow by entering data as: Red, Green, Blue, Roughness, Specularity._
+2. _Be sure to press 'enter' at the end of the the last line to insert a line-break, as explained above in step **00.00**). See Image below:_
+
+![method 2 panel edit](https://user-images.githubusercontent.com/44324576/53348955-59cd3900-391c-11e9-929b-0078d7dc4916.JPG)
+
+3. _Be sure that the panel is a string and not Multiline Data. Multi-line text produces an index of line numbers that causes errors when reading Radiance materials. You can make this change by right-clicking on the panel and un-selecting Multline data. See image below:_
+
+![multi-line data problem](https://user-images.githubusercontent.com/44324576/53348314-18885980-391b-11e9-8762-0e0623b4b503.JPG)
+
+
+
+# Method 3. - Honeybee Radiance Materials Components
+
+**00.00** Honeybee also has several components for defining Radiance materials, which can be found in Honebee's 01 | Daylight Materials tab. Using these components is good for beginners because it will avoid problems in formatting the text correctly. Below is a collection of all the components Honeybee has for creating Radiance materials. The Glass and Opaque materials at left are the most common:
+
+![radmaterialmethod3_components](https://user-images.githubusercontent.com/44324576/53350577-a6feda00-391f-11e9-842d-2d0ed1b3294b.png)
+
+**00.00** Use a panel to fill in the properties you would like to specify, as in the example below.
+
+![radmaterialmethod3_component_example](https://user-images.githubusercontent.com/44324576/53352224-b03d7600-3922-11e9-9a70-fc71e526e5b6.png)
+_Note: We are using the concatenate component for creating a material name which includes the RGB values. Doing so makes the script more transparent for others to read, and easier to error-check if you get unexpected results. Concatenate just means to combine pieces of text, called'strings', together into a single string. Below, you can see we have concatenated 'interior_ceiling\_' and the value, '0.5', to create a single string 'interior_ceiling_0.5'. You can also plug the output from concatenate directly into the \_materialName input, without using a panel_
+
+**00.00** In the Honeybee | 01 | Daylight Materials tab, you will also see a series of components called **Honeybee_Radiance "..." By Color**. These offer the option of using an input color instead of specifying three individual RGB values. See the following example:
+
+**PROBLEM** - I am expecting to see 0.5 for the Radiance reflectance value with a color of 144,144,144 from Axel Jacobs' color picker, but I get 5.65
+![color problem](https://user-images.githubusercontent.com/44324576/53355182-c51d0800-3928-11e9-8018-4021cfb15ca9.png)
+
+**00.00** Be aware that Radiance reflectance values are on a scale of 0-1, where zero is black and 1 is white. RGB values, by contrast, are on a scale of 0-255, where 0 is black and 255 is white. 
+
+It might seem that you could simply multiply 255 by .7 to get a representative RGB value, but the relationship **is not linear**. This has to do with the way that our eyes perceive color, and subsequently the way that colors are mapped for computer displays. 
+
+Here is a graph with Radiance reflectance values on the horizontal axis, and RGB values on the vertical axis:
+
+![grey scale graph](https://user-images.githubusercontent.com/44324576/53254318-6c990100-36c3-11e9-8a2f-f5adaab5a751.jpg)
+
+
+| Surface  |Reflectance   | Color | Color Chart RGB |
+|:----------|:------------|:----------|:----------|
+|Cieling   | 0.7 | <img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">| 216,216,216|
+|Window frames       |    0.7|<img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">|216,216,216|
+|Interior wall| 0.5|<img src="https://user-images.githubusercontent.com/44324576/53250342-7ec27180-36ba-11e9-9c39-41d1b31d5f7c.jpg" width="24">|186,186,186| 
+|Floors              |    0.2|<img src="https://user-images.githubusercontent.com/44324576/53250341-7ec27180-36ba-11e9-834c-16b0d4d611e5.jpg" width="24">| 144,144,144|
+|Surrounding buildings|   0.2|<img src="https://user-images.githubusercontent.com/44324576/53250341-7ec27180-36ba-11e9-834c-16b0d4d611e5.jpg" width="24">|144,144,144|
+|Glass surfaces      |    0.15|<img src="https://user-images.githubusercontent.com/44324576/53250479-c6e19400-36ba-11e9-9a19-ff5916641a94.jpg" width="24">|107,107,107|
+|Surrounding vegetation|  0.1|<img src="https://user-images.githubusercontent.com/44324576/53250460-b6c9b480-36ba-11e9-9537-36bc8ec7b948.jpg" width="24">|89,89,89|
+
+_To demonstrate this point, we compare the two grey values. At left is a 0.7 Radiance material, which has an RGB value of (216,216,216). At right is the grey produced by simply multiplying 255 by 0.7 ( 255 * 0.7 =  178 ) with an RGB value of (178,178,178):_
+
+![colourpicker__0004_0 7preview png](https://user-images.githubusercontent.com/44324576/53251285-97338b80-36bc-11e9-9c18-2c982e2eed9a.jpg)
+![178grey](https://user-images.githubusercontent.com/44324576/53251273-93076e00-36bc-11e9-9841-c9d13c30cb2a.png)
+
+**00.00** Fortunately, Axel Jacobs has created a [Colour Picker for Radiance Materials](http://www.jaloxa.eu/resources/radiance/colour_picker.shtml) that can be helpful for selecting Radiance colors.
+
+![colour picker_screenshot](https://user-images.githubusercontent.com/44324576/52973054-1e32ec00-33bd-11e9-81a6-549f48b453b1.png)
+
+
 # Method 4. Specifying Radiance Material by Surface Type
 
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+**00.00** This final method allows you to assing Radiance materials based upon the Honeybee Surface type. This can be achieved by creating a panel, filling it with the number associated with each type above, and connecting it to the srfType_ input of the Honeybee_createHBSrfs component. See below:
 
-**00.00** This method allows you to use default materials for various surface types. The available types are as follows: 
+![method 4_group](https://user-images.githubusercontent.com/44324576/53356274-55f4e300-392b-11e9-9e50-2657d7528bf4.png)
+
+Hover the mouse over the input terminal to check the available types. They are as follows: 
 - 0- 'WALL'
 - 0.5- 'UndergroundWall'
 - 1- 'ROOF'
@@ -314,9 +375,8 @@ To demonstrate this point, a 0.7 Radiance material from the Color Picker is on t
 - 5- 'WINDOW'
 - 6- 'SHADING'
 
-This can be achieved by creating a panel, filling it with the number associated with each type above, and connecting it to the srfType_ input of the Honeybee_createHBSrfs component. See below:
-
-![placeholder](https://user-images.githubusercontent.com/44324576/52950603-f6716300-337f-11e9-9b13-e01576a6ddb5.jpg)
+**00.00** You can set the material by type using the Honeybee_Set Radiance Materials component. Here is an example for setting the window material as a custom glass material:
+![method 4](https://user-images.githubusercontent.com/44324576/53356171-175f2880-392b-11e9-92d2-61c58a9eca47.png)
 
 
 This concludes the section on creating Radiance Materials! Next up we will cover different models for the sky. 
