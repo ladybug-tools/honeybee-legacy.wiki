@@ -2,7 +2,7 @@ Daylighting Outline
 
 This is a tutorial for daylighting simulations using Radiance. 
 
-Radiance is a lighting simulation engine that has been verified by the scientific community.  There are essentially four elements to defining the inputs for a Radiance simulation, 
+Radiance is a lighting simulation engine originally developed by Greg Ward and verified by an international scientific community.  There are essentially four elements to defining the inputs for a Radiance simulation:
 1. Sun / sky 
 2. Geometry 
 3. Materials 
