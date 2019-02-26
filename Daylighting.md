@@ -201,6 +201,7 @@ Note that it is also possible to have a Radiance material of type 'mirror', but 
 2. Don't use spaces in the name of Radiance materials. Radiance uses the space character to seprate data types, so this will cause errors.
 3. Include a description of the material you're using. Rather than simply 'wall' use 'internal_wall', so that later down the line you will be able to see if you accidentally assigned a material intended for internal walls to the exterior.
 4. It is a good idea to include the values you are using in the name of your material. For example, if a material is only named 'interior_wall', it's not easy to see what values are assigned, whereas 'internal_wall_0.7' clearly indicates which values are associated with that name.
+5. Capitalization matters, don't capitalize the first letter of a material name. 
 
 Here is a chart of ASCI II characters from Wikipedia. use the right hand column only:
 
