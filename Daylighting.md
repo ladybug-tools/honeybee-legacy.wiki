@@ -51,7 +51,7 @@ _Note: The reason for this set of distinctions is that vegetation and dark or ro
 
 | Surface  |Reflectance   | Color | Color Chart RGB |
 |:----------|:------------|:----------|:----------|
-|Cieling   | 0.7 | <img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">| 216,216,216|
+|Ceiling   | 0.7 | <img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">| 216,216,216|
 |Window frames       |    0.7|<img src="https://user-images.githubusercontent.com/44324576/53250343-7ec27180-36ba-11e9-9fe2-c3d336795b5d.jpg" width="24">|216,216,216|
 |Interior wall| 0.5|<img src="https://user-images.githubusercontent.com/44324576/53250342-7ec27180-36ba-11e9-9c39-41d1b31d5f7c.jpg" width="24">|186,186,186| 
 |Floors              |    0.2|<img src="https://user-images.githubusercontent.com/44324576/53250341-7ec27180-36ba-11e9-834c-16b0d4d611e5.jpg" width="24">| 122,122,122|
