@@ -29,7 +29,7 @@ If you are still early in the design process and still undecided about materials
 
 _Note: The reason for this set of distinctions is that vegetation and dark or rough surfaces absorb more light than light smooth surfaces. It is also clearly important to distinguish between opaque and transparent materials. Much more detail follows in the section on Radiance materials._ 
 
-**00.00** For this tutorial, we will be modeling an office space facing a courtyard between two buildings in Copenhagen. This axonometric view is captured from south looking north. 
+**00.00** For this tutorial, we will be modeling an office space facing a courtyard between two buildings in Copenhagen. This view from Google Maps is captured from south looking directly north. 
 ![njialsgade 17_view from south](https://user-images.githubusercontent.com/44324576/53183512-c635f880-35fb-11e9-8967-b39668da2b97.png)
 
 **00.00** Here is the Rhino model we will use, the room of interest is marked in red:
