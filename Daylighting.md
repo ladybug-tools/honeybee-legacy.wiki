@@ -1,13 +1,19 @@
 Daylighting Outline
 
+# Honeybee Versions 
+- Distinction between Honeybee Legacy and Honeybee Plus
+- This guide is written for version 0.0.64, using Honeybee Plus components.
+
 This is a tutorial for daylighting simulations using Radiance. 
 
 Radiance is a lighting simulation engine originally developed by Greg Ward and verified by an international scientific community.  There are essentially four elements to defining the inputs for a Radiance simulation:
-1. Sun / sky 
-2. Geometry 
-3. Materials 
-4. Reverse-ray tracing settings for Radiance
-5. Specifying a metric / Output format for results
+If you categorize the "Radiance Inputs" according to geometry, scene parameters, light sources, rendering parameters and view parameters, that will cover all bases.
+
+1. Geometry 
+2. Scene Parameters
+3. Light Sources
+4. Rendering Parameters
+5. View Parameters
 
 Radiance uses reverse ray-tracing. Ray-tracing would mean that the simulation starts with the Sun / Sky calculates every possible ray of light until some of them reach our camera or sensor points. Reverse ray-tracing is much more efficient, because it starts with our camera or sensors and then 'hunts' for the light that can reach them.
 
@@ -105,8 +111,11 @@ The conversion is accomplished by dragging a Honeybee_Create Honeybee Surfaces c
 
 You have now created a set of Honeybee Surfaces! Proceed to the next step to learn how to create Radiance Materials, and assign them to these surfaces!
 
+# Scene Parameters
 
-# Reading a Radiance Material Definition
+
+
+## Reading a Radiance Material Definition
 
 Radiance Materials are defined by a simple text file in a very specific format. This format looks like this:
 
@@ -171,13 +180,25 @@ _Note that the last two values (Specularity and Roughness) are switched when com
 
     List of Radiance materials: www.lighting-materials.com
 
+The following chart provides an overview of how Reflectance, Specularity and Roughness affect light bouncing off of an opaque object. As you can see, specularity is typically between 0.9 and 1.0, and roughness is usually between 0 and 0.2.
+
 -  **Honeybee_Radiance Metal Material** The metal material is similar to plastic except that its highlights are modified by the material color.
 
+![material properties](https://user-images.githubusercontent.com/44324576/53535183-2946f400-3b02-11e9-99fd-92164f6b793a.jpg)
+
+
+
+
+
 -  **Honeybee_Radiance Glass Material** 
-The glass type primitive is a specially modified dielectric. The material has been optimized to only produce one reflected ray and one transmitted ray through a single thin surface. In this way internal reflections are avoided. The glass type has a standard refractive index of 1.52 and all
+The glass type in Radiance only produces one reflected ray and one transmitted ray through a single thin surface. In this way internal reflections are avoided. The glass type has a standard refractive index of 1.52 and all
 that is needed to be defined is the transmission at normal incidence.
 
-    International Glazing Dabase from Lawrence Berkeley National Laboratories: https://windows.lbl.gov/software/igdb
+_Note that there is a distinction between **transmittance** and **transmissivity**. Transmittance is the measured ratio of light at normal incidence, whereas transmissivity is the ratio of the total light that passes through the glass. The Radiance glazing parameters require transmissivity, but glazing manufacturers often quote transmittance.
+
+To compute transmissivity (tn) from transmittance (Tn) use: tn=(sqrt(0.8402528435+.0072522239xTnxTn)-.9166530661/.0036261119/Tn
+
+ [International Glazing Database from Lawrence Berkeley National Laboratories:](https://windows.lbl.gov/software/igdb)
 
 -  **Honeybee_Radiance Trans Material** 
 The trans material is basically a translucent plastic. It takes the same parameters as plastic as well as transmission factor and a transmitted specularity value. The transmission factor is the fraction of penetrating light that travels through the material. The fraction of transmitted light that is not 15 diffusely scattered is the specular transmitted value. This material is infinitely thin and will modify the color of the scattered light.
@@ -186,6 +207,8 @@ The trans material is basically a translucent plastic. It takes the same paramet
 
 - **Honeybee_Radiance BSDF Material** 
  for Bidirectional Scattering Distribution Function that offer the possibility of estimating the light-scattering effect of complex geometries. This would be appropriate for simulating louvers or complex shading systems. Radiance treats BSDFs like specific plastic materials that get accurate specular distributions from either procedurally defined functions or from data files. This is also considered an advanced topic and it is beyond the scope of this tutorial.
+
+https://en.wikipedia.org/wiki/Bidirectional_scattering_distribution_function
 
 -  **Mirror** 
 Note that it is also possible to have a Radiance material of type 'mirror', but Honeybee does not have a component to specify such materials, so these must be specified using another method. This is considered an advanced topic, but the introductory description from Radiance's User Manual follows:
@@ -379,6 +402,32 @@ Hover the mouse over the input terminal to check the available types. They are a
 
 This concludes the section on creating Radiance Materials! Next up we will cover different models for the sky. 
 
+# Rendering Parameters 
+
+## Direct Parameters
+-dc
+-dt
+-dj
+
+## Ambient Parameters
+-ab
+-ad
+-ar
+-as etc) , 
+
+## Specular Parameters
+-st
+-ss
+## Rays Parameters
+-lw
+-lr
+## View Parameters
+-vp
+-vd
+-vt in rpict
+
+Sarith: Out of these, the majority of the users won't (or rather do not) set params for direct, specular and ray since for most architectural purposes we assume diffusing surfaces and the direct light source in the scene is usually just the sun. There are several view params (like -vp , -vd etc), but the only one worth talking about within the context of Honeybee are the view type (-vt in rpict) as the rest are automatically set for the user through the Rhino viewport.
+
 # Daylight Simulation Recipes 
 
 There are a bunch of different metrics one can use for Daylight simulation: 
@@ -417,6 +466,7 @@ There are a bunch of different metrics one can use for Daylight simulation:
 
 
 There are several other Ladybug components which can analyse solar geometry, render sky domes, and analyse shading:
+
 | Ladybug Component  |Output   | 
 |:------------------|:------------|
 |Ladybug_Sun Path|Solar Geometry
