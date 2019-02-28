@@ -184,7 +184,8 @@ The following chart provides an overview of how Reflectance, Specularity and Rou
 
 -  **Honeybee_Radiance Metal Material** The metal material is similar to plastic except that its highlights are modified by the material color.
 
-![material properties](https://user-images.githubusercontent.com/44324576/53535183-2946f400-3b02-11e9-99fd-92164f6b793a.jpg)
+![material properties](https://user-images.githubusercontent.com/44324576/53535445-1ed92a00-3b03-11e9-894a-ade553c4607a.jpg)
+
 
 
 
