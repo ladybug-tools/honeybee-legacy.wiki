@@ -180,14 +180,13 @@ _Note that the last two values (Specularity and Roughness) are switched when com
 
     List of Radiance materials: www.lighting-materials.com
 
-The following chart provides an overview of how Reflectance, Specularity and Roughness affect light bouncing off of an opaque object. As you can see, specularity is typically between 0.9 and 1.0, and roughness is usually between 0 and 0.2.
+   
 
 -  **Honeybee_Radiance Metal Material** The metal material is similar to plastic except that its highlights are modified by the material color.
 
+ The following chart provides an overview of how Reflectance, Specularity and Roughness affect light bouncing off of opaque and metal objects. As you can see, specularity of metals is typically between 0.9 and 1.0, specularity for opaque objects is usually between 0.0 and 0.1, and roughness is usually between 0 and 0.2.
+
 ![material properties](https://user-images.githubusercontent.com/44324576/53535445-1ed92a00-3b03-11e9-894a-ade553c4607a.jpg)
-
-
-
 
 
 
@@ -506,3 +505,59 @@ There are several other Ladybug components which can analyse solar geometry, ren
     - % of time 
     - UDI Useful Daylight Illumination
     - Glare
+
+
+# Sky Models 
+Modeling diffuse light coming from the sky is more nuanced than modeling direct light from the sun. The sun is like a spotlight, with a single point as its source that creates very crisp shadows. The sky is like a blanket of light, which is diffuse and spread out, with some areas generating more light than others. To handle this complexity, Radiance has Sky Models.
+
+**00.00** Think of a Sky Model like a semi-spherical dome around the geometry used for daylight simulation. When the project is in the northern hemisphere, the dome will be brightest on the southern side, where the sun is. See the image below:
+
+
+![sky dome concept](https://user-images.githubusercontent.com/44324576/53658252-8a80db80-3c58-11e9-9751-17a1f4ea9558.png)
+
+
+
+![total radiation](https://user-images.githubusercontent.com/44324576/53657510-a5525080-3c56-11e9-9204-91b3e1768c09.jpg)
+![diffuse radiation](https://user-images.githubusercontent.com/44324576/53657508-a5525080-3c56-11e9-92e6-e2f2eb2512a3.jpg)
+![direct radiation](https://user-images.githubusercontent.com/44324576/53657509-a5525080-3c56-11e9-9b78-f1b4d0ddfb40.jpg)
+
+
+- Honeybee_Generate Climate Based Sky
+- Honeybee_Generate Cumulative Sky
+- Honeybee_Generate Standard CIE Sky
+- Honeybee_Generate Average Sky
+- Honeybee_Generate Custom Sky
+- Honeybee_Generate Dark Sky
+- Honeybee_Generate Sky with Certain Illuminance Level
+
+
+
+### Climate Base Sky
+
+![climate based sky](https://user-images.githubusercontent.com/44324576/53646390-5ea32d00-3c3b-11e9-8665-84d78e902f4b.png)
+
+![cie sky](https://user-images.githubusercontent.com/44324576/53648169-872d2600-3c3f-11e9-9ff6-7f3acc742a0a.png)
+
+![cumulative sky](https://user-images.githubusercontent.com/44324576/53649336-33700c00-3c42-11e9-83ea-7fff02436060.png)
+![average sky](https://user-images.githubusercontent.com/44324576/53649353-37039300-3c42-11e9-9b43-d18876126e3d.png)
+![illuminance_100](https://user-images.githubusercontent.com/44324576/53649847-6cf54700-3c43-11e9-9fba-82c4dbe1f633.png)
+![night time](https://user-images.githubusercontent.com/44324576/53649851-6e267400-3c43-11e9-8fb4-a68bf8a861f0.png)
+
+
+![average-climate-annual-animation](https://user-images.githubusercontent.com/44324576/53654565-4e487d80-3c4e-11e9-8e62-5db49ef68247.gif)
+
+
+![average-climate-animated-day](https://user-images.githubusercontent.com/44324576/53655780-7dacb980-3c51-11e9-8cb9-1db051d1dc26.gif)
+
+
+![calla dome](https://user-images.githubusercontent.com/44324576/53659134-08de7d00-3c5b-11e9-880d-f0245f0f8f9d.jpg)
+
+![tergenza vs reinhart](https://user-images.githubusercontent.com/44324576/53659442-dda85d80-3c5b-11e9-9563-e74ecaf0e639.jpg)
+
+![ladybug perez color sky_june20_12](https://user-images.githubusercontent.com/44324576/53660502-501a3d00-3c5e-11e9-966e-05fe4c543259.jpg)
+
+
+- Ladybug_Radiation Calla Dome
+- Ladybug_Generate Cumulative Sky Matrix
+- Ladybug_Colored Sky Visualizer (Perez Sky)
+- Ladybug_Design Day Sky Model
