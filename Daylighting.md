@@ -563,3 +563,5 @@ Modeling diffuse light coming from the sky is more nuanced than modeling direct 
 - Ladybug_Generate Cumulative Sky Matrix
 - Ladybug_Colored Sky Visualizer (Perez Sky)
 - Ladybug_Design Day Sky Model
+
+Ladybug Solar Fan: https://www.cca.qc.ca/en/events/63353/the-natural-forces-laboratory-ralph-knowles-and-the-instrumentalized-studio
