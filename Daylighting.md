@@ -375,6 +375,8 @@ _To demonstrate this point, we compare the two grey values. At left is a 0.7 Rad
 
 ![colour picker_screenshot](https://user-images.githubusercontent.com/44324576/52973054-1e32ec00-33bd-11e9-81a6-549f48b453b1.png)
 
+**00.00** Singapore University for Technology and Design also has a fantastic tool for selecting Radiance Materials:
+http://spectraldb.com/
 
 # Method 4. Specifying Radiance Material by Surface Type
 
