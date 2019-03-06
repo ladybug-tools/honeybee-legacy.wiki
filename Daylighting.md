@@ -186,7 +186,8 @@ _Note that the last two values (Specularity and Roughness) are switched when com
 
  The following chart provides an overview of how Reflectance, Specularity and Roughness affect light bouncing off of opaque and metal objects. As you can see, specularity of metals is typically between 0.9 and 1.0, specularity for opaque objects is usually between 0.0 and 0.1, and roughness is usually between 0 and 0.2.
 
-![material properties](https://user-images.githubusercontent.com/44324576/53535445-1ed92a00-3b03-11e9-894a-ade553c4607a.jpg)
+![material properties](https://user-images.githubusercontent.com/44324576/53883280-d5b03b00-4018-11e9-82b2-fc8bdc35baac.jpg)
+
 
 
 
