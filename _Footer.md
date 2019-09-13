@@ -1,0 +1,1 @@
+The energy balance shown above is not actually normalized by floor area, rather it's the totals. At least in the example file these results are shown when the "enegyBalWithStorage" output from the Energy balance component is connected to the Average data and Monthly Chart components respectively 
